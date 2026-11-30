@@ -91,6 +91,7 @@
 - [Drive Sharing](https://ardrive.io/help/using-ardrive-apps-actions-drive-sharing/): Share a public or private drive, or a folder, with a link. A private drive also needs its access key.
 - [Export Csv Table](https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/): Export a CSV inventory of Drive contents, transaction IDs, links, and metadata.
 - [File Sharing](https://ardrive.io/help/using-ardrive-apps-actions-file-sharing/): Share a public or private file with a link. A private file also needs its access key.
+- [Gallery view](https://ardrive.io/help/using-ardrive-apps-actions-gallery-view/): See a folder as a gallery of photos grouped by month, move through photos in full screen, select on a phone, and make thumbnails for older photos.
 - [Hiding Files From Your Drive](https://ardrive.io/help/using-ardrive-apps-actions-hiding-files-from-your-drive/): Hide a file, a folder, or a drive from your view, show hidden items, and unhide them.
 - [Licensing Your Data](https://ardrive.io/help/using-ardrive-apps-actions-licensing-your-data/): Add a license to a file to say how others can use it, and see what it costs.
 - [Move A File Or Folder](https://ardrive.io/help/using-ardrive-apps-actions-move-a-file-or-folder/): Move files or folders to another folder in the same drive.

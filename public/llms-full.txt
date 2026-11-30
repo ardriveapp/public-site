@@ -48,6 +48,7 @@
 - [Drive Sharing](https://ardrive.io/help/using-ardrive-apps-actions-drive-sharing/): Share a public or private drive, or a folder, with a link. A private drive also needs its access key.
 - [Export Csv Table](https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/): Export a CSV inventory of Drive contents, transaction IDs, links, and metadata.
 - [File Sharing](https://ardrive.io/help/using-ardrive-apps-actions-file-sharing/): Share a public or private file with a link. A private file also needs its access key.
+- [Gallery view](https://ardrive.io/help/using-ardrive-apps-actions-gallery-view/): See a folder as a gallery of photos grouped by month, move through photos in full screen, select on a phone, and make thumbnails for older photos.
 - [Hiding Files From Your Drive](https://ardrive.io/help/using-ardrive-apps-actions-hiding-files-from-your-drive/): Hide a file, a folder, or a drive from your view, show hidden items, and unhide them.
 - [Licensing Your Data](https://ardrive.io/help/using-ardrive-apps-actions-licensing-your-data/): Add a license to a file to say how others can use it, and see what it costs.
 - [Move A File Or Folder](https://ardrive.io/help/using-ardrive-apps-actions-move-a-file-or-folder/): Move files or folders to another folder in the same drive.
@@ -751,7 +752,7 @@ A link to a private file or drive doesn't open it on its own. The person you sha
 #
 Are published web pages private?
 
-No. A page you publish with Publish to web is public, and anyone with its link can open it. Search engines can list its files. See [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web).
+It depends on the drive. A page of a public drive is public, and anyone with its link can open it. Search engines can list its files. A page of a private drive is a private page. It opens only with its link or a password, and the names of its files stay private. Visitors can also open earlier versions of those files, and you can't take the link back. See [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web) and [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
 
 #
 Can I make private files public?
@@ -1156,10 +1157,10 @@ This setting is for advanced users. Changing it can affect loading, syncing, pre
 
 1. Click your account at the top right, then click **Settings**.
 2. Under **Network**, find the setting you want to change, and click **Change** below it:
-   - **Gateway.** "Where ArDrive reads files from." **Change** opens **Switch gateway**. Enter the URL in **Gateway URL**, or click **Choose an ar.io gateway**.
-   - **GraphQL server.** "Where ArDrive looks up your drives and files." **Change** opens **Switch GraphQL server**. Enter the URL in **GraphQL Server URL**. This dialog has no list of ar.io gateways.
-   - **Turbo services.** "Where uploads and payments are sent." **Change** opens **Turbo Service URLs**. Enter the **Upload Service URL** and the **Payment Service URL**.
-3. Click **Save**.
+   - **Gateway.** "Where ArDrive reads files from." **Change** opens **Switch gateway**. Enter the URL in **Gateway URL**, or click **Choose an ar.io gateway**. The list of gateways has **Search gateways**. If it can't load, ArDrive says "Couldn't load gateways" and you can try again.
+   - **GraphQL server.** "Where ArDrive looks up your drives and files." **Change** opens **Switch GraphQL server**. Enter the URL in **GraphQL server URL**, a host name such as https://ardrive.net. ArDrive says **Checking the server**, and "That isn't a GraphQL server." if the address doesn't answer as one. This dialog has no list of ar.io gateways.
+   - **Turbo services.** "Where uploads and payments are sent." **Change** opens **Turbo services**. Enter the **Upload service URL** and the **Payment service URL**. Each URL must start with https://.
+3. Click **Save**. If ArDrive says "That couldn't be changed. Check the address and try again.", the address didn't work.
 
 ![The Network section of Settings, with Gateway, GraphQL server, and Turbo services](/help/3-0/settings-network.png)
 
@@ -1854,19 +1855,19 @@ A file's menu has these items:
 - **Hide** or **Unhide.** See [Hiding files](/help/using-ardrive-apps-actions-hiding-files-from-your-drive).
 - **More info.** Opens the details panel.
 
-A private file has no **Preview**. Its **Publish to web** makes a file page that opens only with the key in its link.
+A private file has no **Preview**. Its **Publish to web** makes a file page that opens only with the key in its link. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
 
 ## Folders
 
 ![A folder's menu](/help/3-0/menu-folder.png)
 
-A folder's menu has **Open**, **Share folder**, **Publish to web**, **Download**, **Rename**, **Move**, **Add license**, **Hide**, and **More info**.
+A folder's menu has **Open**, **Share folder**, **Publish to web**, **Download**, **Rename**, **Move**, **Add license**, **Make thumbnails**, **Hide**, and **More info**. **Make thumbnails** makes the thumbnails that the gallery needs for the images in the folder. See [Gallery view](/help/using-ardrive-apps-actions-gallery-view).
 
 ## Drives
 
 ![A drive's menu](/help/3-0/menu-drive.png)
 
-A drive's menu has **Share drive**, **Publish to web**, **Download**, **Export contents**, **Rename drive**, **Create snapshot**, **Hide**, **Sync this drive**, **Full resync this drive**, and **More info**. A drive that is already published shows **Published to web**. A private drive has no **Publish to web**. See [Export a CSV table](/help/using-ardrive-apps-actions-export-csv-table) for **Export contents**.
+A drive's menu has **Share drive**, **Publish to web**, **Download**, **Export contents**, **Rename drive**, **Create snapshot**, **Make thumbnails**, **Hide**, **Sync this drive**, **Full resync this drive**, and **More info**. A drive that is already published shows **Published to web**. A private drive publishes as a private page. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages). A drive that someone else owns, and you attached, also has **Detach drive**. See [Attach a drive](/help/using-ardrive-apps-using-ardrive-attach-a-drive#detach-a-drive). See [Export a CSV table](/help/using-ardrive-apps-actions-export-csv-table) for **Export contents**.
 
 ## The details panel
 
@@ -1900,6 +1901,8 @@ Description: Download files from ArDrive. Downloading costs nothing.
 2. The file downloads to your computer.
 
 You can also open the details panel with **More info**. The download icon in its toolbar does the same.
+
+ArDrive checks that a downloaded file matches what was uploaded. If it doesn't, ArDrive says "This file doesn't match the original" or "This file could not be verified". If the connection drops and the download can't continue, ArDrive says "The download stopped" and offers **Start over**. If a download is large, ArDrive asks first and says "Keep this page open until it finishes." Some files are too large to download in the browser. ArDrive then says "This file is too large to download here."
 
 For a private file, ArDrive removes the encryption when it downloads.
 
@@ -1941,7 +1944,9 @@ A single click selects a row. A double-click opens it: a drive or a folder opens
 
 ## Inside a drive
 
-The file list has **Name**, **Size**, **Last updated**, and **Date created** columns. The columns icon at the top right chooses which columns show, adds the **License** column, and turns on **Show hidden items**. The search box at the top searches files, folders, and drives.
+The file list has **Name**, **Size**, **Last updated**, and **Date created** columns. The columns icon at the top right chooses which columns show and turns on **Show hidden items**. It can add **License**, and on a wide screen **Type**, **Transaction ID**, and **Status**. **Type** shows a short label such as **PDF** or **PNG image**, and **Deployment** for a deployment. **Status** shows **Pending**, **Permanent**, or **Failed**.
+
+A folder bar above the list has a **List** and **Gallery** switch. See [Gallery view](/help/using-ardrive-apps-actions-gallery-view). The search box at the top searches files, folders, and drives.
 
 For the actions on drives, folders, and files, see [Actions](/help/using-ardrive-apps-actions-actions). To add things, see [The New button](/help/using-ardrive-apps-using-ardrive-the-new-button).
 
@@ -2096,6 +2101,75 @@ If the link points to an earlier version, the recipient sees "A newer version of
 
 ---
 
+# Gallery view
+
+Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-gallery-view/
+Category: Using ArDrive Apps
+Section: Actions
+Description: See a folder as a gallery of photos grouped by month, move through photos in full screen, select on a phone, and make thumbnails for older photos.
+
+The gallery shows a folder as photos, not rows. Photos keep their shape, and documents show as quiet tiles. Use it to look through pictures. Use the list to sort and read details.
+
+## Switch between List and Gallery
+
+In a folder, click **List** or **Gallery** in the folder bar. ArDrive remembers your choice for each drive.
+
+## What the gallery shows
+
+- Folders come first, then files grouped by month, in the order the list uses.
+- Photos sit in rows that fill the width. Documents and other files show as tiles with their type.
+- In a long folder, a **Timeline** on the right jumps to a year.
+- Each month has a circle. Click it to select every item in that month.
+- A tile that is still uploading says **Upload pending**. A tile that can't load says **Could not load**.
+
+## Select and open
+
+- Click a tile to select it. Double-click it, or tap it, or press Enter, to open it. A photo opens in full screen.
+- Hold Shift, or Ctrl or Cmd, to select several tiles. Press Escape to clear the selection.
+- Use the arrow keys to move between tiles.
+- Right-click a tile, or open its menu, for the same menu as a row in the list.
+
+## Move through photos in full screen
+
+Full screen follows the order you see: the months in the gallery, or the sort of the list.
+
+- Press the left or right arrow, or click the arrows on the screen, to go to the previous or next photo. At the first and last photo, the arrow is hidden.
+- Press Escape to close.
+- On a phone, swipe left or right to move, and swipe down to close.
+- To zoom, pinch, double-tap or double-click, or hold Ctrl or Cmd and use the mouse wheel. While you are zoomed in, a drag moves the photo around.
+
+The thumbnail shows at once, and the original fades in over it. On a phone, a full-screen photo follows the way you hold the phone.
+
+## Gallery on a phone
+
+- **Pinch** with two fingers to change the size of the photos. There are three sizes, from about 4 or 5 photos in a row to 2. ArDrive remembers the size on this device.
+- **Press and hold** a photo to select it, then drag to select the photos between. Drag back to take photos out. Near the top or bottom edge, the gallery scrolls as you drag.
+- While photos are selected, a bar at the bottom replaces **New**. It shows "3 selected" and has **Download**, **Move**, and a menu with **Add license**. Only the drive owner sees **Move** and **Add license**. Click **×** to clear the selection.
+- Back clears the selection first, and stays in the folder. A second Back leaves.
+
+On a computer, the rows fit the window. Use your browser's zoom to make the photos larger or smaller.
+
+## Make thumbnails for older photos
+
+The gallery uses thumbnails so that it loads fast. New photos get them when you upload with **Upload with thumbnails**. See [Uploading files](/help/using-ardrive-apps-using-ardrive-uploading-files). Older photos may not have them.
+
+If you own the drive and a folder has images without thumbnails, a notice above the gallery says, for example, "7 images here need thumbnails." Click **Make thumbnails**, or click **Not now** to hide the notice for that folder on this device. You can also open **Make thumbnails** from the menu of a folder, or of a drive for its top folder.
+
+1. Read the review. It says how many images it will work on, and the cost. When your free upload allowance covers it, it says **Free**. Otherwise it uses Turbo Credits, and you can click **Add credits**. On a public drive, it says "Thumbnails of public files are public too."
+2. Click **Make thumbnails**.
+3. The dialog counts the images as it works, such as "6 of 18". Each photo's thumbnail appears in the gallery as it is made.
+4. Click **Stop** to stop. The ones in progress finish, and ArDrive keeps them.
+
+When it ends, ArDrive says how many it made, such as "Made thumbnails for 7 images." If it couldn't read some, it says "2 images could not be read. Try again later."
+
+In a private drive, ArDrive downloads and decrypts each original, so it works on one image at a time and takes longer.
+
+## Stored permanently since
+
+Open a photo's details with **More info**. At the top, "Stored permanently since" and a date show when its data was confirmed on Arweave, with a **View transaction** link. Until then, the details say "Being stored permanently" and "Usually within an hour."
+
+---
+
 # Hiding Files From Your Drive
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-hiding-files-from-your-drive/
@@ -2154,20 +2228,24 @@ A license says how other people can use your file. ArDrive offers the Universal 
 ## Add a license
 
 1. Click the menu at the right of the file or folder, and click **Add license**.
-2. In **License**, choose **Creative Commons (CC)** or **Universal Data License (UDL)**.
-3. Click **Next**.
-4. Set up the license:
+2. The **Add license** dialog is one screen. It lists the files it applies to, such as "For 3 files". Under **License**, choose **Creative Commons (CC)** or **Universal Data License (UDL)**.
+3. Set up the license under the picker:
    - For Creative Commons, choose a **Type** such as **Attribution** or **Attribution Non-Commercial**.
    - For the UDL, enter a **License fee** and a **Currency**, and set **Commercial use** and **Derivations**.
-5. Click **Next**.
-6. In **Review license**, check the license and the **Cost**. Click **View** to read the license text.
-7. Click **Confirm**.
+4. Check the cost at the bottom. It updates when you change a setting. With a Creative Commons license and no type, it says "Choose a license type to see the cost". With a setting that isn't valid, it says "Check the license settings to see the cost".
+5. Click **Add license**.
 
-![Review license, with the license and a cost of Free](/help/3-0/license-review.png)
+While ArDrive saves the license, the dialog stays open and **Cancel** waits. When it finishes, ArDrive says **License added** and names the license and the files, for example "is now on 3 files." If it fails, the dialog says so and **Add license** tries again. A retry sends only the files that didn't get through.
+
+You can also add a license while you upload. Open **Options** in the upload review and choose a license. See [Uploading files](/help/using-ardrive-apps-using-ardrive-uploading-files).
+
+On a phone, select photos in a gallery, open the menu on the selection bar, and click **Add license**.
+
+![Add license, with the files, the license settings, and a cost of Free](/help/3-0/license-review.png)
 
 ## What a license costs
 
-A license is a small write, and the review states what it costs. When your free upload allowance covers it, the review says **Free** and "Covered by your free upload allowance." Turbo decides what the allowance covers. When it doesn't, the review shows a price and the license uses Turbo Credits. See [Add Turbo Credits and use Billing](/help/using-ardrive-apps-using-ardrive-add-turbo-credits-and-billing).
+A license is a small write, and the dialog states what it costs. When your free upload allowance covers it, the cost says **Free** and "Covered by your free upload allowance." Turbo decides what the allowance covers. When it doesn't, the review shows a price and the license uses Turbo Credits. See [Add Turbo Credits and use Billing](/help/using-ardrive-apps-using-ardrive-add-turbo-credits-and-billing).
 
 ## See a license
 
@@ -2209,6 +2287,8 @@ Move a file or a folder to another folder in the same drive.
 3. Optional: click **Create folder** to make a new folder here.
 4. Click **Move here**.
 
+If a folder at the destination already has an item with the same name, ArDrive lists the names. Click **Skip and move the rest** to move everything else, or **Cancel**. If the move fails, the dialog says so and you can try again.
+
 ![The Move items dialog with the drive's folders, Create folder, and Move here](/help/3-0/move-items.png)
 
 You can also open the details panel with **More info**. The move icon in its toolbar does the same.
@@ -2248,7 +2328,7 @@ Every file in a public drive has a web address. You can search it, share it, and
 1. Click the menu at the right of the file, and click **Preview**.
 2. A new tab opens with the file. ArDrive can show files your browser can display, such as photos, music, video, and PDFs.
 
-You can also open the details panel with **More info**. The preview icon in its toolbar does the same, and the **Preview** tab shows the file inside ArDrive.
+You can also open the details panel with **More info**. The preview icon in its toolbar does the same, and the **Preview** tab shows the file inside ArDrive. For photos, **Expand** opens the photo in full screen. The left and right arrows move to the previous and next photo in the order you see on the screen, and Escape closes it. See [Gallery view](/help/using-ardrive-apps-actions-gallery-view).
 
 Private files have no **Preview** item.
 
@@ -2279,13 +2359,15 @@ Rename a file, a folder, or a drive from its menu.
 
 ![The Rename file dialog with the current name](/help/3-0/rename-file.png)
 
-**Rename** stays off until the name is different.
+**Rename** stays off until the name is different. The dialog stays open while ArDrive saves the name, and it can't be closed from outside. If the save fails, the dialog says so and you can try again.
+
+If a file or folder with that name is already in the folder, ArDrive says "A file or folder named" and the name "is already here. Choose another name." If you change a file's extension, ArDrive asks **Change the file extension?** and says "The extension will change from" the old one "to" the new one before it renames.
 
 You can also open the details panel with **More info**. The pencil icon in its toolbar renames the item.
 
 ## Rename a drive
 
-Click the menu at the right of the drive name, and click **Rename drive**.
+Click the menu at the right of the drive name, and click **Rename drive**. If you have a drive with that name already, ArDrive says "A drive with this name already exists." and the button becomes **Rename anyway**. Type another name to go back to **Rename**.
 
 ## Edit a note
 
@@ -2876,7 +2958,7 @@ Attaching a drive adds a public or private drive that someone shared with you to
 1. Click **New**, then click **Attach drive**.
 2. In **Drive ID**, paste the drive ID.
 
-   ArDrive looks the drive up. When it finds the drive, it fills in the drive's name and shows whether it is public or private and who owns it.
+   ArDrive looks the drive up. When it finds the drive, it fills in the drive's name and shows whether it is public or private and who owns it, as "Owner:" and the address.
 
    ![Attach drive, with the drive found and its name filled in](/help/3-0/attach-drive-found.png)
 
@@ -2887,7 +2969,11 @@ The drive opens, and ArDrive adds it to **Shared with me** in the sidebar.
 
 ## Attach a private drive
 
-When the drive is private, ArDrive says "This is a private drive. Enter its access key to continue." Enter the key the owner sent you, then click **Attach**. Without the key, you can't open the drive.
+When the drive is private, ArDrive says "This is a private drive. Enter its access key to continue." Enter the key the owner sent you, then click **Attach**. Without the key, you can't open the drive. If the key is wrong, ArDrive says "That key does not open this drive." and keeps the key field so you can try again. If the attach fails for another reason, the dialog stays open and says so.
+
+## Detach a drive
+
+To remove an attached drive from your account, open its menu and click **Detach drive**. ArDrive says "'Drive name' will be removed from your drives." and "You will need its share link to add it back." If a sync is running on the drive, ArDrive stops it first. Click **Detach**. Detaching removes the drive from your list only. The drive and its files stay on Arweave.
 
 ## Find an attached drive
 
@@ -2986,23 +3072,28 @@ You can create a deployment only in a public drive.
 
 1. Open the public drive.
 2. Click **New**, click **Advanced**, and click **New deployment**.
-3. In **Target folder**, open the folder to publish. Stay at the top to use the whole drive. The deployment includes every file in the folder and its subfolders.
+3. In **Deployment name**, enter a name for the deployment.
+4. Under **Folder**, open the folder to publish. Stay at the top to use the whole drive. The deployment includes every file in the folder and its subfolders. Click the arrow at the left of the folder name to go back up.
 
-   ![Target folder, listing the folders in the drive, with a fallback page field](/help/3-0/deployment-target.png)
+   ![New deployment, with the deployment name, the folder, and the fallback page](/help/3-0/deployment-target.png)
 
-4. Optional: enter a **Fallback page**. This is the transaction ID of the file that opens when a path isn't found.
-5. Click **Next**.
-6. In **Deployment name**, enter a name for the deployment, then click **Next**.
-
-   ![New deployment, with the deployment name field](/help/3-0/new-deployment.png)
-
-7. Review the deployment. ArDrive shows its size and its cost. A small deployment is usually free when your free upload allowance covers it. The review then shows **Cost: 0 credits** and says "Uploads this small are free with Turbo." Turbo decides what is free. A larger deployment costs Turbo Credits.
+5. Optional: enter a **Fallback page (optional)**. This is the transaction ID of the file that opens when a path isn't found, such as a 404 page. ArDrive says "Invalid transaction ID" if the ID isn't valid.
+6. Click **Review**.
+7. Review the deployment. ArDrive shows its size and its **Cost**. A small deployment is usually free when your free upload allowance covers it. The review then shows **Free** and says "Covered by your free upload allowance". A larger deployment costs Turbo Credits.
 8. Optional: open **Give it a name like yours.ar.io** to point a name you own at it. See [Names](/help/using-ardrive-apps-using-ardrive-names).
-9. Click **Create deployment**.
+9. Click **Create deployment**. The dialog stays open while ArDrive prepares, uploads, and creates the deployment.
+
+If the folder already has a file or folder with that name, ArDrive says **Name already in use** and you choose another name with **Use name**. If it already has a deployment with that name, ArDrive says **Deployment already exists** and "Creating this one adds a new version of it." Click **Create new version** to continue.
+
+When it finishes, **Deployment created** shows the **Address** of the deployment. Click **Open** to see it. If ArDrive says "The deployment was created, but the name couldn't be set.", set the name from [Names](/help/using-ardrive-apps-using-ardrive-names).
+
+If ArDrive says **Couldn't create deployment**, nothing is lost. If it says the deployment may have been sent and paid for, sync the drive to check before you create it again.
 
 ArDrive leaves hidden files and folders out of the deployment. The review warns that files uploaded here are viewable by anyone on the internet, so publish only what you want everyone to see.
 
-If some files in the folder are still pending, ArDrive says **Files pending** and recommends that you wait until they confirm.
+To store the files of a deployment smaller, see [Compress text and code](/help/using-ardrive-apps-using-ardrive-compress-text-and-code).
+
+If some files in the folder are still pending, ArDrive says "Some files in this folder are still pending. We don't recommend creating a deployment until they're confirmed."
 
 The deployment appears in your drive as a file of type **Deployment**.
 
@@ -3018,7 +3109,13 @@ After you change the files, create a deployment again with the same name. ArDriv
 
 ## Import files from a manifest
 
-**New**, **Advanced**, **Import from manifest** adds the files that an existing manifest lists to your drive.
+**New**, **Advanced**, **Import from deployment** adds the files that an existing deployment lists to your drive.
+
+1. In **Deployment ID**, enter the ID of the deployment. ArDrive says "Enter the ID of the deployment to import files from."
+2. In **Review files**, check how many files will be imported. If some files already exist in the folder, ArDrive lists them and asks "Replace them?" Click **Replace files** to replace them.
+3. Click **Import**.
+
+ArDrive says **Import complete** and how many files it imported. If the import stops, it says how many files were imported before it stopped.
 
 ## Customize a manifest
 
@@ -3074,10 +3171,13 @@ Description: Create Drive snapshots to speed up future syncing for large public 
 Snapshots help users with large drives. You can create them for public and private drives. They shorten the sync time of a drive you share or attach.
 
 1.  Open the drive, click **New**, click **Advanced**, and click **New snapshot**. You can also click the menu at the right of the drive name, and click **Create snapshot**.
-2.  Follow the steps. ArDrive determines the size and cost of the snapshot and shows them before it uploads.
-3.  Click **Create**. The next time you sync, the drive syncs faster.
+2.  ArDrive prepares the snapshot. It says "This saves a snapshot of this drive to Arweave, so it loads much faster wherever you sign in. It is permanent and cannot be removed." For a private drive, it adds that the snapshot is encrypted with your drive key.
+3.  Check the summary: **Drive**, **Items**, **Size**, and **Blocks**, with the cost.
+4.  Click **Create snapshot**. When it finishes, ArDrive says **Snapshot created** and "Your snapshot of" the drive "is on its way to Arweave." ArDrive uses it to load the drive faster once it's confirmed. You can follow it in the drive's **Snapshots** tab.
 
-If recent changes to the drive are still being confirmed on Arweave, ArDrive says so, for example "4 recent changes to this drive are still being confirmed on Arweave. Try again in a few minutes." Wait, then try again.
+If the drive takes a long time to sync, ArDrive can offer **Make this drive load faster** and a snapshot. Click **Not now** to skip it.
+
+ArDrive can't make a snapshot while the drive has changes that aren't confirmed. It says "Some changes to this drive aren't confirmed yet. Try again in a few minutes." If it says "Sync this drive first, so the snapshot includes everything in it.", run **Sync this drive** and try again. If you don't have enough AR or Turbo Credits, ArDrive says so, and you can add credits first.
 
 Syncing from snapshots is on by default. To change it, open **Settings** and see **Sync from snapshots**. See [Sync Your Drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
 
@@ -3108,7 +3208,7 @@ ArNS names are owned by Solana wallets, so ArDrive needs to know which wallet ho
 
 1. Click **Names** in the sidebar.
 2. Click **Link a Solana wallet**.
-3. Approve in your wallet.
+3. The dialog says "Choose the wallet that holds your names." Choose your wallet and approve in it. If ArDrive says "Not connected. Try again or choose another wallet.", the wallet wasn't approved.
 
 You can also click **Link** next to **Solana, for names** on [Account and security](/help/using-ardrive-apps-using-ardrive-account-and-security).
 
@@ -3118,11 +3218,11 @@ If ArDrive says **No Solana wallet found**, open ArDrive in your wallet's app, o
 
 If you sign in with Phantom or Solflare, that wallet is already the wallet for names. There is nothing to link.
 
-Your linked wallet approves name changes. Turbo Credits pay for them, with one exception: if you manage a name for its owner, your ArNS wallet pays the network fee in SOL instead of credits.
+Your linked wallet approves name changes. To use another wallet, click **Change Solana wallet**. If ArDrive asks you to reconnect, click **Reconnect Solana wallet**. Turbo Credits pay for them, with one exception: if you manage a name for its owner, your Solana wallet pays the network fee in SOL instead of credits. If it doesn't have enough SOL, ArDrive says "Your Solana wallet doesn't have enough SOL for this fee. Add some, then try again."
 
 ## See your names
 
-**Names** lists every name your linked wallet holds, with what each points to. If the wallet holds no names, the page says **No names yet** and links to the ar.io Console, where you can get one.
+**Names** lists every name your linked wallet holds, with what each points to. If the wallet holds no names, the page says **No names yet** and "Get one in the ar.io Console."
 
 ## Give a page a name
 
@@ -3134,18 +3234,18 @@ You can start from any of these places:
 
 Then:
 
-1. Choose the name. ArDrive says "Choose a name for" and the item.
+1. Choose the name. ArDrive says "Choose a name for" and the item. The dialog is titled **Add name**, or **Change name** for an item that has one. A name that points to something outside ArDrive shows **Points elsewhere**.
 2. Optional: add an undername, such as blog for blog_maya.ar.io. Use letters, numbers, - and _, and start with a letter or number.
 3. Check the **Cost**. ArDrive shows it, in Turbo Credits or in SOL, before your wallet is asked.
-4. Confirm the change.
-5. Approve in your wallet when it asks. It can ask twice. ArDrive says **Approve once more in your ArNS wallet** for the second request.
+4. Click **Save**.
+5. Approve in your wallet when it asks. It can ask twice. ArDrive says **Approve once more in your Solana wallet** for the second request.
 
 ArDrive says **Name saved** when it finishes, and says how soon the name goes live. Gateways keep an old answer for a short time, called the cache time. A shorter cache time shows changes sooner, and a longer one loads faster for visitors.
 
 ## Change or remove a name
 
 - To point a name at something else, click **Change name** in the item's menu, or choose **Change what it points to**.
-- To remove a name, click **Remove name**.
+- To remove a name, click **Remove name**, then **Remove**.
   - An undername stops working.
   - A main name keeps working. It shows a page that tells visitors nothing is here right now, so links to it keep working.
 
@@ -3358,6 +3458,8 @@ Private pages are in **Web pages** with a lock and **Private**. The menu has the
 - **Update page** gives the page a new link with the same key and password. Earlier links keep working. People who have the link keep access. If the page has no password, you can add one in the update. If it has one, ArDrive says "This page has a password. It can't be changed or removed."
 - **Copy link** needs the drive unlocked. If it isn't, ArDrive says "Unlock the drive to copy its link."
 
+See [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages).
+
 ---
 
 # Publish to web
@@ -3528,7 +3630,7 @@ Description: Use New to upload files, make folders, notes, pins, and drives, att
 
 **New** is the red button at the top left of ArDrive. It makes things. Everything you can add to your drives starts here.
 
-![The New menu, with Advanced open to New deployment, New snapshot, and Import from manifest](/help/3-0/new-menu.png)
+![The New menu, with Advanced open to New deployment, New snapshot, and Import from deployment](/help/3-0/new-menu.png)
 
 The menu has these items:
 
@@ -3542,7 +3644,7 @@ The menu has these items:
 - **Advanced.** Opens more items:
   - **New deployment.** In a public drive only. See [Create a deployment](/help/using-ardrive-apps-using-ardrive-create-an-arweave-manifest).
   - **New snapshot.** See [Create a snapshot](/help/using-ardrive-apps-using-ardrive-create-a-snapshot).
-  - **Import from manifest.** In a public drive only. Adds the files that an existing manifest lists to the drive.
+  - **Import from deployment.** In a public drive only. Adds the files that an existing deployment lists to the drive.
 
 The menu shows what fits where you are. On **Your drives**, with no drive open, it has **Upload files**, **Upload folder**, **New drive**, and **Attach drive**. **Upload files** and **Upload folder** are dimmed there until you open a drive. Inside a private drive, **Advanced** has only **New snapshot**.
 
@@ -3628,7 +3730,7 @@ Click **Web pages** in the sidebar. Opening it folds the drive lists in the side
 
 The list has three columns:
 
-- **Page.** The page name, with the drive it belongs to under it. A file you pinned shows **pinned in** and the drive name.
+- **Page.** The page name, with the drive it belongs to under it. A file you pinned shows **pinned in** and the drive name. A private page shows a lock and **Private**. If it has no title, its name is **Private page**.
 - **Link.** A short form of the page link.
 - **Updated.** The date of the last update. The newest page is first.
 
@@ -3645,7 +3747,7 @@ Click the menu at the right of a row. The menu has these items:
 | Item | What it does |
 |---|---|
 | **Open page** | Opens the page in a new tab. |
-| **Copy link** | Copies the page link. |
+| **Copy link** | Copies the page link. For a private page, the link includes its key, and the drive must be unlocked. |
 | **Update page** | Publishes the page again with your latest changes. A drive, folder, or file page has this item. |
 | **Add name** | Points a name you own at the page. See [Names](/help/using-ardrive-apps-using-ardrive-names). |
 | **Open folder** | Opens the drive or folder the page comes from. |
@@ -3660,6 +3762,8 @@ Click **Publish**, choose a drive, and follow the steps in [Publish to web](/hel
 
 An update gets a new link. Earlier links keep working. The steps are in [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web#update-a-page).
 
-## Pages are public
+## Who can open a page
 
-Anyone with a page link can open the page. Publishing can't be undone. Hide a file in your drive to leave it out of the next update. Hiding doesn't remove data that is already public.
+Anyone with a public page's link can open it. A private page opens only with its link or its password. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
+
+Publishing can't be undone. Hide a file in your drive to leave it out of the next update. Hiding doesn't remove data that is already public.

@@ -12,7 +12,7 @@ Attaching a drive adds a public or private drive that someone shared with you to
 1. Click **New**, then click **Attach drive**.
 2. In **Drive ID**, paste the drive ID.
 
-   ArDrive looks the drive up. When it finds the drive, it fills in the drive's name and shows whether it is public or private and who owns it.
+   ArDrive looks the drive up. When it finds the drive, it fills in the drive's name and shows whether it is public or private and who owns it, as "Owner:" and the address.
 
    ![Attach drive, with the drive found and its name filled in](/help/3-0/attach-drive-found.png)
 
@@ -23,7 +23,11 @@ The drive opens, and ArDrive adds it to **Shared with me** in the sidebar.
 
 ## Attach a private drive
 
-When the drive is private, ArDrive says "This is a private drive. Enter its access key to continue." Enter the key the owner sent you, then click **Attach**. Without the key, you can't open the drive.
+When the drive is private, ArDrive says "This is a private drive. Enter its access key to continue." Enter the key the owner sent you, then click **Attach**. Without the key, you can't open the drive. If the key is wrong, ArDrive says "That key does not open this drive." and keeps the key field so you can try again. If the attach fails for another reason, the dialog stays open and says so.
+
+## Detach a drive
+
+To remove an attached drive from your account, open its menu and click **Detach drive**. ArDrive says "'Drive name' will be removed from your drives." and "You will need its share link to add it back." If a sync is running on the drive, ArDrive stops it first. Click **Detach**. Detaching removes the drive from your list only. The drive and its files stay on Arweave.
 
 ## Find an attached drive
 

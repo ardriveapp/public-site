@@ -26,23 +26,28 @@ You can create a deployment only in a public drive.
 
 1. Open the public drive.
 2. Click **New**, click **Advanced**, and click **New deployment**.
-3. In **Target folder**, open the folder to publish. Stay at the top to use the whole drive. The deployment includes every file in the folder and its subfolders.
+3. In **Deployment name**, enter a name for the deployment.
+4. Under **Folder**, open the folder to publish. Stay at the top to use the whole drive. The deployment includes every file in the folder and its subfolders. Click the arrow at the left of the folder name to go back up.
 
-   ![Target folder, listing the folders in the drive, with a fallback page field](/help/3-0/deployment-target.png)
+   ![New deployment, with the deployment name, the folder, and the fallback page](/help/3-0/deployment-target.png)
 
-4. Optional: enter a **Fallback page**. This is the transaction ID of the file that opens when a path isn't found.
-5. Click **Next**.
-6. In **Deployment name**, enter a name for the deployment, then click **Next**.
-
-   ![New deployment, with the deployment name field](/help/3-0/new-deployment.png)
-
-7. Review the deployment. ArDrive shows its size and its cost. A small deployment is usually free when your free upload allowance covers it. The review then shows **Cost: 0 credits** and says "Uploads this small are free with Turbo." Turbo decides what is free. A larger deployment costs Turbo Credits.
+5. Optional: enter a **Fallback page (optional)**. This is the transaction ID of the file that opens when a path isn't found, such as a 404 page. ArDrive says "Invalid transaction ID" if the ID isn't valid.
+6. Click **Review**.
+7. Review the deployment. ArDrive shows its size and its **Cost**. A small deployment is usually free when your free upload allowance covers it. The review then shows **Free** and says "Covered by your free upload allowance". A larger deployment costs Turbo Credits.
 8. Optional: open **Give it a name like yours.ar.io** to point a name you own at it. See [Names](/help/using-ardrive-apps-using-ardrive-names).
-9. Click **Create deployment**.
+9. Click **Create deployment**. The dialog stays open while ArDrive prepares, uploads, and creates the deployment.
+
+If the folder already has a file or folder with that name, ArDrive says **Name already in use** and you choose another name with **Use name**. If it already has a deployment with that name, ArDrive says **Deployment already exists** and "Creating this one adds a new version of it." Click **Create new version** to continue.
+
+When it finishes, **Deployment created** shows the **Address** of the deployment. Click **Open** to see it. If ArDrive says "The deployment was created, but the name couldn't be set.", set the name from [Names](/help/using-ardrive-apps-using-ardrive-names).
+
+If ArDrive says **Couldn't create deployment**, nothing is lost. If it says the deployment may have been sent and paid for, sync the drive to check before you create it again.
 
 ArDrive leaves hidden files and folders out of the deployment. The review warns that files uploaded here are viewable by anyone on the internet, so publish only what you want everyone to see.
 
-If some files in the folder are still pending, ArDrive says **Files pending** and recommends that you wait until they confirm.
+To store the files of a deployment smaller, see [Compress text and code](/help/using-ardrive-apps-using-ardrive-compress-text-and-code).
+
+If some files in the folder are still pending, ArDrive says "Some files in this folder are still pending. We don't recommend creating a deployment until they're confirmed."
 
 The deployment appears in your drive as a file of type **Deployment**.
 
@@ -58,7 +63,13 @@ After you change the files, create a deployment again with the same name. ArDriv
 
 ## Import files from a manifest
 
-**New**, **Advanced**, **Import from manifest** adds the files that an existing manifest lists to your drive.
+**New**, **Advanced**, **Import from deployment** adds the files that an existing deployment lists to your drive.
+
+1. In **Deployment ID**, enter the ID of the deployment. ArDrive says "Enter the ID of the deployment to import files from."
+2. In **Review files**, check how many files will be imported. If some files already exist in the folder, ArDrive lists them and asks "Replace them?" Click **Replace files** to replace them.
+3. Click **Import**.
+
+ArDrive says **Import complete** and how many files it imported. If the import stops, it says how many files were imported before it stopped.
 
 ## Customize a manifest
 

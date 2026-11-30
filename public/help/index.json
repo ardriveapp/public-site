@@ -838,6 +838,45 @@
       ]
     },
     {
+      "slug": "using-ardrive-apps-actions-gallery-view",
+      "title": "Gallery view",
+      "description": "See a folder as a gallery of photos grouped by month, move through photos in full screen, select on a phone, and make thumbnails for older photos.",
+      "category": "Using ArDrive Apps",
+      "section": "Actions",
+      "pathname": "/help/using-ardrive-apps-actions-gallery-view/",
+      "url": "https://ardrive.io/help/using-ardrive-apps-actions-gallery-view/",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Switch between List and Gallery"
+        },
+        {
+          "depth": 2,
+          "text": "What the gallery shows"
+        },
+        {
+          "depth": 2,
+          "text": "Select and open"
+        },
+        {
+          "depth": 2,
+          "text": "Move through photos in full screen"
+        },
+        {
+          "depth": 2,
+          "text": "Gallery on a phone"
+        },
+        {
+          "depth": 2,
+          "text": "Make thumbnails for older photos"
+        },
+        {
+          "depth": 2,
+          "text": "Stored permanently since"
+        }
+      ]
+    },
+    {
       "slug": "using-ardrive-apps-actions-hiding-files-from-your-drive",
       "title": "Hiding Files From Your Drive",
       "description": "Hide a file, a folder, or a drive from your view, show hidden items, and unhide them.",
@@ -1272,6 +1311,10 @@
         },
         {
           "depth": 2,
+          "text": "Detach a drive"
+        },
+        {
+          "depth": 2,
           "text": "Find an attached drive"
         },
         {
@@ -1665,7 +1708,7 @@
         },
         {
           "depth": 2,
-          "text": "Pages are public"
+          "text": "Who can open a page"
         }
       ]
     }
