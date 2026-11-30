@@ -2195,6 +2195,8 @@ ArDrive remembers your account on this device. The next time you open it, **Welc
 
 To use another account, click **Use a different account**. ArDrive asks **Use a different account?** and says "This removes the wallet from this device." Click **Forget wallet** to continue. Your drives and files stay on Arweave. You need your keyfile or recovery phrase to sign in again.
 
+![The Use a different account question, with Cancel and Forget wallet](/help/3-0/forget-wallet.png)
+
 To learn how keyfiles work, see [How do keyfile and recovery phrase login work](/help/faqs-faq-how-do-keyfile-and-seed-phrase-login-work).
 
 ---
@@ -2527,11 +2529,13 @@ ArDrive refreshes the price before you pay and never pays an expired quote. If y
 
 Open **Billing** from your profile panel.
 
-![The Billing page balance, with the numbers hidden](/help/3-0/billing-balance.png)
+![The Billing page, with the Turbo Credits balance and the Purchases table, with the numbers hidden](/help/3-0/billing-balance.png)
 
 - **Balance.** Your **Turbo Credits** and about how much storage they buy. If credits are shared with you, ArDrive splits the balance into yours and shared with you. It also shows your AR, which pays for uploads directly.
 - **Purchases.** Each purchase with its type (such as **Card** or **Crypto**), amount, date, receipt, and credits, newest first. On a wide screen the purchases are a table across the page. On a phone each purchase is a short card. Click **Load more** for older purchases, and **Download CSV** to save them. If you sign in with Wander, click **Show my purchases** and approve in Wander. Wander says nothing is charged or sent.
 - **Shared credits.** Credits shared with you and credits you shared, with how much is left or used, and when each share expires.
+
+![Billing on a phone, with the balance and a purchase card, with the numbers hidden](/help/3-0/billing-phone.png)
 
 If you signed in with Phantom or Solflare and credits are held on that wallet, Billing shows them as, for example, "1.5 credits on your Phantom wallet" with a **Use them** button. Click it and approve in your wallet to use those credits in ArDrive. For credits on a MetaMask wallet, Billing says to share them in the ar.io Console. Purchases you make with those wallets in the ar.io Console show in the ar.io Console.
 
@@ -2598,7 +2602,7 @@ Description: Store websites, scripts, and other text files smaller on Arweave wi
 5. Select **Compress text and code**. The note under it says "Smaller storage for websites and code."
 6. Click **Upload**.
 
-When it is on, **Options** shows **Compressed** in its summary.
+   ![The upload review with Options open, and Upload with thumbnails and Compress text and code selected](/help/3-0/upload-compress.png)
 
 ## When the box appears
 
@@ -2808,12 +2812,18 @@ A password can't be changed or removed later. You can add one to a page that has
 
 1. Unlock the drive. ArDrive says "Unlock the drive to publish it." until you do. See [Your drive password](/help/using-ardrive-apps-getting-started-ardrive-password).
 2. Open the menu of the private drive or folder, and click **Publish to web**.
+
+   ![A private drive's menu with Publish to web](/help/3-0/private-publish-menu.png)
 3. In **How it looks**, fill in the page words.
    - **Title.** Optional. If you leave it empty, the page shows **Private page**.
    - **Description.** Optional.
    - **Password (optional).** Leave it empty to publish with the link only. To use a password, type one or click **Suggest a strong password**. A strength bar shows how strong it is. If the password is easy to guess, select **I understand this password is easy to guess.** to continue.
+
+   ![How it looks for a private drive, with Title, Description, and Password, and a suggested password hidden](/help/3-0/private-publish-look.png)
 4. Click **Next**.
 5. In **Review and publish**, check **What**, **Folders**, **Title**, **Password**, and **Link**. **Password** shows **Set** or **None**. Read the note about what is visible to everyone.
+
+   ![Review and publish for a private drive, with Password set and the note about what is visible to everyone](/help/3-0/private-publish-review.png)
 6. Click **Publish**. Keep the tab open until ArDrive finishes.
 
 When it finishes, **Your page is published** shows the link. The note under it says "This link holds the page's key. Anyone with it can open the page and its updates." Click **Copy link**.
@@ -3019,7 +3029,9 @@ After you [create a drive](/help/using-ardrive-apps-using-ardrive-create-new-dri
    - **License.** Adds a license to the files. Its settings appear under the picker. See [Licensing your data](/help/using-ardrive-apps-actions-licensing-your-data).
    - **Update deployments.** Updates the deployments that use these files.
 
-   **Options** shows a short summary of what is set, such as "CC-BY license · 1 deployment to update".
+   ![Options open, with Upload with thumbnails, Compress text and code, and the License picker](/help/3-0/upload-options.png)
+
+   When **Upload** is waiting on a choice, such as the type of a Creative Commons license, the closed **Options** row says so.
 6. Click **Upload**. The button always says **Upload**. With a Creative Commons license, it waits until you pick a type. To stop with no charge, click **Cancel**.
 
 The cost is a one-time price. Under **Cost**, the review shows **Free** and "Covered by your free upload allowance" when your free upload allowance covers the upload. Otherwise it shows the price and how it is paid, "Paid with Turbo Credits" or "Paid from your wallet". If the upload needs more credits than you have, click **Add credits**. See [Add Turbo Credits and use Billing](/help/using-ardrive-apps-using-ardrive-add-turbo-credits-and-billing).
@@ -3050,6 +3062,12 @@ ArDrive tries to track the status of each transaction in order to let you know w
 
     -   If a file is not mined, the AR payment made for this file is refunded.
 
-Open a file's details with **More info** to see its status in words. When the data is confirmed, the top of the details says "Stored permanently since" and the date, with a **View transaction** link. Until then it says "Being stored permanently" and "Usually within an hour." A failed upload shows neither.
+Open a file's details with **More info** to see its status in words. When the data is confirmed, the top of the details says "Stored permanently since" and the date, with a **View transaction** link.
+
+![A file's details, with Stored permanently since and View transaction](/help/3-0/stored-permanently.png)
+
+Until then, it says "Being stored permanently" and "Usually within an hour." A failed upload shows neither.
 
 In a wide drive list, the **Columns** menu can add **Type**, **Transaction ID**, and **Status** columns. **Status** shows **Pending**, **Permanent**, or **Failed**, and sorting by it puts failed files first.
+
+![A drive list with the Type, Transaction ID, and Status columns turned on](/help/3-0/columns-type-status.png)
