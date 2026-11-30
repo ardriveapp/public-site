@@ -115,6 +115,7 @@
 - [Account and security](https://ardrive.io/help/using-ardrive-apps-using-ardrive-account-and-security/): See how you sign in, download your keyfile, forget remembered drives, and copy your addresses.
 - [Add Turbo Credits and use Billing](https://ardrive.io/help/using-ardrive-apps-using-ardrive-add-turbo-credits-and-billing/): Add Turbo Credits from the upload review or the Billing page, and see how the free upload allowance works.
 - [Attach A Drive](https://ardrive.io/help/using-ardrive-apps-using-ardrive-attach-a-drive/): Attach a drive that someone shared with you, using its drive ID, so it shows in your Shared with me list.
+- [Compress text and code](https://ardrive.io/help/using-ardrive-apps-using-ardrive-compress-text-and-code/): Store websites, scripts, and other text files smaller on Arweave with Compress text and code in the upload review.
 - [Create A Deployment (Arweave Manifest)](https://ardrive.io/help/using-ardrive-apps-using-ardrive-create-an-arweave-manifest/): Create a deployment from a public drive or folder to give its files friendly paths at one Arweave address.
 - [Create a drive](https://ardrive.io/help/using-ardrive-apps-using-ardrive-create-new-drive/): Create a public or private drive for permanent file storage.
 - [Create A Snapshot](https://ardrive.io/help/using-ardrive-apps-using-ardrive-create-a-snapshot/): Create Drive snapshots to speed up future syncing for large public or private Drives.
@@ -122,7 +123,8 @@
 - [New Folders](https://ardrive.io/help/using-ardrive-apps-using-ardrive-new-folders/): Create folders to organize files inside an ArDrive drive.
 - [Open a drive without signing in](https://ardrive.io/help/using-ardrive-apps-using-ardrive-open-a-drive-without-signing-in/): Open a public drive from a link or a drive ID, with no account. A private drive also needs the key it was shared with.
 - [Pin a file](https://ardrive.io/help/using-ardrive-apps-using-ardrive-pin-a-file/): Add a file that is already on Arweave to your drive by its transaction ID, without uploading it again.
-- [Publish to web](https://ardrive.io/help/using-ardrive-apps-using-ardrive-publish-to-web/): Turn a public drive, a folder, or a file into a web page, update it, and find it again in Web pages.
+- [Private pages](https://ardrive.io/help/using-ardrive-apps-using-ardrive-private-pages/): Publish a private drive, folder, or file as a web page that opens only with its link or a password, and learn what visitors see and what stays private.
+- [Publish to web](https://ardrive.io/help/using-ardrive-apps-using-ardrive-publish-to-web/): Turn a drive, a folder, or a file into a web page, update it, and find it again in Web pages.
 - [Share Turbo Credits](https://ardrive.io/help/using-ardrive-apps-using-ardrive-share-turbo-credits/): See the credits shared with you and the credits you shared, and use credits held on a Solana wallet.
 - [The New Button](https://ardrive.io/help/using-ardrive-apps-using-ardrive-the-new-button/): Use New to upload files, make folders, notes, pins, and drives, attach a shared drive, and create deployments or snapshots.
 - [Uploading Files](https://ardrive.io/help/using-ardrive-apps-using-ardrive-uploading-files/): Upload files to a drive, review the one-time storage price, and wait for upload confirmation.
