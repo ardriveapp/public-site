@@ -1105,6 +1105,41 @@
       ]
     },
     {
+      "slug": "using-ardrive-apps-using-ardrive-compress-text-and-code",
+      "title": "Compress text and code",
+      "description": "Store websites, scripts, and other text files smaller on Arweave with Compress text and code in the upload review.",
+      "category": "Using ArDrive Apps",
+      "section": "Using ArDrive",
+      "pathname": "/help/using-ardrive-apps-using-ardrive-compress-text-and-code/",
+      "url": "https://ardrive.io/help/using-ardrive-apps-using-ardrive-compress-text-and-code/",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Compress files when you upload"
+        },
+        {
+          "depth": 2,
+          "text": "When the box appears"
+        },
+        {
+          "depth": 2,
+          "text": "Which files are compressed"
+        },
+        {
+          "depth": 2,
+          "text": "Cost"
+        },
+        {
+          "depth": 2,
+          "text": "Download and open compressed files"
+        },
+        {
+          "depth": 2,
+          "text": "Related"
+        }
+      ]
+    },
+    {
       "slug": "using-ardrive-apps-using-ardrive-create-new-drive",
       "title": "Create a drive",
       "description": "Create a public or private drive for permanent file storage.",
@@ -1176,9 +1211,44 @@
       "headings": []
     },
     {
+      "slug": "using-ardrive-apps-using-ardrive-private-pages",
+      "title": "Private pages",
+      "description": "Publish a private drive, folder, or file as a web page that opens only with its link or a password, and learn what visitors see and what stays private.",
+      "category": "Using ArDrive Apps",
+      "section": "Using ArDrive",
+      "pathname": "/help/using-ardrive-apps-using-ardrive-private-pages/",
+      "url": "https://ardrive.io/help/using-ardrive-apps-using-ardrive-private-pages/",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Link or password"
+        },
+        {
+          "depth": 2,
+          "text": "Publish a private drive or folder"
+        },
+        {
+          "depth": 2,
+          "text": "What visitors see"
+        },
+        {
+          "depth": 2,
+          "text": "What is visible, and what stays private"
+        },
+        {
+          "depth": 2,
+          "text": "Permanence"
+        },
+        {
+          "depth": 2,
+          "text": "Update, copy the link, and find your pages"
+        }
+      ]
+    },
+    {
       "slug": "using-ardrive-apps-using-ardrive-publish-to-web",
       "title": "Publish to web",
-      "description": "Turn a public drive, a folder, or a file into a web page, update it, and find it again in Web pages.",
+      "description": "Turn a drive, a folder, or a file into a web page, update it, and find it again in Web pages.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
       "pathname": "/help/using-ardrive-apps-using-ardrive-publish-to-web/",
@@ -1195,6 +1265,10 @@
         {
           "depth": 2,
           "text": "Publish a folder"
+        },
+        {
+          "depth": 2,
+          "text": "Publish a private drive or folder"
         },
         {
           "depth": 2,
