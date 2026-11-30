@@ -1166,6 +1166,10 @@ This setting is for advanced users. Changing it can affect loading, syncing, pre
 
 ![Switch gateway, with the Gateway URL field and Choose an ar.io gateway](/help/3-0/switch-gateway.png)
 
+![Choose an ar.io gateway, with Search gateways and the list of gateways](/help/3-0/choose-gateway.png)
+
+![Turbo services, with the Upload service URL and the Payment service URL](/help/3-0/turbo-services.png)
+
 Settings says "Advanced. Change these only if you know you need to."
 
 After you change the gateway, run a full resync so ArDrive rebuilds its view. See [Sync Your Drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
@@ -2114,6 +2118,8 @@ The gallery shows a folder as photos, not rows. Photos keep their shape, and doc
 
 In a folder, click **List** or **Gallery** in the folder bar. ArDrive remembers your choice for each drive.
 
+![A folder in Gallery view, with the List and Gallery switch in the folder bar](/help/3-0/gallery-switch.png)
+
 ## What the gallery shows
 
 - Folders come first, then files grouped by month, in the order the list uses.
@@ -2122,12 +2128,16 @@ In a folder, click **List** or **Gallery** in the folder bar. ArDrive remembers 
 - Each month has a circle. Click it to select every item in that month.
 - A tile that is still uploading says **Upload pending**. A tile that can't load says **Could not load**.
 
+![A gallery with a month header, justified rows of photos, and tiles for two documents](/help/3-0/gallery-months.png)
+
 ## Select and open
 
 - Click a tile to select it. Double-click it, or tap it, or press Enter, to open it. A photo opens in full screen.
 - Hold Shift, or Ctrl or Cmd, to select several tiles. Press Escape to clear the selection.
 - Use the arrow keys to move between tiles.
 - Right-click a tile, or open its menu, for the same menu as a row in the list.
+
+![A gallery with every item in the month selected](/help/3-0/gallery-select.png)
 
 ## Move through photos in full screen
 
@@ -2138,6 +2148,10 @@ Full screen follows the order you see: the months in the gallery, or the sort of
 - On a phone, swipe left or right to move, and swipe down to close.
 - To zoom, pinch, double-tap or double-click, or hold Ctrl or Cmd and use the mouse wheel. While you are zoomed in, a drag moves the photo around.
 
+![A photo in full screen, with the previous and next arrows](/help/3-0/gallery-fullscreen.png)
+
+![The first photo in full screen, with only the next arrow](/help/3-0/gallery-fullscreen-first.png)
+
 The thumbnail shows at once, and the original fades in over it. On a phone, a full-screen photo follows the way you hold the phone.
 
 ## Gallery on a phone
@@ -2147,15 +2161,26 @@ The thumbnail shows at once, and the original fades in over it. On a phone, a fu
 - While photos are selected, a bar at the bottom replaces **New**. It shows "3 selected" and has **Download**, **Move**, and a menu with **Add license**. Only the drive owner sees **Move** and **Add license**. Click **×** to clear the selection.
 - Back clears the selection first, and stays in the folder. A second Back leaves.
 
+![The gallery on a phone at three photo sizes](/help/3-0/gallery-phone-sizes.png)
+
+![The selection bar on a phone, with 3 selected, Download, Move, and a menu with Add license](/help/3-0/gallery-selection-bar.png)
+
 On a computer, the rows fit the window. Use your browser's zoom to make the photos larger or smaller.
 
 ## Make thumbnails for older photos
 
 The gallery uses thumbnails so that it loads fast. New photos get them when you upload with **Upload with thumbnails**. See [Uploading files](/help/using-ardrive-apps-using-ardrive-uploading-files). Older photos may not have them.
 
-If you own the drive and a folder has images without thumbnails, a notice above the gallery says, for example, "7 images here need thumbnails." Click **Make thumbnails**, or click **Not now** to hide the notice for that folder on this device. You can also open **Make thumbnails** from the menu of a folder, or of a drive for its top folder.
+If you own the drive and a folder has images without thumbnails, a notice above the gallery says, for example, "7 images here need thumbnails." Click **Make thumbnails**, or click **Not now** to hide the notice for that folder on this device.
+
+![The notice 7 images here need thumbnails, with Make thumbnails](/help/3-0/gallery-thumbnails-notice.png)
+
+You can also open **Make thumbnails** from the menu of a folder, or of a drive for its top folder.
 
 1. Read the review. It says how many images it will work on, and the cost. When your free upload allowance covers it, it says **Free**. Otherwise it uses Turbo Credits, and you can click **Add credits**. On a public drive, it says "Thumbnails of public files are public too."
+
+   ![The Make thumbnails review, with the number of images, the note about public files, and Free](/help/3-0/make-thumbnails-review.png)
+
 2. Click **Make thumbnails**.
 3. The dialog counts the images as it works, such as "6 of 18". Each photo's thumbnail appears in the gallery as it is made.
 4. Click **Stop** to stop. The ones in progress finish, and ArDrive keeps them.
@@ -2166,7 +2191,11 @@ In a private drive, ArDrive downloads and decrypts each original, so it works on
 
 ## Stored permanently since
 
-Open a photo's details with **More info**. At the top, "Stored permanently since" and a date show when its data was confirmed on Arweave, with a **View transaction** link. Until then, the details say "Being stored permanently" and "Usually within an hour."
+Open a photo's details with **More info**. At the top, "Stored permanently since" and a date show when its data was confirmed on Arweave, with a **View transaction** link.
+
+![A photo's details, with Stored permanently since and View transaction](/help/3-0/stored-permanently.png)
+
+Until then, the details say "Being stored permanently" and "Usually within an hour."
 
 ---
 
@@ -2242,6 +2271,8 @@ You can also add a license while you upload. Open **Options** in the upload revi
 On a phone, select photos in a gallery, open the menu on the selection bar, and click **Add license**.
 
 ![Add license, with the files, the license settings, and a cost of Free](/help/3-0/license-review.png)
+
+![Add license with the Universal Data License, with License fee, Currency, Commercial use, and Derivations](/help/3-0/license-udl.png)
 
 ## What a license costs
 
@@ -2483,6 +2514,8 @@ ArDrive remembers your account on this device. The next time you open it, **Welc
 ![The Welcome back panel asking for a password](/help/3-0/signin-welcome-back.png)
 
 To use another account, click **Use a different account**. ArDrive asks **Use a different account?** and says "This removes the wallet from this device." Click **Forget wallet** to continue. Your drives and files stay on Arweave. You need your keyfile or recovery phrase to sign in again.
+
+![The Use a different account question, with Cancel and Forget wallet](/help/3-0/forget-wallet.png)
 
 To learn how keyfiles work, see [How do keyfile and recovery phrase login work](/help/faqs-faq-how-do-keyfile-and-seed-phrase-login-work).
 
@@ -2922,11 +2955,13 @@ ArDrive refreshes the price before you pay and never pays an expired quote. If y
 
 Open **Billing** from your profile panel.
 
-![The Billing page balance, with the numbers hidden](/help/3-0/billing-balance.png)
+![The Billing page, with the Turbo Credits balance and the Purchases table, with the numbers hidden](/help/3-0/billing-balance.png)
 
 - **Balance.** Your **Turbo Credits** and about how much storage they buy. If credits are shared with you, ArDrive splits the balance into yours and shared with you. It also shows your AR, which pays for uploads directly.
 - **Purchases.** Each purchase with its type (such as **Card** or **Crypto**), amount, date, receipt, and credits, newest first. On a wide screen the purchases are a table across the page. On a phone each purchase is a short card. Click **Load more** for older purchases, and **Download CSV** to save them. If you sign in with Wander, click **Show my purchases** and approve in Wander. Wander says nothing is charged or sent.
 - **Shared credits.** Credits shared with you and credits you shared, with how much is left or used, and when each share expires.
+
+![Billing on a phone, with the balance and a purchase card, with the numbers hidden](/help/3-0/billing-phone.png)
 
 If you signed in with Phantom or Solflare and credits are held on that wallet, Billing shows them as, for example, "1.5 credits on your Phantom wallet" with a **Use them** button. Click it and approve in your wallet to use those credits in ArDrive. For credits on a MetaMask wallet, Billing says to share them in the ar.io Console. Purchases you make with those wallets in the ar.io Console show in the ar.io Console.
 
@@ -3003,7 +3038,7 @@ Description: Store websites, scripts, and other text files smaller on Arweave wi
 5. Select **Compress text and code**. The note under it says "Smaller storage for websites and code."
 6. Click **Upload**.
 
-When it is on, **Options** shows **Compressed** in its summary.
+   ![The upload review with Options open, and Upload with thumbnails and Compress text and code selected](/help/3-0/upload-compress.png)
 
 ## When the box appears
 
@@ -3080,6 +3115,8 @@ You can create a deployment only in a public drive.
 5. Optional: enter a **Fallback page (optional)**. This is the transaction ID of the file that opens when a path isn't found, such as a 404 page. ArDrive says "Invalid transaction ID" if the ID isn't valid.
 6. Click **Review**.
 7. Review the deployment. ArDrive shows its size and its **Cost**. A small deployment is usually free when your free upload allowance covers it. The review then shows **Free** and says "Covered by your free upload allowance". A larger deployment costs Turbo Credits.
+
+   ![Create deployment, with the size, the cost of Free, and Create deployment](/help/3-0/deployment-review.png)
 8. Optional: open **Give it a name like yours.ar.io** to point a name you own at it. See [Names](/help/using-ardrive-apps-using-ardrive-names).
 9. Click **Create deployment**. The dialog stays open while ArDrive prepares, uploads, and creates the deployment.
 
@@ -3112,6 +3149,8 @@ After you change the files, create a deployment again with the same name. ArDriv
 **New**, **Advanced**, **Import from deployment** adds the files that an existing deployment lists to your drive.
 
 1. In **Deployment ID**, enter the ID of the deployment. ArDrive says "Enter the ID of the deployment to import files from."
+
+   ![Import from deployment, with the Deployment ID field](/help/3-0/import-deployment.png)
 2. In **Review files**, check how many files will be imported. If some files already exist in the folder, ArDrive lists them and asks "Replace them?" Click **Replace files** to replace them.
 3. Click **Import**.
 
@@ -3173,6 +3212,9 @@ Snapshots help users with large drives. You can create them for public and priva
 1.  Open the drive, click **New**, click **Advanced**, and click **New snapshot**. You can also click the menu at the right of the drive name, and click **Create snapshot**.
 2.  ArDrive prepares the snapshot. It says "This saves a snapshot of this drive to Arweave, so it loads much faster wherever you sign in. It is permanent and cannot be removed." For a private drive, it adds that the snapshot is encrypted with your drive key.
 3.  Check the summary: **Drive**, **Items**, **Size**, and **Blocks**, with the cost.
+
+    ![Create snapshot, with the drive, the number of items, the blocks, and the cost of Free](/help/3-0/snapshot-create.png)
+
 4.  Click **Create snapshot**. When it finishes, ArDrive says **Snapshot created** and "Your snapshot of" the drive "is on its way to Arweave." ArDrive uses it to load the drive faster once it's confirmed. You can follow it in the drive's **Snapshots** tab.
 
 If the drive takes a long time to sync, ArDrive can offer **Make this drive load faster** and a snapshot. Click **Not now** to skip it.
@@ -3404,12 +3446,18 @@ A password can't be changed or removed later. You can add one to a page that has
 
 1. Unlock the drive. ArDrive says "Unlock the drive to publish it." until you do. See [Your drive password](/help/using-ardrive-apps-getting-started-ardrive-password).
 2. Open the menu of the private drive or folder, and click **Publish to web**.
+
+   ![A private drive's menu with Publish to web](/help/3-0/private-publish-menu.png)
 3. In **How it looks**, fill in the page words.
    - **Title.** Optional. If you leave it empty, the page shows **Private page**.
    - **Description.** Optional.
    - **Password (optional).** Leave it empty to publish with the link only. To use a password, type one or click **Suggest a strong password**. A strength bar shows how strong it is. If the password is easy to guess, select **I understand this password is easy to guess.** to continue.
+
+   ![How it looks for a private drive, with Title, Description, and Password, and a suggested password hidden](/help/3-0/private-publish-look.png)
 4. Click **Next**.
 5. In **Review and publish**, check **What**, **Folders**, **Title**, **Password**, and **Link**. **Password** shows **Set** or **None**. Read the note about what is visible to everyone.
+
+   ![Review and publish for a private drive, with Password set and the note about what is visible to everyone](/help/3-0/private-publish-review.png)
 6. Click **Publish**. Keep the tab open until ArDrive finishes.
 
 When it finishes, **Your page is published** shows the link. The note under it says "This link holds the page's key. Anyone with it can open the page and its updates." Click **Copy link**.
@@ -3676,7 +3724,9 @@ After you [create a drive](/help/using-ardrive-apps-using-ardrive-create-new-dri
    - **License.** Adds a license to the files. Its settings appear under the picker. See [Licensing your data](/help/using-ardrive-apps-actions-licensing-your-data).
    - **Update deployments.** Updates the deployments that use these files.
 
-   **Options** shows a short summary of what is set, such as "CC-BY license · 1 deployment to update".
+   ![Options open, with Upload with thumbnails, Compress text and code, and the License picker](/help/3-0/upload-options.png)
+
+   When **Upload** is waiting on a choice, such as the type of a Creative Commons license, the closed **Options** row says so.
 6. Click **Upload**. The button always says **Upload**. With a Creative Commons license, it waits until you pick a type. To stop with no charge, click **Cancel**.
 
 The cost is a one-time price. Under **Cost**, the review shows **Free** and "Covered by your free upload allowance" when your free upload allowance covers the upload. Otherwise it shows the price and how it is paid, "Paid with Turbo Credits" or "Paid from your wallet". If the upload needs more credits than you have, click **Add credits**. See [Add Turbo Credits and use Billing](/help/using-ardrive-apps-using-ardrive-add-turbo-credits-and-billing).
@@ -3707,9 +3757,15 @@ ArDrive tries to track the status of each transaction in order to let you know w
 
     -   If a file is not mined, the AR payment made for this file is refunded.
 
-Open a file's details with **More info** to see its status in words. When the data is confirmed, the top of the details says "Stored permanently since" and the date, with a **View transaction** link. Until then it says "Being stored permanently" and "Usually within an hour." A failed upload shows neither.
+Open a file's details with **More info** to see its status in words. When the data is confirmed, the top of the details says "Stored permanently since" and the date, with a **View transaction** link.
+
+![A file's details, with Stored permanently since and View transaction](/help/3-0/stored-permanently.png)
+
+Until then, it says "Being stored permanently" and "Usually within an hour." A failed upload shows neither.
 
 In a wide drive list, the **Columns** menu can add **Type**, **Transaction ID**, and **Status** columns. **Status** shows **Pending**, **Permanent**, or **Failed**, and sorting by it puts failed files first.
+
+![A drive list with the Type, Transaction ID, and Status columns turned on](/help/3-0/columns-type-status.png)
 
 ---
 
