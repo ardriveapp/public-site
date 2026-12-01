@@ -9,9 +9,18 @@ section: "Using ArDrive"
 
 **QuickSync** a roll up of your Drive's ArFS metadata into a single snapshot, meaning much faster syncing times for your Drive in future sessions.
 
-This feature greatly improves the experience of power users with large Drives, all thanks to the ArFS protocol. Snapshots can be created for both your public & private Drives and decreases the sync time needed when you share/attach Drives with snapshots.
+Snapshots help users with large drives. You can create them for public and private drives. They shorten the sync time of a drive you share or attach.
 
-1.  Select the Drive you want to create a snap shot for, hit the **New** button, and select **Advanced**, and **New Snapshot**.
-2.  Select **proceed**.
-3.  ArDrive determines the size & cost of uploading the Snapshot, click **upload** to proceed.
-4.  Your Snapshot is created & the next time you login, you'll notice faster Drive syncing.
+1.  Open the drive, click **New**, click **Advanced**, and click **New snapshot**. You can also click the menu at the right of the drive name, and click **Create snapshot**.
+2.  ArDrive prepares the snapshot. It says "This saves a snapshot of this drive to Arweave, so it loads much faster wherever you sign in. It is permanent and cannot be removed." For a private drive, it adds that the snapshot is encrypted with your drive key.
+3.  Check the summary: **Drive**, **Items**, **Size**, and **Blocks**, with the cost.
+
+    ![Create snapshot, with the drive, the number of items, the blocks, and the cost of Free](/help/3-0/snapshot-create.png)
+
+4.  Click **Create snapshot**. When it finishes, ArDrive says **Snapshot created** and "Your snapshot of" the drive "is on its way to Arweave." ArDrive uses it to load the drive faster once it's confirmed. You can follow it in the drive's **Snapshots** tab.
+
+If the drive takes a long time to sync, ArDrive can offer **Make this drive load faster** and a snapshot. Click **Not now** to skip it.
+
+ArDrive can't make a snapshot while the drive has changes that aren't confirmed. It says "Some changes to this drive aren't confirmed yet. Try again in a few minutes." If it says "Sync this drive first, so the snapshot includes everything in it.", run **Sync this drive** and try again. If you don't have enough AR or Turbo Credits, ArDrive says so, and you can add credits first.
+
+Syncing from snapshots is on by default. To change it, open **Settings** and see **Sync from snapshots**. See [Sync Your Drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
