@@ -22,6 +22,7 @@ function getMdxFiles(dir) {
 
 function normalizeText(value) {
   return String(value ?? "")
+    .replace(/\r\n?/g, "\n")
     .replace(/\u00a0/g, " ")
     .replace(/[ \t]+\n/g, "\n")
     .trim();
