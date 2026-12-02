@@ -1734,7 +1734,7 @@ To view all the paths of a manifest, use the \`raw\` endpoint followed by the ma
 
 # Ready to start?
 
-ArDrive is an easy way to create a manifest out of a Drive or Folder from the NEW button. Check out how to [create an Arweave Manifest](/help/using-ardrive-apps-using-ardrive-create-an-arweave-manifest/) with ArDrive Web.
+ArDrive is an easy way to create a manifest out of a Drive or Folder: click **New**, click **Advanced**, and click **New deployment**. ArDrive calls these manifests deployments. Check out how to [create a deployment](/help/using-ardrive-apps-using-ardrive-create-an-arweave-manifest/) with ArDrive Web.
 
 For a more advanced Manifest creation experience, like creating manifests out of Private ArDrive Data or totally customizing a manifest to use any Arweave Transaction ID or friendly name, visit our [docs portal](https://docs.ardrive.io/docs/cli/using-the-cli.html#uploading-manifests).
 
