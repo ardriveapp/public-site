@@ -1532,6 +1532,53 @@
       ]
     },
     {
+      "slug": "using-ardrive-apps-using-ardrive-private-apps",
+      "title": "Private apps",
+      "description": "Publish a private folder as a web app that opens only with its link, or its link and a password. Learn how to publish, share, and update it, and what it does not protect.",
+      "category": "Using ArDrive Apps",
+      "section": "Using ArDrive",
+      "pathname": "/help/using-ardrive-apps-using-ardrive-private-apps/",
+      "url": "https://ardrive.io/help/using-ardrive-apps-using-ardrive-private-apps/",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Private app or private page"
+        },
+        {
+          "depth": 2,
+          "text": "Publish a private app"
+        },
+        {
+          "depth": 3,
+          "text": "If ArDrive won't publish"
+        },
+        {
+          "depth": 2,
+          "text": "Share the app"
+        },
+        {
+          "depth": 2,
+          "text": "What visitors see"
+        },
+        {
+          "depth": 3,
+          "text": "Remember on this device"
+        },
+        {
+          "depth": 3,
+          "text": "Open this in a regular browser window"
+        },
+        {
+          "depth": 2,
+          "text": "Update an app"
+        },
+        {
+          "depth": 2,
+          "text": "What it protects, and what it doesn't"
+        }
+      ]
+    },
+    {
       "slug": "using-ardrive-apps-using-ardrive-private-pages",
       "title": "Private pages",
       "description": "Publish a private drive, folder, or file as a web page that opens only with its link or a password, and learn what visitors see and what stays private.",

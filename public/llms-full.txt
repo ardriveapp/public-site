@@ -75,6 +75,7 @@
 - [New Folders](https://ardrive.io/help/using-ardrive-apps-using-ardrive-new-folders/): Create folders to organize files inside an ArDrive drive.
 - [Open a drive without signing in](https://ardrive.io/help/using-ardrive-apps-using-ardrive-open-a-drive-without-signing-in/): Open a public drive from a link or a drive ID, with no account. A private drive also needs the key it was shared with.
 - [Pin a file](https://ardrive.io/help/using-ardrive-apps-using-ardrive-pin-a-file/): Add a file that is already on Arweave to your drive by its transaction ID, without uploading it again.
+- [Private apps](https://ardrive.io/help/using-ardrive-apps-using-ardrive-private-apps/): Publish a private folder as a web app that opens only with its link, or its link and a password. Learn how to publish, share, and update it, and what it does not protect.
 - [Private pages](https://ardrive.io/help/using-ardrive-apps-using-ardrive-private-pages/): Publish a private drive, folder, or file as a web page that opens only with its link or a password, and learn what visitors see and what stays private.
 - [Publish to web](https://ardrive.io/help/using-ardrive-apps-using-ardrive-publish-to-web/): Turn a drive, a folder, or a file into a web page, update it, and find it again in Web pages.
 - [Share Turbo Credits](https://ardrive.io/help/using-ardrive-apps-using-ardrive-share-turbo-credits/): See the credits shared with you and the credits you shared, and use credits held on a Solana wallet.
@@ -3420,6 +3421,141 @@ A pinned web page can show in [Web pages](/help/using-ardrive-apps-using-ardrive
 
 ---
 
+# Private apps
+
+Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-private-apps/
+Category: Using ArDrive Apps
+Section: Using ArDrive
+Description: Publish a private folder as a web app that opens only with its link, or its link and a password. Learn how to publish, share, and update it, and what it does not protect.
+
+A private app is a private folder that runs as a website. Only people with its link, or its link and a password, can open it. Every file stays encrypted on Arweave. The visitor's browser decrypts what the app asks for.
+
+## Private app or private page
+
+- **A private page** shows a folder's files in ArDrive. Visitors browse, search, preview, and download. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
+- **A private app** runs the folder as a site. The folder needs its own `index.html`. Visitors see your pages and scripts, not a file list.
+
+Both need no ArDrive account to open.
+
+## Publish a private app
+
+1. Unlock the private drive. See [Your drive password](/help/using-ardrive-apps-getting-started-ardrive-password).
+2. Open the menu of the private drive or folder, and click **Publish to web**.
+3. Choose **App**, then click **Next**. The note says "People open the folder as a website."
+
+   ![Publish to web with Page and App, and App chosen](/help/3-0/private-app-choose.png)
+
+4. In **How it looks**, fill in the words and choose how it opens.
+   - **Title.** Optional. If you leave it empty, the app shows **Private app**.
+   - **Description.** Optional.
+   - **Index file.** The file people see first. The default is `index.html`.
+   - **Single-page app.** A path the app doesn't have opens the index. Use it for apps that handle their own routes.
+
+   ![How it looks for an app, with Title, Description, Index file, and Single-page app](/help/3-0/private-app-look.png)
+
+5. In **How people open it**, choose one.
+   - **Link.** Anyone with the link can open the app.
+   - **Password.** The link is safe to post. People also need the password. Type one or click **Suggest a strong password**.
+
+   ![How people open it, with Link and Password, and the password field](/help/3-0/private-app-opens.png)
+
+6. Click **Next**.
+7. In **Review and publish**, check **What**, **Title**, **Index**, **Opens with**, and **Link**. Read the note about what is visible to everyone. Under **Left out**, ArDrive lists hidden files and files that aren't confirmed yet.
+
+   ![Review and publish for an app, with Index, Opens with, and the note about what is visible to everyone](/help/3-0/private-app-review.png)
+
+8. Click **Publish**. Keep the tab open until ArDrive finishes.
+
+The review shows the **Cost**. A small app can be covered by your free upload allowance. A larger one costs Turbo Credits. See [Add Turbo Credits and use Billing](/help/using-ardrive-apps-using-ardrive-add-turbo-credits-and-billing).
+
+A password can't be changed or removed later. Keep a copy.
+
+### If ArDrive won't publish
+
+ArDrive tells you why and what to do. Common causes:
+
+- There's no index file in the folder. Add it, or choose another one.
+
+  ![Publish to web saying there is no index.html in this folder](/help/3-0/private-app-no-index.png)
+
+- A file isn't confirmed on Arweave yet. Try again, usually within an hour.
+- Two files would share one path. Rename one of them.
+- A name uses a character an app can't serve, or the folder has more than 20,000 files.
+
+If your app has its own service worker, it won't run. The app opens without it.
+
+## Share the app
+
+When it finishes, **Published to web** shows the link. Click **Copy link**, or **Open app**.
+
+- With **Link**, the link holds the app's key. ArDrive says "This link holds the app's key. Anyone with it can open the app, its updates, and earlier and later versions of these files." Send it only to people you trust.
+- With **Password**, the link is safe to post. Send the password in a separate message.
+
+To find the app later, open **Web pages**. See [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages).
+
+![Published to web, with the link, Update, Done, and Open app](/help/3-0/private-app-published.png)
+
+## What visitors see
+
+Visitors need no ArDrive account.
+
+- **With the whole link,** the app asks them to click **Open**. The screen says "Your link opens it."
+- **With a password,** the screen says "Enter the password to open it." They type it and click **Open**.
+- **If it doesn't open,** the screen says "That didn't open this app."
+
+![The unlock screen for a link, with Remember on this device and Open](/help/3-0/private-app-visitor-unlock-link.png)
+
+![The unlock screen for a password, with the Password field and Open](/help/3-0/private-app-visitor-unlock-password.png)
+
+The key and the password stay in the visitor's browser. They are never sent to ArDrive.
+
+The first open can take a moment. Large files load slowly.
+
+### Remember on this device
+
+Visitors can select **Remember on this device**. The app then opens again without asking. It is off by default.
+
+Anyone using that browser can open the app. To forget it, open the address shown on the unlock screen, which ends in `/_pa/lock`. ArDrive asks "Forget on this device?" Click **Forget**. The visitor needs the password or the link again.
+
+![Forget on this device, with the Forget button](/help/3-0/private-app-visitor-forget.png)
+
+### Open this in a regular browser window
+
+Some browsers can't run a private app. Private windows and some in-app browsers are examples. The screen says "Open this in a regular browser window." Click **Copy link**, then open the link in Safari or Chrome.
+
+![Open this in a regular browser window, with Copy link](/help/3-0/private-app-visitor-regular-window.png)
+
+## Update an app
+
+1. Sync the drive if ArDrive asks. It says "Sync this drive first, so nothing in it is left out."
+2. Open the menu of the published folder and click **Published to web**.
+3. Choose **App**, then click **Next**.
+4. In **Published to web**, click **Update**. In **Update app**, follow the steps, then click **Publish**.
+
+An update gets a new link with the same key and password. Earlier links keep working.
+
+- If the app has no password, you can add one in the update. People with an earlier link can still open it without the password.
+- If it has a password, ArDrive says "This app opens with a password. It can't be changed or removed."
+
+If a name points at the app, it moves to the new link.
+
+## What it protects, and what it doesn't
+
+Visible to everyone: the title, the description, the images you add, and that the app exists. File names, folder names, and the files stay private.
+
+Read these before you publish.
+
+- **Access can't be taken back.** Anyone who can open one version keeps access to it. They can also read earlier and later versions of its files, even after you update or remove them.
+- **There is no unpublish.** You can't lock an app again for people who already have the link.
+- **A name or sandbox subdomain isolates an app. A path link doesn't.** An app opened at its own address, such as `yourname.ar.io`, is separate from every other page. An app opened by a path on a shared gateway address can share a browser origin with other published pages. Its scripts could then reach another page that is open on the same device. Point a name you own at the app to avoid this. See [Names](/help/using-ardrive-apps-using-ardrive-names).
+- **The gateway is trusted.** A gateway serves the unlock screen and the loader that decrypts the files. A hostile gateway could serve a changed loader and read the key. ArDrive checks its own copy of those files when you publish. That doesn't protect visitors from a gateway that changes them later.
+
+Publish a private app only for people you trust with those files, now and later.
+
+See also [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web) and [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages).
+
+---
+
 # Private pages
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-private-pages/
@@ -3428,6 +3564,8 @@ Section: Using ArDrive
 Description: Publish a private drive, folder, or file as a web page that opens only with its link or a password, and learn what visitors see and what stays private.
 
 A private page is a web page of a private drive, a folder, or a file. Only people with its link or its password can open it. The files stay encrypted on Arweave. You choose who gets the link.
+
+To run a folder as a website, see [Private apps](/help/using-ardrive-apps-using-ardrive-private-apps).
 
 You don't need a private page to share a private drive with a person who uses ArDrive. For that, see [Drive sharing](/help/using-ardrive-apps-actions-drive-sharing). A private page is for people who open a link in a browser and have no ArDrive account.
 
@@ -3560,6 +3698,8 @@ The page holds the folder and everything in it. ArDrive can't publish a folder t
 ## Publish a private drive or folder
 
 Open the menu of a private drive or folder and click **Publish to web**. The steps are the same, with a few more choices. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
+
+To run a private folder as a website, choose **App**. See [Private apps](/help/using-ardrive-apps-using-ardrive-private-apps).
 
 ## Publish a file
 
