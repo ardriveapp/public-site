@@ -3505,9 +3505,9 @@ Visitors need no ArDrive account.
 
 ![The unlock screen for a link, with Remember on this device and Open](/help/3-0/private-app-visitor-unlock-link.png)
 
-![The unlock screen for a password, with the Password field and Open](/help/3-0/private-app-visitor-unlock-password.png)
+![The unlock screen for a password, with Remember on this device selected and Copy forget link](/help/3-0/private-app-visitor-unlock-password.png)
 
-The key and the password stay in the visitor's browser. They are never sent to ArDrive.
+The key and the password stay in the visitor's browser.
 
 The first open can take a moment. Large files load slowly.
 
@@ -3515,7 +3515,7 @@ The first open can take a moment. Large files load slowly.
 
 Visitors can select **Remember on this device**. The app then opens again without asking. It is off by default.
 
-Anyone using that browser can open the app. To forget it, open the address shown on the unlock screen, which ends in `/_pa/lock`. ArDrive asks "Forget on this device?" Click **Forget**. The visitor needs the password or the link again.
+Anyone using that browser can then open the app. To be able to undo it, click **Copy forget link** before you open the app, and keep the link. Open it later in the same browser, and click **Forget**. The app then asks for the password or the link again.
 
 ![Forget on this device, with the Forget button](/help/3-0/private-app-visitor-forget.png)
 
