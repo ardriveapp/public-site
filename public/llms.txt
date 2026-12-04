@@ -124,6 +124,7 @@
 - [New Folders](https://ardrive.io/help/using-ardrive-apps-using-ardrive-new-folders/): Create folders to organize files inside an ArDrive drive.
 - [Open a drive without signing in](https://ardrive.io/help/using-ardrive-apps-using-ardrive-open-a-drive-without-signing-in/): Open a public drive from a link or a drive ID, with no account. A private drive also needs the key it was shared with.
 - [Pin a file](https://ardrive.io/help/using-ardrive-apps-using-ardrive-pin-a-file/): Add a file that is already on Arweave to your drive by its transaction ID, without uploading it again.
+- [Private apps](https://ardrive.io/help/using-ardrive-apps-using-ardrive-private-apps/): Publish a private folder as a web app that opens only with its link, or its link and a password. Learn how to publish, share, and update it, and what it does not protect.
 - [Private pages](https://ardrive.io/help/using-ardrive-apps-using-ardrive-private-pages/): Publish a private drive, folder, or file as a web page that opens only with its link or a password, and learn what visitors see and what stays private.
 - [Publish to web](https://ardrive.io/help/using-ardrive-apps-using-ardrive-publish-to-web/): Turn a drive, a folder, or a file into a web page, update it, and find it again in Web pages.
 - [Share Turbo Credits](https://ardrive.io/help/using-ardrive-apps-using-ardrive-share-turbo-credits/): See the credits shared with you and the credits you shared, and use credits held on a Solana wallet.
