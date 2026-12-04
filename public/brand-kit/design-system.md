@@ -286,9 +286,27 @@ Close are dismiss actions: secondary, never red, even when alone. A disabled
 action looks disabled and can't be pressed. Long content scrolls inside the
 dialog and the actions stay reachable.
 
-Errors show inside the dialog that failed (a notice, with a way to fix or
-retry), never as a second dialog on top. On a phone, a dialog may be a bottom
+Work runs inside the dialog too: while it does, the primary shows a spinner
+and Cancel and the close button wait, never a progress dialog on top. Errors
+show inside the dialog that failed (a notice, with a way to fix or retry),
+never as a second dialog on top. On a phone, a dialog may be a bottom
 sheet with the same title, spacing and action row.
+
+A dialog's primary action keeps its name: Upload stays Upload. Settings that
+only some people change sit in the dialog itself, folded away (below), not in
+a step of their own behind Next or Configure.
+
+### Disclosure rows
+
+An optional part of a dialog folded to one 40 px row: an 18 px icon in
+`icon-mid`, the title in paragraph-normal SemiBold `text-high`, a summary of
+what is set in paragraph-small SemiBold `text-low` (items separated by a
+drawn dot), and a chevron at the right that turns when it opens. Opened, the
+summary gives way and the content shows under the title, lined up with it.
+Rows stack with no gap between them and no box around them, so a dialog's
+optional parts read as one list. A row with nothing to open shows a link at
+its right instead of the chevron, such as "Get a name". It is reachable by
+keyboard and announced as an expandable button.
 
 ### Text fields
 
@@ -363,10 +381,17 @@ good:
   device has synced the drive, only what doesn't need its contents shows.
 - **Folder:** Open | Share, Publish to web | Download | Rename, Move, Add
   license, Hide | More info.
-- **File:** Preview | Share, Publish to web | Download | Rename (Edit for a
+- **File:** Preview | Share, Copy file link, File link QR code, Publish to web | Download | Rename (Edit for a
   note), Move, Add license, Hide | Check upload status (while it uploads),
   More info. A file's name is set inside Publish to web; where nothing
-  publishes, Add name stands in its place.
+  publishes, Add name stands in its place. Copy file link (the file's data
+  on the gateway) and the QR code of that link (File link QR code, so it is not
+  mistaken for Share's) show only for a public file whose data is on the
+  network, never a private or a pending one.
+
+On a published page, where Share is Copy link, Show QR code follows Copy link in
+the drive, folder and file menus. A QR code next to a Copy link in a dialog is an
+icon button after it, the same everywhere.
 
 A menu that picks a value uses choice rows: 40 px tall, a 16 px slot before
 the label that holds a tick on the current value (so labels line up), the
