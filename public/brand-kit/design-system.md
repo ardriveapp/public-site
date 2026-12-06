@@ -336,10 +336,12 @@ segment is a button for screen readers and says whether it is chosen.
 ### Notices
 
 A message with a meaning: info, warning, error or success, from section 2.3.
-A 20 px status icon, an optional SemiBold title, the text in `text-high`, an
-optional compact action and close button. Inline it is a box with radius 8
-and 12 px padding; as a banner it spans the width without corners and with
-16 px side padding.
+A 20 px status icon, an optional SemiBold title, the text in `text-high`, up
+to two compact outline actions and an optional close button. With two, the
+main action is last, as in a dialog's action row, and the pair wraps under
+the text together on a narrow screen. Inline it is a box with radius 8 and
+12 px padding; as a banner it spans the width without corners and with 16 px
+side padding.
 
 ### Links
 
