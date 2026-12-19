@@ -5,6 +5,7 @@ import { getHelpArticle, getHelpSlugs } from "@/lib/help";
 import { compileMDX } from "@/lib/mdx";
 import { buildMetadata } from "@/lib/metadata";
 import { YouTubeEmbed } from "@/components/help/YouTubeEmbed";
+import { HelpClip } from "@/components/help/HelpClip";
 import { SITE_CONTAINER_CLASS } from "@/components/site-container";
 
 interface PageProps {
@@ -36,7 +37,7 @@ export default async function HelpArticlePage({ params }: PageProps) {
 
   if (!article) notFound();
 
-  const { Content } = await compileMDX(article.content, { YouTubeEmbed });
+  const { Content } = await compileMDX(article.content, { YouTubeEmbed, HelpClip });
 
   return (
     <main className="min-h-screen px-4 py-16" style={{ background: "#080808" }}>
