@@ -1,5 +1,5 @@
 ---
-title: "Uploading Files"
+title: "Uploading files"
 description: "Upload files to a drive, review the one-time storage price, and wait for upload confirmation."
 category: "Using ArDrive Apps"
 section: "Using ArDrive"
@@ -9,7 +9,7 @@ After you [create a drive](/help/using-ardrive-apps-using-ardrive-create-new-dri
 
 ## Upload files
 
-1. Open the drive where you want to upload. If you start from **Your drives**, ArDrive asks **Upload to which drive?** Choose a drive.
+1. Open the drive where you want to upload. If you start from **Your drives**, ArDrive asks **Upload to which drive?** Choose a drive. If you start from **Names** or **Web pages**, click **New**, then **Upload files**. ArDrive asks for a drive and a folder. Choose them and click **Upload here**.
 2. Click **New**, then click **Upload files**. To upload a whole folder, click **Upload folder**.
 3. Click **Choose files** and select your files.
 4. In the upload review, check the files, their sizes, and the cost. The review is one screen. It says which folder the files go **To**. It lists the files in one card. If you chose more than five files, it shows the first four and **Show N more**.
@@ -18,7 +18,7 @@ After you [create a drive](/help/using-ardrive-apps-using-ardrive-create-new-dri
 
 5. Optional: open **Options** to set what ArDrive records with the upload.
    - **Upload with thumbnails.** Makes small preview images of your photos. They use your free upload allowance, then Turbo Credits.
-   - **Compress text and code.** Stores text and code files smaller, in a public drive. See [Compress text and code](/help/using-ardrive-apps-using-ardrive-compress-text-and-code).
+   - **Compress text and code.** Stores text and code files smaller, in a public or private drive. On a private drive, ArDrive Desktop, the CLI and older ArDrive versions download these files compressed, so they won't open. See [Compress text and code](/help/using-ardrive-apps-using-ardrive-compress-text-and-code).
    - **License.** Adds a license to the files. Its settings appear under the picker. See [Licensing your data](/help/using-ardrive-apps-actions-licensing-your-data).
    - **Update deployments.** Updates the deployments that use these files.
 
@@ -29,9 +29,20 @@ After you [create a drive](/help/using-ardrive-apps-using-ardrive-create-new-dri
 
 The cost is a one-time price. Under **Cost**, the review shows **Free** and "Covered by your free upload allowance" when your free upload allowance covers the upload. Otherwise it shows the price and how it is paid, "Paid with Turbo Credits" or "Paid from your wallet". If the upload needs more credits than you have, click **Add credits**. See [Add Turbo Credits and use Billing](/help/using-ardrive-apps-using-ardrive-add-turbo-credits-and-billing).
 
+## If a drive isn't synced
+
+The drive picker shows **Not synced on this device** for a drive ArDrive hasn't read yet. Click **Sync** to read it. If ArDrive can't start the sync, it says why:
+
+- "Another sync is running. Try again when it finishes."
+- "Finish the current upload first."
+- "Bring this tab to the front, then try again."
+- "This drive could not be synced. Try again."
+
+The same picker is used to publish and to pin.
+
 ## What file sizes can I upload?
 
-Upload limits depend on upload method, browser, and platform. See [ArDrive App Limits](/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits) for the current limits.
+Upload limits depend on upload method, browser, and platform. See [ArDrive app limits](/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits) for the current limits.
 
 Our calculation of file size may be slightly larger than the file size listed on your computer given the unique way that data is stored and encrypted on the permaweb.
 
@@ -41,7 +52,7 @@ Decentralized, permanent data storage doesn’t happen in an instant. Upload spe
 
 **NOTE:** Do not leave from the uploading screen until the upload completes. If you exit the browser before it has completed your file will not be uploaded. You will not be charged if a file does not fully upload, but any progress towards uploading your file will be lost.
 
-## Understanding File Status
+## Understanding file status
 
 ArDrive tries to track the status of each transaction in order to let you know when your files are stored on the network.
 
