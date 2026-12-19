@@ -1842,7 +1842,6 @@ Each drive, folder, and file has one menu with its actions. The menu is the same
 
 ## Files
 
-{/* SHOT: menu-file.png: a public file's menu showing Copy file link and File link QR code */}
 ![A file's menu](/help/3-0/menu-file.png)
 
 A file's menu has these items:
@@ -2808,7 +2807,7 @@ Change it if someone else might know it. **Drive password** isn't shown if you s
 
 1. Click your account at the top right and click **Account and security**.
 2. Under **Sign in**, find **Drive password** and click **Change**.
-3. In **Change drive password**, enter your **Current password** and a **New password**.
+3. In **Change drive password**, enter your **Current password**, a **New password**, and the new one again in **Confirm password**.
 4. Select the box that says you saved the new password. ArDrive can't recover it.
 5. Click **Change password**.
 6. Check the cost, then click **Change password** again.
@@ -2822,8 +2821,9 @@ If some drives finish later, ArDrive says **Almost done**. Keep ArDrive open. If
 
 A share link made before the change opens the drive only as it was before. ArDrive says "This link is from before the drive's password changed. Ask for a new link."
 
-{/* SHOT: account-drive-password.png: Account and security with the Drive password row and Change button */}
-{/* SHOT: change-drive-password.png: the Change drive password dialog with Current password, New password, and the saved box */}
+![Account and security: the Drive password row with Change](/help/3-0/account-drive-password.png)
+
+![The Change drive password dialog: Current password, New password, Confirm password, and the box to say you saved it](/help/3-0/change-drive-password.png)
 
 ## Unlock a locked drive
 
@@ -2858,8 +2858,6 @@ A drive can show "Some files need another password. Until then, this drive is re
 - Or click **Ignore these**, then **Ignore**. ArDrive says "They won't open on this device, and you can edit the drive again. Only do this if you didn't add them."
 
 **Ignore these** isn't shown when the files come from a finished password change. Then only the new password helps.
-
-{/* SHOT: needs-another-password.png: a drive with the Some files need another password banner, with Unlock and Ignore these */}
 
 ## Remember on this device
 
@@ -3266,8 +3264,6 @@ If you sign in with a keyfile, a recovery phrase, or an ArDrive account, Create 
 - To use another password, click **Choose a new one**. Enter it twice, and select the box that says you saved it. A new drive password also becomes your sign-in password.
 - To go back, click **Keep my sign-in password**.
 
-{/* SHOT: create-drive-password.png: Create drive with a private drive selected, showing the Drive password row with Uses your sign-in password and Choose a new one */}
-
 The drive appears in **Your drives**, and in the sidebar under **Public drives** or **Private drives**. Open it to add folders and upload files. See [Uploading files](/help/using-ardrive-apps-using-ardrive-uploading-files).
 
 ## Before you choose
@@ -3582,9 +3578,6 @@ When it finishes, ArDrive says **Your app is published** and shows the link. Cli
 
 To find the app later, open **Web pages**. See [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages).
 
-{/* SHOT: private-app-published.png: Your app is published, with the link, Copy link, Open app, and Done */}
-![Your app is published, with the link, Copy link, Open app, and Done](/help/3-0/private-app-published.png)
-
 ## What visitors see
 
 Visitors need no ArDrive account.
@@ -3813,13 +3806,7 @@ When you pay with AR, the page opens 15 to 30 minutes after you publish, once th
 
 ## Find your web pages
 
-The **Web pages** list in the sidebar shows everything you have published, with its link and the date of its last update.
-
-1. Click **Web pages** in the sidebar.
-2. Click the menu at the right of a page. See [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages#use-a-page) for each item.
-
-{/* SHOT: web-pages-menu.png: the Web pages list with a row menu open, showing Open page, Copy link, Show QR code, Publish changes, Add name, Open folder */}
-![The Web pages list with a page menu](/help/3-0/web-pages-menu.png)
+**Web pages** in the sidebar lists everything you have published. See [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages).
 
 To publish from this list, click **Publish**, choose a drive, open a folder if you want one, and click **Publish drive**, **Publish folder**, or **Publish file**. Select a file in the list to publish only that file.
 
@@ -3831,11 +3818,11 @@ After you change the files, publish the changes to show them.
 
 1. Click **Web pages** in the sidebar.
 2. Open the page's menu and click **Publish changes**.
-3. Follow the steps, then click **Publish**.
-4. Click **Done** when it finishes.
+3. In **Published to web**, click **Publish changes**.
+4. Follow the steps, then click **Publish**.
+5. Click **Done** when it finishes.
 
-{/* SHOT: publish-update.png: the Published to web dialog with Publish changes and Open page, and the Close button (X) at the top */}
-![The Published to web dialog with Publish changes and Open page](/help/3-0/publish-update.png)
+![The Published to web dialog: the link, Earlier versions, Publish changes, and Open page](/help/3-0/publish-update.png)
 
 Publishing changes gets a new link. Earlier links keep working. If a name points at the page, it moves to the new link.
 
@@ -3865,7 +3852,7 @@ ArDrive makes the code on your device. It doesn't send the link anywhere.
 - **Share dialogs.** Click the QR code icon next to the link. See [File sharing](/help/using-ardrive-apps-actions-file-sharing) and [Drive sharing](/help/using-ardrive-apps-actions-drive-sharing).
 - **Public files.** Open the file's menu and click **File link QR code**. See below.
 
-{/* SHOT: qr-code-dialog.png: the QR code dialog for a web page, with the code, the note under it, the link, Copy link, Download, and Close */}
+![The QR code dialog for a web page, with the link, Copy link, Close, and Download](/help/3-0/qr-code-dialog.png)
 
 ## Use the code
 
@@ -3914,7 +3901,7 @@ Description: Change the theme, sync, upload, and network settings, and use ArDri
 
 Before you sign in, some of these settings are in the settings icon at the top right of the welcome screen. See [Change the gateway URL](/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive#change-the-gateway-before-you-log-in).
 
-{/* SHOT: settings-page.png: the Settings page with Appearance, Sync, Uploads, and Network sections */}
+![The Settings page with Appearance, Sync, Uploads, and Network](/help/3-0/settings-page.png)
 
 ## Appearance
 
@@ -4160,7 +4147,7 @@ A pinned file page and a deployment page have no **Publish changes** item.
 
 Select a row to see its details beside the list.
 
-{/* SHOT: web-pages-menu.png: a row menu open with Show QR code and, for a name on an earlier version, Move to newest version */}
+![A page's menu in Web pages: Open page, Copy link, Show QR code, Publish changes, Add name, Open folder](/help/3-0/web-pages-menu.png)
 
 ## Publish from this page
 
