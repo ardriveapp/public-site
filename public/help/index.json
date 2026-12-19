@@ -70,7 +70,7 @@
     },
     {
       "slug": "ardrive-as-a-platform-arweave-file-system-drive-entity",
-      "title": "Drive Entity",
+      "title": "Drive entity",
       "description": "Technical overview of the ArFS Drive entity and root folder relationship.",
       "category": "ArDrive as a Platform",
       "section": "Arweave File System",
@@ -80,7 +80,7 @@
     },
     {
       "slug": "ardrive-as-a-platform-arweave-file-system-move-file",
-      "title": "Move File",
+      "title": "Move file",
       "description": "Technical overview of how ArFS represents moving files within a Drive.",
       "category": "ArDrive as a Platform",
       "section": "Arweave File System",
@@ -90,7 +90,7 @@
     },
     {
       "slug": "ardrive-as-a-platform-arweave-file-system-move-folder",
-      "title": "Move Folder",
+      "title": "Move folder",
       "description": "Technical overview of how ArFS represents moving folders within a Drive.",
       "category": "ArDrive as a Platform",
       "section": "Arweave File System",
@@ -100,7 +100,7 @@
     },
     {
       "slug": "ardrive-as-a-platform-arweave-file-system-rename-drive",
-      "title": "Rename Drive",
+      "title": "Rename drive",
       "description": "Technical overview of how ArFS represents Drive renames.",
       "category": "ArDrive as a Platform",
       "section": "Arweave File System",
@@ -110,7 +110,7 @@
     },
     {
       "slug": "ardrive-as-a-platform-arweave-file-system-rename-file",
-      "title": "Rename File",
+      "title": "Rename file",
       "description": "Technical overview of how ArFS represents file renames.",
       "category": "ArDrive as a Platform",
       "section": "Arweave File System",
@@ -120,7 +120,7 @@
     },
     {
       "slug": "ardrive-as-a-platform-arweave-file-system-rename-folder",
-      "title": "Rename Folder",
+      "title": "Rename folder",
       "description": "Technical overview of how ArFS represents folder renames.",
       "category": "ArDrive as a Platform",
       "section": "Arweave File System",
@@ -130,7 +130,7 @@
     },
     {
       "slug": "ardrive-as-a-platform-arweave-file-system-schema-diagrams",
-      "title": "Schema Diagrams",
+      "title": "Schema diagrams",
       "description": "Technical diagrams for public and private ArFS Drive structures.",
       "category": "ArDrive as a Platform",
       "section": "Arweave File System",
@@ -149,7 +149,7 @@
     },
     {
       "slug": "ardrive-as-a-platform-arweave-file-system-update-file-version",
-      "title": "Update File Version",
+      "title": "Update file version",
       "description": "Technical overview of how ArFS represents new file versions.",
       "category": "ArDrive as a Platform",
       "section": "Arweave File System",
@@ -159,7 +159,7 @@
     },
     {
       "slug": "faqs-faq-ardrive-on-the-permaweb-dapp",
-      "title": "ArDrive On The Permaweb",
+      "title": "ArDrive on the permaweb",
       "description": "Use the permanent ArDrive dApp entry point on the permaweb.",
       "category": "FAQs",
       "section": "FAQ",
@@ -178,7 +178,7 @@
       "headings": [
         {
           "depth": 2,
-          "text": "Credits, Payments, and Receipts"
+          "text": "Turbo Credits, Payments, and Receipts"
         },
         {
           "depth": 2,
@@ -196,7 +196,7 @@
     },
     {
       "slug": "faqs-faq-arweave-wallets",
-      "title": "Arweave Wallets",
+      "title": "Arweave wallets",
       "description": "Common questions about Arweave wallets, recovery phrases, and logging in to ArDrive.",
       "category": "FAQs",
       "section": "FAQ",
@@ -206,7 +206,7 @@
     },
     {
       "slug": "faqs-faq-everything-you-need-to-know-about-ardrive",
-      "title": "Everything You Need To Know About ArDrive",
+      "title": "Everything you need to know about ArDrive",
       "description": "Common questions about permanence, privacy, uploads, sharing, and permaweb URLs in ArDrive.",
       "category": "FAQs",
       "section": "FAQ",
@@ -233,8 +233,8 @@
     },
     {
       "slug": "faqs-faq-how-do-turbo-conversions-work",
-      "title": "How Do Turbo Conversions Work",
-      "description": "Understand how Turbo upload prices are estimated from file size, AR, and Credits.",
+      "title": "How do Turbo conversions work",
+      "description": "Understand how Turbo upload prices are estimated from file size, AR, and Turbo Credits.",
       "category": "FAQs",
       "section": "FAQ",
       "pathname": "/help/faqs-faq-how-do-turbo-conversions-work/",
@@ -262,7 +262,7 @@
     },
     {
       "slug": "faqs-faq-what-are-the-privacy-and-encryption-standards",
-      "title": "What Are The Privacy And Encryption Standards?",
+      "title": "What are the privacy and encryption standards?",
       "description": "Private Drive files are encrypted with AES-256-GCM, while public files remain public forever.",
       "category": "FAQs",
       "section": "FAQ",
@@ -272,7 +272,7 @@
     },
     {
       "slug": "faqs-faq-what-currencies-or-cryptocurrencies-can-i-use-to-upload",
-      "title": "What Currencies Or Cryptocurrencies Can I Use To Upload?",
+      "title": "What currencies or cryptocurrencies can I use to upload?",
       "description": "ArDrive supports permanent storage payments through Turbo Credits or AR tokens.",
       "category": "FAQs",
       "section": "FAQ",
@@ -282,7 +282,7 @@
     },
     {
       "slug": "faqs-faq-what-makes-ardrive-different-from-other-file-storage-apps",
-      "title": "What Makes ArDrive Different From Other File Storage Apps",
+      "title": "What makes ArDrive different from other file storage apps",
       "description": "What makes ArDrive different from other file storage apps?",
       "category": "FAQs",
       "section": "FAQ",
@@ -292,7 +292,7 @@
     },
     {
       "slug": "faqs-faq-where-can-i-make-a-feature-request",
-      "title": "Where Can I Make A Feature Request",
+      "title": "Where can I make a feature request",
       "description": "Where can I make a feature request?",
       "category": "FAQs",
       "section": "FAQ",
@@ -317,7 +317,7 @@
     },
     {
       "slug": "faqs-help-and-troubleshooting-guides-ardrive-app-limits",
-      "title": "ArDrive App Limits",
+      "title": "ArDrive app limits",
       "description": "Current upload and download limits for ArDrive by upload method, platform, and browser.",
       "category": "FAQs",
       "section": "Help And Troubleshooting Guides",
@@ -326,15 +326,15 @@
       "headings": [
         {
           "depth": 1,
-          "text": "Upload Size Limits"
+          "text": "Upload size limits"
         },
         {
           "depth": 1,
-          "text": "Upload Count Limits"
+          "text": "Upload count limits"
         },
         {
           "depth": 1,
-          "text": "Download Size Limits"
+          "text": "Download size limits"
         },
         {
           "depth": 1,
@@ -344,7 +344,7 @@
     },
     {
       "slug": "faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors",
-      "title": "Bad Gateway And Network Errors",
+      "title": "Bad gateway and network errors",
       "description": "Troubleshoot 502, 503, 504, bad gateway, network, resource, ar.io, GraphQL, gateway, and frontend errors in ArDrive Web.",
       "category": "FAQs",
       "section": "Help And Troubleshooting Guides",
@@ -359,7 +359,7 @@
     },
     {
       "slug": "faqs-help-and-troubleshooting-guides-cannot-access-or-retrieve-file",
-      "title": "Cannot Access Or Retrieve A File",
+      "title": "Cannot access or retrieve a file",
       "description": "If a file will not load, preview, download, access, or retrieve from ArDrive Web and you see 502, 503, 504, bad gateway, network, resource, ar.io, or gateway errors, the issue may be temporary gateway availability.",
       "category": "FAQs",
       "section": "Help And Troubleshooting Guides",
@@ -374,7 +374,7 @@
     },
     {
       "slug": "faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive",
-      "title": "Change Gateway URL For ArDrive",
+      "title": "Change gateway URL for ArDrive",
       "description": "Advanced users can change the gateway, GraphQL server, and Turbo services that ArDrive uses, in Settings or on the login screen.",
       "category": "FAQs",
       "section": "Help And Troubleshooting Guides",
@@ -401,7 +401,7 @@
     },
     {
       "slug": "faqs-help-and-troubleshooting-guides-check-browser-console-logs",
-      "title": "Check Browser Console Logs",
+      "title": "Check browser console logs",
       "description": "Browser console logs and network errors are the best way to understand ArDrive Web issues and help support troubleshoot login, gateway, upload, download, preview, or sync problems.",
       "category": "FAQs",
       "section": "Help And Troubleshooting Guides",
@@ -424,7 +424,7 @@
     },
     {
       "slug": "faqs-help-and-troubleshooting-guides-clearing-your-cache",
-      "title": "Clearing Your Cache",
+      "title": "Clearing your cache",
       "description": "Clear browser cache for app.ardrive.io when files, folders, drives, or statuses look stale.",
       "category": "FAQs",
       "section": "Help And Troubleshooting Guides",
@@ -433,29 +433,29 @@
       "headings": [
         {
           "depth": 1,
-          "text": "Clearing Your Cache"
+          "text": "Clearing your cache"
         },
         {
           "depth": 2,
-          "text": "Brave Browser"
+          "text": "Brave browser"
         },
         {
           "depth": 2,
-          "text": "Chrome Browser"
+          "text": "Chrome browser"
         },
         {
           "depth": 2,
-          "text": "Firefox Browser"
+          "text": "Firefox browser"
         },
         {
           "depth": 2,
-          "text": "Safari Browser"
+          "text": "Safari browser"
         }
       ]
     },
     {
       "slug": "faqs-help-and-troubleshooting-guides-drive-syncing-issues",
-      "title": "Drive Syncing Issues",
+      "title": "Drive syncing issues",
       "description": "Drive syncing issues are usually caused by intermittent gateway indexing delays and often resolve on their own within a few hours.",
       "category": "FAQs",
       "section": "Help And Troubleshooting Guides",
@@ -470,7 +470,7 @@
     },
     {
       "slug": "faqs-help-and-troubleshooting-guides-file-upload-issues-and-workarounds",
-      "title": "File Upload Issues And Workarounds",
+      "title": "File upload issues and workarounds",
       "description": "Troubleshoot file upload status, gateway indexing delays, and transaction visibility.",
       "category": "FAQs",
       "section": "Help And Troubleshooting Guides",
@@ -483,7 +483,7 @@
         },
         {
           "depth": 1,
-          "text": "Tracking Upload Status"
+          "text": "Tracking upload status"
         },
         {
           "depth": 1,
@@ -497,7 +497,7 @@
     },
     {
       "slug": "faqs-help-and-troubleshooting-guides-login-trouble",
-      "title": "Login Trouble",
+      "title": "Login trouble",
       "description": "Troubleshoot ArDrive Web login issues, including password, keyfile, recovery phrase, wallet, locked drive, browser, and gateway-related login errors.",
       "category": "FAQs",
       "section": "Help And Troubleshooting Guides",
@@ -512,8 +512,8 @@
     },
     {
       "slug": "faqs-help-and-troubleshooting-guides-sync-your-drive",
-      "title": "Sync Your Drive",
-      "description": "Use Sync or Full resync when files show red or orange status, recently uploaded files don't appear, or your drive looks stale.",
+      "title": "Sync your drive",
+      "description": "Use a sync or a full resync when files show red or orange status, recently uploaded files don't appear, or your drive looks stale.",
       "category": "FAQs",
       "section": "Help And Troubleshooting Guides",
       "pathname": "/help/faqs-help-and-troubleshooting-guides-sync-your-drive/",
@@ -525,11 +525,11 @@
         },
         {
           "depth": 2,
-          "text": "When to use Sync"
+          "text": "When to use sync"
         },
         {
           "depth": 2,
-          "text": "When to use Full resync"
+          "text": "When to use a full resync"
         },
         {
           "depth": 2,
@@ -547,7 +547,7 @@
     },
     {
       "slug": "faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net",
-      "title": "Trouble Accessing Data Through arweave.net?",
+      "title": "Trouble accessing data through arweave.net?",
       "description": "Check whether a transaction or data item loads on other public Arweave gateways, and find out who to contact.",
       "category": "FAQs",
       "section": "Help And Troubleshooting Guides",
@@ -570,7 +570,7 @@
     },
     {
       "slug": "faqs-help-and-troubleshooting-guides-turbo-gateway-rate-limits",
-      "title": "Turbo Gateway Rate Limits",
+      "title": "Turbo gateway rate limits",
       "description": "Free download allowances, refill rates, and paid upgrades for data access through turbo-gateway.com.",
       "category": "FAQs",
       "section": "Help And Troubleshooting Guides",
@@ -601,7 +601,7 @@
     },
     {
       "slug": "understanding-the-permaweb-general-arweave-manifests",
-      "title": "Arweave Manifests",
+      "title": "Arweave manifests",
       "description": "Learn how Arweave Manifests map transaction IDs to friendly file names and paths.",
       "category": "Understanding The Permaweb",
       "section": "General",
@@ -618,7 +618,7 @@
         },
         {
           "depth": 1,
-          "text": "Use Cases"
+          "text": "Use cases"
         },
         {
           "depth": 1,
@@ -626,15 +626,15 @@
         },
         {
           "depth": 1,
-          "text": "Static Site Hosting"
+          "text": "Static site hosting"
         },
         {
           "depth": 1,
-          "text": "React App Hosting"
+          "text": "React app hosting"
         },
         {
           "depth": 1,
-          "text": "Raw Endpoint"
+          "text": "Raw endpoint"
         },
         {
           "depth": 1,
@@ -644,7 +644,7 @@
     },
     {
       "slug": "understanding-the-permaweb-general-block-explorers",
-      "title": "Block Explorers",
+      "title": "Block explorers",
       "description": "Use ViewBlock or ArScan to check a wallet's transaction history and confirm whether an upload reached Arweave.",
       "category": "Understanding The Permaweb",
       "section": "General",
@@ -683,7 +683,7 @@
     },
     {
       "slug": "understanding-the-permaweb-general-what-is-the-permaweb",
-      "title": "What Is The Permaweb",
+      "title": "What is the permaweb",
       "description": "Learn what the permaweb is and how Arweave stores data permanently.",
       "category": "Understanding The Permaweb",
       "section": "General",
@@ -720,7 +720,7 @@
     },
     {
       "slug": "using-ardrive-apps-actions-ardrive-explorer-view",
-      "title": "ArDrive Explorer View",
+      "title": "ArDrive explorer view",
       "description": "Where to find the actions for your drives, folders, and files in ArDrive.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
@@ -730,7 +730,7 @@
     },
     {
       "slug": "using-ardrive-apps-actions-download-a-file",
-      "title": "Download A File",
+      "title": "Download a file",
       "description": "Download files from ArDrive. Downloading costs nothing.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
@@ -740,7 +740,7 @@
     },
     {
       "slug": "using-ardrive-apps-actions-drive-explorer",
-      "title": "Drive Explorer",
+      "title": "Drive explorer",
       "description": "Find your way around Your drives and the file list: the sidebar, the menus, and how a click works.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
@@ -767,7 +767,7 @@
     },
     {
       "slug": "using-ardrive-apps-actions-drive-sharing",
-      "title": "Drive Sharing",
+      "title": "Drive sharing",
       "description": "Share a public or private drive, or a folder, with a link. A private drive also needs its access key.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
@@ -802,17 +802,22 @@
     },
     {
       "slug": "using-ardrive-apps-actions-export-csv-table",
-      "title": "Export Csv Table",
+      "title": "Export a CSV table",
       "description": "Export a CSV inventory of Drive contents, transaction IDs, links, and metadata.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
       "pathname": "/help/using-ardrive-apps-actions-export-csv-table/",
       "url": "https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/",
-      "headings": []
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Export a CSV table"
+        }
+      ]
     },
     {
       "slug": "using-ardrive-apps-actions-file-sharing",
-      "title": "File Sharing",
+      "title": "File sharing",
       "description": "Share a public or private file with a link. A private file also needs its access key.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
@@ -864,6 +869,10 @@
         },
         {
           "depth": 2,
+          "text": "Shared public link"
+        },
+        {
+          "depth": 2,
           "text": "Gallery on a phone"
         },
         {
@@ -878,7 +887,7 @@
     },
     {
       "slug": "using-ardrive-apps-actions-hiding-files-from-your-drive",
-      "title": "Hiding Files From Your Drive",
+      "title": "Hiding files from your drive",
       "description": "Hide a file, a folder, or a drive from your view, show hidden items, and unhide them.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
@@ -909,7 +918,7 @@
     },
     {
       "slug": "using-ardrive-apps-actions-licensing-your-data",
-      "title": "Licensing Your Data",
+      "title": "Licensing your data",
       "description": "Add a license to a file to say how others can use it, and see what it costs.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
@@ -944,7 +953,7 @@
     },
     {
       "slug": "using-ardrive-apps-actions-move-a-file-or-folder",
-      "title": "Move A File Or Folder",
+      "title": "Move a file or folder",
       "description": "Move files or folders to another folder in the same drive.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
@@ -954,7 +963,7 @@
     },
     {
       "slug": "using-ardrive-apps-actions-new-file-versions",
-      "title": "New File Versions",
+      "title": "New file versions",
       "description": "Upload a replacement file with the same name to create a new file version.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
@@ -964,7 +973,7 @@
     },
     {
       "slug": "using-ardrive-apps-actions-public-preview",
-      "title": "Public Preview",
+      "title": "Public preview",
       "description": "Open a file in a public drive at its web address.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
@@ -979,7 +988,7 @@
     },
     {
       "slug": "using-ardrive-apps-actions-rename-a-file-or-folder",
-      "title": "Rename A File Or Folder",
+      "title": "Rename a file or folder",
       "description": "Rename files, folders, and drives in ArDrive and keep their data history.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
@@ -1006,7 +1015,7 @@
     },
     {
       "slug": "using-ardrive-apps-actions-storing-your-nft-data-with-ardrive-web",
-      "title": "Storing Your NFT Data With ArDrive Web",
+      "title": "Storing your NFT data with ArDrive web",
       "description": "Store NFT assets and metadata permanently with ArDrive.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
@@ -1206,7 +1215,15 @@
         },
         {
           "depth": 2,
+          "text": "Change your drive password"
+        },
+        {
+          "depth": 2,
           "text": "Unlock a locked drive"
+        },
+        {
+          "depth": 2,
+          "text": "Some files need another password"
         },
         {
           "depth": 2,
@@ -1221,7 +1238,7 @@
     {
       "slug": "using-ardrive-apps-using-ardrive-account-and-security",
       "title": "Account and security",
-      "description": "See how you sign in, download your keyfile, forget remembered drives, and copy your addresses.",
+      "description": "See how you sign in, download your keyfile, change your drive password, forget remembered drives, and copy your addresses.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
       "pathname": "/help/using-ardrive-apps-using-ardrive-account-and-security/",
@@ -1234,6 +1251,10 @@
         {
           "depth": 2,
           "text": "Sign in"
+        },
+        {
+          "depth": 3,
+          "text": "Drive password"
         },
         {
           "depth": 2,
@@ -1294,7 +1315,7 @@
     },
     {
       "slug": "using-ardrive-apps-using-ardrive-attach-a-drive",
-      "title": "Attach A Drive",
+      "title": "Attach a drive",
       "description": "Attach a drive that someone shared with you, using its drive ID, so it shows in your Shared with me list.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
@@ -1342,6 +1363,10 @@
         },
         {
           "depth": 2,
+          "text": "Private drives"
+        },
+        {
+          "depth": 2,
           "text": "Which files are compressed"
         },
         {
@@ -1360,7 +1385,7 @@
     },
     {
       "slug": "using-ardrive-apps-using-ardrive-create-an-arweave-manifest",
-      "title": "Create A Deployment (Arweave Manifest)",
+      "title": "Create a deployment (Arweave manifest)",
       "description": "Create a deployment from a public drive or folder to give its files friendly paths at one Arweave address.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
@@ -1403,6 +1428,10 @@
           "text": "Create a drive"
         },
         {
+          "depth": 3,
+          "text": "Your first private drive"
+        },
+        {
           "depth": 2,
           "text": "Before you choose"
         }
@@ -1410,7 +1439,7 @@
     },
     {
       "slug": "using-ardrive-apps-using-ardrive-create-a-snapshot",
-      "title": "Create A Snapshot",
+      "title": "Create a snapshot",
       "description": "Create Drive snapshots to speed up future syncing for large public or private Drives.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
@@ -1419,7 +1448,7 @@
       "headings": [
         {
           "depth": 2,
-          "text": "Snapshots are rollups of your Drive - it makes syncing your Drive in future sessions much faster."
+          "text": "Snapshots make syncing faster"
         }
       ]
     },
@@ -1450,6 +1479,14 @@
         },
         {
           "depth": 2,
+          "text": "Move a name to the newest version"
+        },
+        {
+          "depth": 2,
+          "text": "Show a name's QR code"
+        },
+        {
+          "depth": 2,
           "text": "Change or remove a name"
         },
         {
@@ -1464,7 +1501,7 @@
     },
     {
       "slug": "using-ardrive-apps-using-ardrive-new-folders",
-      "title": "New Folders",
+      "title": "New folders",
       "description": "Create folders to organize files inside an ArDrive drive.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
@@ -1534,7 +1571,7 @@
     {
       "slug": "using-ardrive-apps-using-ardrive-private-apps",
       "title": "Private apps",
-      "description": "Publish a private folder as a web app that opens only with its link, or its link and a password. Learn how to publish, share, and update it, and what it does not protect.",
+      "description": "Publish a private folder as a web app that opens only with its link, or its link and a password. Learn how to publish, share, and change it, and what it does not protect.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
       "pathname": "/help/using-ardrive-apps-using-ardrive-private-apps/",
@@ -1570,7 +1607,7 @@
         },
         {
           "depth": 2,
-          "text": "Update an app"
+          "text": "Publish changes to an app"
         },
         {
           "depth": 2,
@@ -1609,14 +1646,14 @@
         },
         {
           "depth": 2,
-          "text": "Update, copy the link, and find your pages"
+          "text": "Publish changes, copy the link, and find your pages"
         }
       ]
     },
     {
       "slug": "using-ardrive-apps-using-ardrive-publish-to-web",
       "title": "Publish to web",
-      "description": "Turn a drive, a folder, or a file into a web page, update it, and find it again in Web pages.",
+      "description": "Turn a drive, a folder, or a file into a web page, publish changes to it, and find it again in Web pages.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
       "pathname": "/help/using-ardrive-apps-using-ardrive-publish-to-web/",
@@ -1652,11 +1689,81 @@
         },
         {
           "depth": 2,
-          "text": "Update a page"
+          "text": "Publish changes"
         },
         {
           "depth": 2,
           "text": "If publishing stops"
+        }
+      ]
+    },
+    {
+      "slug": "using-ardrive-apps-using-ardrive-qr-codes",
+      "title": "QR codes",
+      "description": "Show a QR code for a share link, a web page, a name, or a file link, and learn what happens when someone scans it.",
+      "category": "Using ArDrive Apps",
+      "section": "Using ArDrive",
+      "pathname": "/help/using-ardrive-apps-using-ardrive-qr-codes/",
+      "url": "https://ardrive.io/help/using-ardrive-apps-using-ardrive-qr-codes/",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Where to find it"
+        },
+        {
+          "depth": 2,
+          "text": "Use the code"
+        },
+        {
+          "depth": 2,
+          "text": "Notes under the code"
+        },
+        {
+          "depth": 2,
+          "text": "File link QR code"
+        },
+        {
+          "depth": 2,
+          "text": "Related"
+        }
+      ]
+    },
+    {
+      "slug": "using-ardrive-apps-using-ardrive-settings",
+      "title": "Settings",
+      "description": "Change the theme, sync, upload, and network settings, and use ArDrive with the keyboard and a screen reader.",
+      "category": "Using ArDrive Apps",
+      "section": "Using ArDrive",
+      "pathname": "/help/using-ardrive-apps-using-ardrive-settings/",
+      "url": "https://ardrive.io/help/using-ardrive-apps-using-ardrive-settings/",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Open Settings"
+        },
+        {
+          "depth": 2,
+          "text": "Appearance"
+        },
+        {
+          "depth": 2,
+          "text": "Sync"
+        },
+        {
+          "depth": 2,
+          "text": "Uploads"
+        },
+        {
+          "depth": 2,
+          "text": "Network"
+        },
+        {
+          "depth": 2,
+          "text": "Keyboard and screen reader"
+        },
+        {
+          "depth": 2,
+          "text": "Related"
         }
       ]
     },
@@ -1703,7 +1810,7 @@
     },
     {
       "slug": "using-ardrive-apps-using-ardrive-uploading-files",
-      "title": "Uploading Files",
+      "title": "Uploading files",
       "description": "Upload files to a drive, review the one-time storage price, and wait for upload confirmation.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
@@ -1716,6 +1823,10 @@
         },
         {
           "depth": 2,
+          "text": "If a drive isn't synced"
+        },
+        {
+          "depth": 2,
           "text": "What file sizes can I upload?"
         },
         {
@@ -1724,14 +1835,14 @@
         },
         {
           "depth": 2,
-          "text": "Understanding File Status"
+          "text": "Understanding file status"
         }
       ]
     },
     {
       "slug": "using-ardrive-apps-using-ardrive-web-pages",
       "title": "Web pages",
-      "description": "Find every page you published, open it, copy its link, update it, and give it a name.",
+      "description": "Find every page you published, open it, copy its link, show its QR code, publish changes, and give it a name.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
       "pathname": "/help/using-ardrive-apps-using-ardrive-web-pages/",
@@ -1751,7 +1862,7 @@
         },
         {
           "depth": 2,
-          "text": "Update a page"
+          "text": "Publish changes"
         },
         {
           "depth": 2,

@@ -7,55 +7,55 @@
 - [ArDrive CLI](https://ardrive.io/help/ardrive-as-a-platform-ardrive-platform-ardrive-cli/): Use the ArDrive CLI for terminal-based ArDrive workflows.
 - [ArDrive Core](https://ardrive.io/help/ardrive-as-a-platform-ardrive-platform-ardrive-core/): ArDrive Core contains the essential back end features for the ArDrive apps, written in TypeScript. While the Arweave network gives the power of.
 - [Arweave File System](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-arweave-file-system/): Technical overview of ArFS, the Arweave File System used by ArDrive.
-- [Drive Entity](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-drive-entity/): Technical overview of the ArFS Drive entity and root folder relationship.
-- [Move File](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-move-file/): Technical overview of how ArFS represents moving files within a Drive.
-- [Move Folder](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-move-folder/): Technical overview of how ArFS represents moving folders within a Drive.
-- [Rename Drive](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-rename-drive/): Technical overview of how ArFS represents Drive renames.
-- [Rename File](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-rename-file/): Technical overview of how ArFS represents file renames.
-- [Rename Folder](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-rename-folder/): Technical overview of how ArFS represents folder renames.
-- [Schema Diagrams](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-schema-diagrams/): Technical diagrams for public and private ArFS Drive structures.
-- [Update File Version](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-update-file-version/): Technical overview of how ArFS represents new file versions.
-- [ArDrive On The Permaweb](https://ardrive.io/help/faqs-faq-ardrive-on-the-permaweb-dapp/): Use the permanent ArDrive dApp entry point on the permaweb.
+- [Drive entity](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-drive-entity/): Technical overview of the ArFS Drive entity and root folder relationship.
+- [Move file](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-move-file/): Technical overview of how ArFS represents moving files within a Drive.
+- [Move folder](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-move-folder/): Technical overview of how ArFS represents moving folders within a Drive.
+- [Rename drive](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-rename-drive/): Technical overview of how ArFS represents Drive renames.
+- [Rename file](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-rename-file/): Technical overview of how ArFS represents file renames.
+- [Rename folder](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-rename-folder/): Technical overview of how ArFS represents folder renames.
+- [Schema diagrams](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-schema-diagrams/): Technical diagrams for public and private ArFS Drive structures.
+- [Update file version](https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-update-file-version/): Technical overview of how ArFS represents new file versions.
+- [ArDrive on the permaweb](https://ardrive.io/help/faqs-faq-ardrive-on-the-permaweb-dapp/): Use the permanent ArDrive dApp entry point on the permaweb.
 - [ArDrive Turbo](https://ardrive.io/help/faqs-faq-ardrive-turbo/): Common questions about ArDrive Turbo Credits, payments, receipts, refunds, and support.
-- [Arweave Wallets](https://ardrive.io/help/faqs-faq-arweave-wallets/): Common questions about Arweave wallets, recovery phrases, and logging in to ArDrive.
-- [Everything You Need To Know About ArDrive](https://ardrive.io/help/faqs-faq-everything-you-need-to-know-about-ardrive/): Common questions about permanence, privacy, uploads, sharing, and permaweb URLs in ArDrive.
-- [How Do Turbo Conversions Work](https://ardrive.io/help/faqs-faq-how-do-turbo-conversions-work/): Understand how Turbo upload prices are estimated from file size, AR, and Credits.
+- [Arweave wallets](https://ardrive.io/help/faqs-faq-arweave-wallets/): Common questions about Arweave wallets, recovery phrases, and logging in to ArDrive.
+- [Everything you need to know about ArDrive](https://ardrive.io/help/faqs-faq-everything-you-need-to-know-about-ardrive/): Common questions about permanence, privacy, uploads, sharing, and permaweb URLs in ArDrive.
+- [How do Turbo conversions work](https://ardrive.io/help/faqs-faq-how-do-turbo-conversions-work/): Understand how Turbo upload prices are estimated from file size, AR, and Turbo Credits.
 - [How keyfile and recovery phrase login work](https://ardrive.io/help/faqs-faq-how-do-keyfile-and-seed-phrase-login-work/): Learn how keyfile, recovery phrase, and wallet sign-in work in ArDrive and how to protect wallet access.
-- [What Are The Privacy And Encryption Standards?](https://ardrive.io/help/faqs-faq-what-are-the-privacy-and-encryption-standards/): Private Drive files are encrypted with AES-256-GCM, while public files remain public forever.
-- [What Currencies Or Cryptocurrencies Can I Use To Upload?](https://ardrive.io/help/faqs-faq-what-currencies-or-cryptocurrencies-can-i-use-to-upload/): ArDrive supports permanent storage payments through Turbo Credits or AR tokens.
-- [What Makes ArDrive Different From Other File Storage Apps](https://ardrive.io/help/faqs-faq-what-makes-ardrive-different-from-other-file-storage-apps/): What makes ArDrive different from other file storage apps?
-- [Where Can I Make A Feature Request](https://ardrive.io/help/faqs-faq-where-can-i-make-a-feature-request/): Where can I make a feature request?
+- [What are the privacy and encryption standards?](https://ardrive.io/help/faqs-faq-what-are-the-privacy-and-encryption-standards/): Private Drive files are encrypted with AES-256-GCM, while public files remain public forever.
+- [What currencies or cryptocurrencies can I use to upload?](https://ardrive.io/help/faqs-faq-what-currencies-or-cryptocurrencies-can-i-use-to-upload/): ArDrive supports permanent storage payments through Turbo Credits or AR tokens.
+- [What makes ArDrive different from other file storage apps](https://ardrive.io/help/faqs-faq-what-makes-ardrive-different-from-other-file-storage-apps/): What makes ArDrive different from other file storage apps?
+- [Where can I make a feature request](https://ardrive.io/help/faqs-faq-where-can-i-make-a-feature-request/): Where can I make a feature request?
 - [Which languages does ArDrive support?](https://ardrive.io/help/faqs-faq-which-languages-does-ardrive-support/): ArDrive shows its text in English, Spanish, Hindi, Japanese, and Chinese. It follows the language of your browser.
-- [ArDrive App Limits](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits/): Current upload and download limits for ArDrive by upload method, platform, and browser.
-- [Bad Gateway And Network Errors](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors/): Troubleshoot 502, 503, 504, bad gateway, network, resource, ar.io, GraphQL, gateway, and frontend errors in ArDrive Web.
-- [Cannot Access Or Retrieve A File](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-cannot-access-or-retrieve-file/): If a file will not load, preview, download, access, or retrieve from ArDrive Web and you see 502, 503, 504, bad gateway, network, resource, ar.io, or gateway errors, the issue may be temporary gateway availability.
-- [Change Gateway URL For ArDrive](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive/): Advanced users can change the gateway, GraphQL server, and Turbo services that ArDrive uses, in Settings or on the login screen.
-- [Check Browser Console Logs](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-check-browser-console-logs/): Browser console logs and network errors are the best way to understand ArDrive Web issues and help support troubleshoot login, gateway, upload, download, preview, or sync problems.
-- [Clearing Your Cache](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-clearing-your-cache/): Clear browser cache for app.ardrive.io when files, folders, drives, or statuses look stale.
-- [Drive Syncing Issues](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-drive-syncing-issues/): Drive syncing issues are usually caused by intermittent gateway indexing delays and often resolve on their own within a few hours.
-- [File Upload Issues And Workarounds](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-file-upload-issues-and-workarounds/): Troubleshoot file upload status, gateway indexing delays, and transaction visibility.
-- [Login Trouble](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-login-trouble/): Troubleshoot ArDrive Web login issues, including password, keyfile, recovery phrase, wallet, locked drive, browser, and gateway-related login errors.
-- [Sync Your Drive](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-sync-your-drive/): Use Sync or Full resync when files show red or orange status, recently uploaded files don't appear, or your drive looks stale.
-- [Trouble Accessing Data Through arweave.net?](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net/): Check whether a transaction or data item loads on other public Arweave gateways, and find out who to contact.
-- [Turbo Gateway Rate Limits](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-turbo-gateway-rate-limits/): Free download allowances, refill rates, and paid upgrades for data access through turbo-gateway.com.
-- [Arweave Manifests](https://ardrive.io/help/understanding-the-permaweb-general-arweave-manifests/): Learn how Arweave Manifests map transaction IDs to friendly file names and paths.
-- [Block Explorers](https://ardrive.io/help/understanding-the-permaweb-general-block-explorers/): Use ViewBlock or ArScan to check a wallet's transaction history and confirm whether an upload reached Arweave.
-- [What Is The Permaweb](https://ardrive.io/help/understanding-the-permaweb-general-what-is-the-permaweb/): Learn what the permaweb is and how Arweave stores data permanently.
+- [ArDrive app limits](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits/): Current upload and download limits for ArDrive by upload method, platform, and browser.
+- [Bad gateway and network errors](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors/): Troubleshoot 502, 503, 504, bad gateway, network, resource, ar.io, GraphQL, gateway, and frontend errors in ArDrive Web.
+- [Cannot access or retrieve a file](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-cannot-access-or-retrieve-file/): If a file will not load, preview, download, access, or retrieve from ArDrive Web and you see 502, 503, 504, bad gateway, network, resource, ar.io, or gateway errors, the issue may be temporary gateway availability.
+- [Change gateway URL for ArDrive](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive/): Advanced users can change the gateway, GraphQL server, and Turbo services that ArDrive uses, in Settings or on the login screen.
+- [Check browser console logs](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-check-browser-console-logs/): Browser console logs and network errors are the best way to understand ArDrive Web issues and help support troubleshoot login, gateway, upload, download, preview, or sync problems.
+- [Clearing your cache](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-clearing-your-cache/): Clear browser cache for app.ardrive.io when files, folders, drives, or statuses look stale.
+- [Drive syncing issues](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-drive-syncing-issues/): Drive syncing issues are usually caused by intermittent gateway indexing delays and often resolve on their own within a few hours.
+- [File upload issues and workarounds](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-file-upload-issues-and-workarounds/): Troubleshoot file upload status, gateway indexing delays, and transaction visibility.
+- [Login trouble](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-login-trouble/): Troubleshoot ArDrive Web login issues, including password, keyfile, recovery phrase, wallet, locked drive, browser, and gateway-related login errors.
+- [Sync your drive](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-sync-your-drive/): Use a sync or a full resync when files show red or orange status, recently uploaded files don't appear, or your drive looks stale.
+- [Trouble accessing data through arweave.net?](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net/): Check whether a transaction or data item loads on other public Arweave gateways, and find out who to contact.
+- [Turbo gateway rate limits](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-turbo-gateway-rate-limits/): Free download allowances, refill rates, and paid upgrades for data access through turbo-gateway.com.
+- [Arweave manifests](https://ardrive.io/help/understanding-the-permaweb-general-arweave-manifests/): Learn how Arweave Manifests map transaction IDs to friendly file names and paths.
+- [Block explorers](https://ardrive.io/help/understanding-the-permaweb-general-block-explorers/): Use ViewBlock or ArScan to check a wallet's transaction history and confirm whether an upload reached Arweave.
+- [What is the permaweb](https://ardrive.io/help/understanding-the-permaweb-general-what-is-the-permaweb/): Learn what the permaweb is and how Arweave stores data permanently.
 - [Actions](https://ardrive.io/help/using-ardrive-apps-actions-actions/): Find the actions for drives, folders, and files in one menu for each.
-- [ArDrive Explorer View](https://ardrive.io/help/using-ardrive-apps-actions-ardrive-explorer-view/): Where to find the actions for your drives, folders, and files in ArDrive.
-- [Download A File](https://ardrive.io/help/using-ardrive-apps-actions-download-a-file/): Download files from ArDrive. Downloading costs nothing.
-- [Drive Explorer](https://ardrive.io/help/using-ardrive-apps-actions-drive-explorer/): Find your way around Your drives and the file list: the sidebar, the menus, and how a click works.
-- [Drive Sharing](https://ardrive.io/help/using-ardrive-apps-actions-drive-sharing/): Share a public or private drive, or a folder, with a link. A private drive also needs its access key.
-- [Export Csv Table](https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/): Export a CSV inventory of Drive contents, transaction IDs, links, and metadata.
-- [File Sharing](https://ardrive.io/help/using-ardrive-apps-actions-file-sharing/): Share a public or private file with a link. A private file also needs its access key.
+- [ArDrive explorer view](https://ardrive.io/help/using-ardrive-apps-actions-ardrive-explorer-view/): Where to find the actions for your drives, folders, and files in ArDrive.
+- [Download a file](https://ardrive.io/help/using-ardrive-apps-actions-download-a-file/): Download files from ArDrive. Downloading costs nothing.
+- [Drive explorer](https://ardrive.io/help/using-ardrive-apps-actions-drive-explorer/): Find your way around Your drives and the file list: the sidebar, the menus, and how a click works.
+- [Drive sharing](https://ardrive.io/help/using-ardrive-apps-actions-drive-sharing/): Share a public or private drive, or a folder, with a link. A private drive also needs its access key.
+- [Export a CSV table](https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/): Export a CSV inventory of Drive contents, transaction IDs, links, and metadata.
+- [File sharing](https://ardrive.io/help/using-ardrive-apps-actions-file-sharing/): Share a public or private file with a link. A private file also needs its access key.
 - [Gallery view](https://ardrive.io/help/using-ardrive-apps-actions-gallery-view/): See a folder as a gallery of photos grouped by month, move through photos in full screen, select on a phone, and make thumbnails for older photos.
-- [Hiding Files From Your Drive](https://ardrive.io/help/using-ardrive-apps-actions-hiding-files-from-your-drive/): Hide a file, a folder, or a drive from your view, show hidden items, and unhide them.
-- [Licensing Your Data](https://ardrive.io/help/using-ardrive-apps-actions-licensing-your-data/): Add a license to a file to say how others can use it, and see what it costs.
-- [Move A File Or Folder](https://ardrive.io/help/using-ardrive-apps-actions-move-a-file-or-folder/): Move files or folders to another folder in the same drive.
-- [New File Versions](https://ardrive.io/help/using-ardrive-apps-actions-new-file-versions/): Upload a replacement file with the same name to create a new file version.
-- [Public Preview](https://ardrive.io/help/using-ardrive-apps-actions-public-preview/): Open a file in a public drive at its web address.
-- [Rename A File Or Folder](https://ardrive.io/help/using-ardrive-apps-actions-rename-a-file-or-folder/): Rename files, folders, and drives in ArDrive and keep their data history.
-- [Storing Your NFT Data With ArDrive Web](https://ardrive.io/help/using-ardrive-apps-actions-storing-your-nft-data-with-ardrive-web/): Store NFT assets and metadata permanently with ArDrive.
+- [Hiding files from your drive](https://ardrive.io/help/using-ardrive-apps-actions-hiding-files-from-your-drive/): Hide a file, a folder, or a drive from your view, show hidden items, and unhide them.
+- [Licensing your data](https://ardrive.io/help/using-ardrive-apps-actions-licensing-your-data/): Add a license to a file to say how others can use it, and see what it costs.
+- [Move a file or folder](https://ardrive.io/help/using-ardrive-apps-actions-move-a-file-or-folder/): Move files or folders to another folder in the same drive.
+- [New file versions](https://ardrive.io/help/using-ardrive-apps-actions-new-file-versions/): Upload a replacement file with the same name to create a new file version.
+- [Public preview](https://ardrive.io/help/using-ardrive-apps-actions-public-preview/): Open a file in a public drive at its web address.
+- [Rename a file or folder](https://ardrive.io/help/using-ardrive-apps-actions-rename-a-file-or-folder/): Rename files, folders, and drives in ArDrive and keep their data history.
+- [Storing your NFT data with ArDrive web](https://ardrive.io/help/using-ardrive-apps-actions-storing-your-nft-data-with-ardrive-web/): Store NFT assets and metadata permanently with ArDrive.
 - [Fund your wallet](https://ardrive.io/help/using-ardrive-apps-getting-started-fund-your-wallet/): Pay for ArDrive uploads with Turbo Credits, by card or crypto, or with AR tokens.
 - [Log into ArDrive with a keyfile](https://ardrive.io/help/using-ardrive-apps-getting-started-log-into-ardrive-keyfile/): Log in to ArDrive with your Arweave wallet keyfile and your password.
 - [Log into ArDrive with a recovery phrase](https://ardrive.io/help/using-ardrive-apps-getting-started-log-into-ardrive-seed-phrase/): Log in to ArDrive with your 12-word recovery phrase and your password.
@@ -64,24 +64,26 @@
 - [Log into ArDrive with Wander](https://ardrive.io/help/using-ardrive-apps-getting-started-log-into-ardrive-arconnect/): Use the Wander browser extension to sign in to ArDrive with a wallet approval, with no ArDrive password.
 - [Sign up for ArDrive](https://ardrive.io/help/using-ardrive-apps-getting-started-create-an-arweave-wallet-with-ardrive/): Create an ArDrive account with a password and a recovery phrase.
 - [Your drive password](https://ardrive.io/help/using-ardrive-apps-getting-started-ardrive-password/): One password protects all your private drives. Learn which password you use, how to unlock a locked drive, and how Remember on this device works.
-- [Account and security](https://ardrive.io/help/using-ardrive-apps-using-ardrive-account-and-security/): See how you sign in, download your keyfile, forget remembered drives, and copy your addresses.
+- [Account and security](https://ardrive.io/help/using-ardrive-apps-using-ardrive-account-and-security/): See how you sign in, download your keyfile, change your drive password, forget remembered drives, and copy your addresses.
 - [Add Turbo Credits and use Billing](https://ardrive.io/help/using-ardrive-apps-using-ardrive-add-turbo-credits-and-billing/): Add Turbo Credits from the upload review or the Billing page, and see how the free upload allowance works.
-- [Attach A Drive](https://ardrive.io/help/using-ardrive-apps-using-ardrive-attach-a-drive/): Attach a drive that someone shared with you, using its drive ID, so it shows in your Shared with me list.
+- [Attach a drive](https://ardrive.io/help/using-ardrive-apps-using-ardrive-attach-a-drive/): Attach a drive that someone shared with you, using its drive ID, so it shows in your Shared with me list.
 - [Compress text and code](https://ardrive.io/help/using-ardrive-apps-using-ardrive-compress-text-and-code/): Store websites, scripts, and other text files smaller on Arweave with Compress text and code in the upload review.
-- [Create A Deployment (Arweave Manifest)](https://ardrive.io/help/using-ardrive-apps-using-ardrive-create-an-arweave-manifest/): Create a deployment from a public drive or folder to give its files friendly paths at one Arweave address.
+- [Create a deployment (Arweave manifest)](https://ardrive.io/help/using-ardrive-apps-using-ardrive-create-an-arweave-manifest/): Create a deployment from a public drive or folder to give its files friendly paths at one Arweave address.
 - [Create a drive](https://ardrive.io/help/using-ardrive-apps-using-ardrive-create-new-drive/): Create a public or private drive for permanent file storage.
-- [Create A Snapshot](https://ardrive.io/help/using-ardrive-apps-using-ardrive-create-a-snapshot/): Create Drive snapshots to speed up future syncing for large public or private Drives.
+- [Create a snapshot](https://ardrive.io/help/using-ardrive-apps-using-ardrive-create-a-snapshot/): Create Drive snapshots to speed up future syncing for large public or private Drives.
 - [Names](https://ardrive.io/help/using-ardrive-apps-using-ardrive-names/): Point an ArNS name you own at a published page, a deployment, or a public file, and pay for the change with Turbo Credits.
-- [New Folders](https://ardrive.io/help/using-ardrive-apps-using-ardrive-new-folders/): Create folders to organize files inside an ArDrive drive.
+- [New folders](https://ardrive.io/help/using-ardrive-apps-using-ardrive-new-folders/): Create folders to organize files inside an ArDrive drive.
 - [Open a drive without signing in](https://ardrive.io/help/using-ardrive-apps-using-ardrive-open-a-drive-without-signing-in/): Open a public drive from a link or a drive ID, with no account. A private drive also needs the key it was shared with.
 - [Pin a file](https://ardrive.io/help/using-ardrive-apps-using-ardrive-pin-a-file/): Add a file that is already on Arweave to your drive by its transaction ID, without uploading it again.
-- [Private apps](https://ardrive.io/help/using-ardrive-apps-using-ardrive-private-apps/): Publish a private folder as a web app that opens only with its link, or its link and a password. Learn how to publish, share, and update it, and what it does not protect.
+- [Private apps](https://ardrive.io/help/using-ardrive-apps-using-ardrive-private-apps/): Publish a private folder as a web app that opens only with its link, or its link and a password. Learn how to publish, share, and change it, and what it does not protect.
 - [Private pages](https://ardrive.io/help/using-ardrive-apps-using-ardrive-private-pages/): Publish a private drive, folder, or file as a web page that opens only with its link or a password, and learn what visitors see and what stays private.
-- [Publish to web](https://ardrive.io/help/using-ardrive-apps-using-ardrive-publish-to-web/): Turn a drive, a folder, or a file into a web page, update it, and find it again in Web pages.
+- [Publish to web](https://ardrive.io/help/using-ardrive-apps-using-ardrive-publish-to-web/): Turn a drive, a folder, or a file into a web page, publish changes to it, and find it again in Web pages.
+- [QR codes](https://ardrive.io/help/using-ardrive-apps-using-ardrive-qr-codes/): Show a QR code for a share link, a web page, a name, or a file link, and learn what happens when someone scans it.
+- [Settings](https://ardrive.io/help/using-ardrive-apps-using-ardrive-settings/): Change the theme, sync, upload, and network settings, and use ArDrive with the keyboard and a screen reader.
 - [Share Turbo Credits](https://ardrive.io/help/using-ardrive-apps-using-ardrive-share-turbo-credits/): See the credits shared with you and the credits you shared, and use credits held on a Solana wallet.
 - [The New Button](https://ardrive.io/help/using-ardrive-apps-using-ardrive-the-new-button/): Use New to upload files, make folders, notes, pins, and drives, attach a shared drive, and create deployments or snapshots.
-- [Uploading Files](https://ardrive.io/help/using-ardrive-apps-using-ardrive-uploading-files/): Upload files to a drive, review the one-time storage price, and wait for upload confirmation.
-- [Web pages](https://ardrive.io/help/using-ardrive-apps-using-ardrive-web-pages/): Find every page you published, open it, copy its link, update it, and give it a name.
+- [Uploading files](https://ardrive.io/help/using-ardrive-apps-using-ardrive-uploading-files/): Upload files to a drive, review the one-time storage price, and wait for upload confirmation.
+- [Web pages](https://ardrive.io/help/using-ardrive-apps-using-ardrive-web-pages/): Find every page you published, open it, copy its link, show its QR code, publish changes, and give it a name.
 
 ---
 
@@ -220,7 +222,7 @@ Learn more about ArFS on in our official docs at [https://docs.ardrive.io](https
 
 ---
 
-# Drive Entity
+# Drive entity
 
 Canonical URL: https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-drive-entity/
 Category: ArDrive as a Platform
@@ -256,7 +258,7 @@ _Drive Entity Transaction example_
 
 ---
 
-# Move File
+# Move file
 
 Canonical URL: https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-move-file/
 Category: ArDrive as a Platform
@@ -275,7 +277,7 @@ Files can be moved from one folder to another within the same Drive.
 
 ---
 
-# Move Folder
+# Move folder
 
 Canonical URL: https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-move-folder/
 Category: ArDrive as a Platform
@@ -294,7 +296,7 @@ Folders can be moved from one folder to another within the same Drive.
 
 ---
 
-# Rename Drive
+# Rename drive
 
 Canonical URL: https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-rename-drive/
 Category: ArDrive as a Platform
@@ -313,7 +315,7 @@ Drives can be renamed from one name to another.
 
 ---
 
-# Rename File
+# Rename file
 
 Canonical URL: https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-rename-file/
 Category: ArDrive as a Platform
@@ -332,7 +334,7 @@ Files can be renamed from one name to another.
 
 ---
 
-# Rename Folder
+# Rename folder
 
 Canonical URL: https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-rename-folder/
 Category: ArDrive as a Platform
@@ -351,7 +353,7 @@ Folders can be renamed from one name to another.
 
 ---
 
-# Schema Diagrams
+# Schema diagrams
 
 Canonical URL: https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-schema-diagrams/
 Category: ArDrive as a Platform
@@ -368,7 +370,7 @@ Sometimes, it is easier to understand how different data types come together to 
 
 ---
 
-# Update File Version
+# Update file version
 
 Canonical URL: https://ardrive.io/help/ardrive-as-a-platform-arweave-file-system-update-file-version/
 Category: ArDrive as a Platform
@@ -393,7 +395,7 @@ When a user adds a new file to a folder, and there is a file in that folder with
 
 ---
 
-# ArDrive On The Permaweb
+# ArDrive on the permaweb
 
 Canonical URL: https://ardrive.io/help/faqs-faq-ardrive-on-the-permaweb-dapp/
 Category: FAQs
@@ -417,15 +419,15 @@ Category: FAQs
 Section: FAQ
 Description: Common questions about ArDrive Turbo Credits, payments, receipts, refunds, and support.
 
-## **Credits, Payments, and Receipts**
+## **Turbo Credits, Payments, and Receipts**
 
-What is a Credit?
+What is a Turbo Credit?
 
--   Credits represent a 1:1 value with the AR token and can be used to upload data to ArDrive.
+-   Turbo Credits represent a 1:1 value with the AR token and can be used to upload data to ArDrive.
 
-Can I view my Credits balance on Viewblock or Wander?
+Can I view my Turbo Credits balance on Viewblock or Wander?
 
--   Credits are specific to ArDrive and can only be viewed and used in ArDrive. To see yours, click your account at the top right of ArDrive, or open the **Billing** page. See [Add Turbo Credits and use Billing](/help/using-ardrive-apps-using-ardrive-add-turbo-credits-and-billing).
+-   Turbo Credits are specific to ArDrive and can only be viewed and used in ArDrive. To see yours, click your account at the top right of ArDrive, or open the **Billing** page. See [Add Turbo Credits and use Billing](/help/using-ardrive-apps-using-ardrive-add-turbo-credits-and-billing).
 
 Which currencies can I pay in?
 
@@ -443,41 +445,41 @@ Is there a free upload allowance?
 
 -   Yes. Your free upload allowance covers small uploads and small changes, such as hiding and unhiding a file. The upload review shows when an action is covered, and says when you have used it up and need credits. Turbo decides what is free, so a small upload is usually free when your allowance covers it, but not always.
 
-Do the value of Credits ever change?
+Does the value of Turbo Credits change?
 
--   Credits have the same storage purchasing power as AR.
+-   Turbo Credits have the same storage purchasing power as AR.
 
 Do you keep my credit card info?
 
--   No. ArDrive keeps a record of your public wallet address, the amount purchased and used Credits when purchases occur. All credit card purchases are processed by Stripe, learn more about their policies [here.](https://stripe.com/privacy "https://stripe.com/privacy")
+-   No. ArDrive keeps a record of your public wallet address, the amount purchased and used Turbo Credits when purchases occur. All credit card purchases are processed by Stripe, learn more about their policies [here.](https://stripe.com/privacy "https://stripe.com/privacy")
 
-Can I use Credits elsewhere on the permaweb?
+Can I use Turbo Credits elsewhere on the permaweb?
 
--   Credits can be used with any apps on Arweave that accept Turbo.
+-   Turbo Credits can be used with any apps on Arweave that accept Turbo.
 
 ## **Refunds, Transfer, & Exchanges**
 
 Can I get a refund for my Credit purchase?
 
--   All sales of Credits are final. When a Credits are purchased, ArDrive holds that balance of AR to cover the cost of data uploaded.
+-   All sales of Turbo Credits are final. When Turbo Credits are purchased, ArDrive holds that balance of AR to cover the cost of data uploaded.
 
-Do Credits expire?
+Do Turbo Credits expire?
 
--   Yes. Credits expire 12 months (1 year) after the date of purchase. See our [Terms of Service](/tos-and-privacy) for details.
+-   Yes. Turbo Credits expire 12 months (1 year) after the date of purchase. See our [Terms of Service](/tos-and-privacy) for details.
 
-Can I transfer Credits to another wallet?
+Can I transfer Turbo Credits to another wallet?
 
--   No, Credits are non-transferable.
+-   No, Turbo Credits are non-transferable.
 
-Can I share my Credits with someone?
+Can I share my Turbo Credits with someone?
 
--   Yes. The person you share with can spend from your Credits until you revoke the share or it expires. The **Billing** page lists the Credits you shared and the Credits shared with you.
+-   Yes. The person you share with can spend from your Turbo Credits until you revoke the share or it expires. The **Billing** page lists the Turbo Credits you shared and the Turbo Credits shared with you.
 
-Can I exchange my Credits for AR?
+Can I exchange my Turbo Credits for AR?
 
--   No, ArDrive is not a crypto exchange and Credits cannot be returned or exchanged.
+-   No, ArDrive is not a crypto exchange and Turbo Credits cannot be returned or exchanged.
 
-Do I get my Credits back if my Turbo upload fails?
+Do I get my Turbo Credits back if my Turbo upload fails?
 
 -   You will not be charged for any failed uploads. If you believe you have been charged please [contact](/contact) the ArDrive team.
 
@@ -497,7 +499,7 @@ Is Turbo Available in ArDrive-CLI?
 
 ---
 
-# Arweave Wallets
+# Arweave wallets
 
 Canonical URL: https://ardrive.io/help/faqs-faq-arweave-wallets/
 Category: FAQs
@@ -542,7 +544,7 @@ Can I use my ArDrive-generated wallet in Wander?
 
 ---
 
-# Everything You Need To Know About ArDrive
+# Everything you need to know about ArDrive
 
 Canonical URL: https://ardrive.io/help/faqs-faq-everything-you-need-to-know-about-ardrive/
 Category: FAQs
@@ -601,7 +603,7 @@ With ArDrive it is easy to upload more than one file at a time.
 
 After you click **Upload files** in the **New** menu, a window opens so you can select files. Choose the files you want, then upload them.
 
-Upload limits depend on upload method, browser, and platform. See [ArDrive App Limits](/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits) for the current limits.
+Upload limits depend on upload method, browser, and platform. See [ArDrive app limits](/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits) for the current limits.
 
 If you accidentally choose the same file twice, ArDrive will catch this and ask if you really want to upload the same file twice. You will then have the option of declining the option to upload or proceed with the transaction.
 
@@ -630,7 +632,7 @@ Are there limits to the amount of data I can upload in one transaction?
 
 Limits depend on upload method, browser, and platform.
 
-**See also: [ArDrive App Limits](/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits)**
+**See also: [ArDrive app limits](/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits)**
 
 #
 Is there data size limits on accounts?
@@ -669,22 +671,22 @@ Arweave is a permanent blockchain. Whatever you upload to Arweave becomes immuta
 
 ---
 
-# How Do Turbo Conversions Work
+# How do Turbo conversions work
 
 Canonical URL: https://ardrive.io/help/faqs-faq-how-do-turbo-conversions-work/
 Category: FAQs
 Section: FAQ
-Description: Understand how Turbo upload prices are estimated from file size, AR, and Credits.
+Description: Understand how Turbo upload prices are estimated from file size, AR, and Turbo Credits.
 
 # Getting the price of an upload
 
-File size is used to determine the base fee to upload data to Arweave. The price of the base fee is set by the Arweave protocol code. ArDrive values Credits at 1:1 with AR when uploading. Prices for uploading in Credits are cheaper than uploading in AR because, while a Credit and AR token have the same value, a community tip is added on to all uploads paid for in AR
+File size is used to determine the base fee to upload data to Arweave. The price of the base fee is set by the Arweave protocol code. ArDrive values Turbo Credits at 1:1 with AR when uploading. Prices for uploading in Turbo Credits are cheaper than uploading in AR because, while a Turbo Credit and AR token have the same value, a community tip is added on to all uploads paid for in AR
 
 Users can purchase credits through ArDrive, and then use them whenever they need to upload their files.
 
 **Note:** All file sizes are represented using binary units of measurement (i.e. 1 mB = 1024 kB).
 
-The price of an upload using Credits takes into account multiple factors like the file size, Arweave network data cost, and other fees required by the service.
+The price of an upload using Turbo Credits takes into account multiple factors like the file size, Arweave network data cost, and other fees required by the service.
 
 # Is the price of data consistent?
 
@@ -727,7 +729,7 @@ ArDrive can remember a private drive on a device you trust, so you don't unlock 
 
 ---
 
-# What Are The Privacy And Encryption Standards?
+# What are the privacy and encryption standards?
 
 Canonical URL: https://ardrive.io/help/faqs-faq-what-are-the-privacy-and-encryption-standards/
 Category: FAQs
@@ -743,7 +745,7 @@ Additionally, every private file has its own ‘private key’ based on the key 
 #
 What password protects my private drives?
 
-One drive password protects all your private drives. If you sign in with a keyfile or a recovery phrase, or with an account you made in ArDrive, your sign-in password is your drive password. If you sign in with a wallet such as Wander, Phantom, Solflare, or MetaMask, you set a drive password the first time you need a private drive. ArDrive can't recover or change it. See [Your drive password](/help/using-ardrive-apps-getting-started-ardrive-password).
+One drive password protects all your private drives. If you sign in with a keyfile or a recovery phrase, or with an account you made in ArDrive, your sign-in password is your drive password. If you sign in with a wallet such as Wander, Phantom, Solflare, or MetaMask, you set a drive password the first time you need a private drive. ArDrive can't recover it, but you can change it in **Account and security**. See [Your drive password](/help/using-ardrive-apps-getting-started-ardrive-password).
 
 #
 How do I share a private file or drive?
@@ -783,7 +785,7 @@ Yes, your private documents can stay private. The only way they can become acces
 
 ---
 
-# What Currencies Or Cryptocurrencies Can I Use To Upload?
+# What currencies or cryptocurrencies can I use to upload?
 
 Canonical URL: https://ardrive.io/help/faqs-faq-what-currencies-or-cryptocurrencies-can-i-use-to-upload/
 Category: FAQs
@@ -844,7 +846,7 @@ So you can be confident that even as the price fluctuates that you are still pay
 
 ---
 
-# What Makes ArDrive Different From Other File Storage Apps
+# What makes ArDrive different from other file storage apps
 
 Canonical URL: https://ardrive.io/help/faqs-faq-what-makes-ardrive-different-from-other-file-storage-apps/
 Category: FAQs
@@ -893,7 +895,7 @@ Three factors allow Arweave’s technology to be a permanent storage system:
 
     Just like a university or non-profit forms an endowment that creates interest to cover costs over time, the Arweave token creates interest that covers costs. Unlike those other endowments, the interest is covering costs that are declining and not rising.
 
-    This design, in the end, creates a reward for the network (the people storing that data) that is greater than the cost to hold the data and maintain it—even over long periods of time. Even in the unlikely case that storage costs do not go down, the upfront free will cover 200 years of storage.
+    This design, in the end, creates a reward for the network (the people storing that data) that is greater than the cost to hold the data and maintain it, even over long periods of time. Even in the unlikely case that storage costs do not go down, the upfront free will cover 200 years of storage.
 
 Want to learn more?  Read our post [**“Can data really be stored forever?”**](https://ardrive.io/can-data-really-be-stored-forever/)
 
@@ -939,7 +941,7 @@ ArDrive is community-owned and operated. [Get in touch](/contact) or join us on 
 
 ---
 
-# Where Can I Make A Feature Request
+# Where can I make a feature request
 
 Canonical URL: https://ardrive.io/help/faqs-faq-where-can-i-make-a-feature-request/
 Category: FAQs
@@ -985,7 +987,7 @@ If a translation is wrong or unclear, tell us on the [feature request](/help/faq
 
 ---
 
-# ArDrive App Limits
+# ArDrive app limits
 
 Canonical URL: https://ardrive.io/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits/
 Category: FAQs
@@ -994,34 +996,34 @@ Description: Current upload and download limits for ArDrive by upload method, pl
 
 Uploads are currently limited depending on how you are using ArDrive or which version of ArDrive you are using. We are always working to raise these limits and will update this page accordingly.
 
-# Upload Size Limits
+# Upload size limits
 
 **Direct-to-network** uploads are paid with AR tokens, and are submitted directly to the Arweave network via an ar.io gateway.
 
-**Turbo** uploads are paid with Credits, and are submitted to the ArDrive Turbo service.
+**Turbo** uploads are paid with Turbo Credits, and are submitted to the ArDrive Turbo service.
 
 The limits posted below are for ArDrive version **2.22.0** and above and apply to both public and private files.
 
-| Platform | Direct-to-Network (AR) | Turbo (Credits) |
+| Platform | Direct-to-Network (AR) | Turbo (credits) |
 | --- | ---: | ---: |
 | Web App | 2 GiB* | 2 GiB |
 | CLI | 2 GiB | 2 GiB |
 
 \* Direct-to-network uploads have no theoretical protocol limit; practical app and browser limits are listed here.
 
-| Browser | Direct-to-Network (AR) | Turbo (Credits) |
+| Browser | Direct-to-Network (AR) | Turbo (credits) |
 | --- | ---: | ---: |
 | Chrome/Edge/Brave | 2 GiB* | 2 GiB |
 | Safari | 2 GiB* | 500 MiB |
 | Firefox | 2 GiB* | 500 MiB |
 
-# Upload Count Limits
+# Upload count limits
 
 The ArDrive Web App has limitations on the amount of files it can upload.
 
 Our testing has shown that Chrome/Brave Browsers can handle up to 1,500 files per upload & Firefox can handle up to 10,000 files.
 
-# Download Size Limits
+# Download size limits
 
 | Platform | Size |
 | --- | ---: |
@@ -1047,7 +1049,7 @@ One gigabyte is equal to 10^9 or 1,000,000,000 bytes.
 
 ---
 
-# Bad Gateway And Network Errors
+# Bad gateway and network errors
 
 Canonical URL: https://ardrive.io/help/faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors/
 Category: FAQs
@@ -1060,7 +1062,7 @@ ArDrive uses Arweave gateways to load account data, retrieve files, show preview
 
 These errors can appear while logging in, syncing a drive, opening a folder, previewing a file, retrieving a file, or downloading a file.
 
-The browser console is the best place to confirm what kind of error is happening and helps the ArDrive team troubleshoot if you need support. See [Check Browser Console Logs](/help/faqs-help-and-troubleshooting-guides-check-browser-console-logs).
+The browser console is the best place to confirm what kind of error is happening and helps the ArDrive team troubleshoot if you need support. See [Check browser console logs](/help/faqs-help-and-troubleshooting-guides-check-browser-console-logs).
 
 Common signs include:
 
@@ -1084,17 +1086,17 @@ Common signs include:
 
 - If the issue is with a file, try opening the file, preview link, or transaction ID again later after gateway indexing catches up.
 
-- If your drive looks stale after the gateway recovers, run a sync or a full resync. See [Sync Your Drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
+- If your drive looks stale after the gateway recovers, run a sync or a full resync. See [Sync your drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
 
-- Advanced users can try changing the data gateway and GraphQL gateway. See [Change Gateway URL For ArDrive](/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive).
+- Advanced users can try changing the data gateway and GraphQL gateway. See [Change gateway URL for ArDrive](/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive).
 
-- If the problem occurs specifically when requesting data through `arweave.net`, compare the identifier across public gateways. See [Trouble Accessing Data Through arweave.net?](/help/faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net).
+- If the problem occurs specifically when requesting data through `arweave.net`, compare the identifier across public gateways. See [Trouble accessing data through arweave.net?](/help/faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net).
 
 - If the problem continues, visit our [contact page](/contact) and include what you were trying to do plus any browser console errors you saw, such as 502, 503, 504, bad gateway, network errors, resource errors, ar.io errors, or GraphQL errors.
 
 ---
 
-# Cannot Access Or Retrieve A File
+# Cannot access or retrieve a file
 
 Canonical URL: https://ardrive.io/help/faqs-help-and-troubleshooting-guides-cannot-access-or-retrieve-file/
 Category: FAQs
@@ -1105,9 +1107,9 @@ If you cannot access, retrieve, preview, or download a file in ArDrive Web, the 
 
 ArDrive retrieves file data through Arweave gateways. During periods of heavy network activity, gateway maintenance, ar.io routing issues, or temporary gateway errors, a file may fail to load even if it is still stored permanently on Arweave.
 
-If you are seeing 502, 503, 504, bad gateway, network, resource, ar.io, GraphQL, gateway, or frontend errors, see [Bad Gateway And Network Errors](/help/faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors).
+If you are seeing 502, 503, 504, bad gateway, network, resource, ar.io, GraphQL, gateway, or frontend errors, see [Bad gateway and network errors](/help/faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors).
 
-The browser console is the best place to confirm whether the file issue is a gateway, network, resource, GraphQL, ar.io, or frontend error. See [Check Browser Console Logs](/help/faqs-help-and-troubleshooting-guides-check-browser-console-logs).
+The browser console is the best place to confirm whether the file issue is a gateway, network, resource, GraphQL, ar.io, or frontend error. See [Check browser console logs](/help/faqs-help-and-troubleshooting-guides-check-browser-console-logs).
 
 Common signs include:
 
@@ -1131,11 +1133,11 @@ Common signs include:
 
 - If you have a public preview link or transaction ID, try opening it again later after gateway indexing catches up.
 
-- If the file should be in your drive but does not appear, or its status is stuck red or orange, try manually syncing your drive. See [Sync Your Drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
+- If the file should be in your drive but does not appear, or its status is stuck red or orange, try manually syncing your drive. See [Sync your drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
 
-- Advanced users can try changing the data gateway and GraphQL gateway. See [Change Gateway URL For ArDrive](/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive).
+- Advanced users can try changing the data gateway and GraphQL gateway. See [Change gateway URL for ArDrive](/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive).
 
-- If the file is available through another public gateway but not through `arweave.net`, see [Trouble Accessing Data Through arweave.net?](/help/faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net).
+- If the file is available through another public gateway but not through `arweave.net`, see [Trouble accessing data through arweave.net?](/help/faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net).
 
 - To confirm the file is stored on Arweave at all, look up its transaction ID on a [block explorer](/help/understanding-the-permaweb-general-block-explorers). A transaction can be confirmed on-chain and still be slow to appear in ArDrive.
 
@@ -1143,7 +1145,7 @@ Common signs include:
 
 ---
 
-# Change Gateway URL For ArDrive
+# Change gateway URL for ArDrive
 
 Canonical URL: https://ardrive.io/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive/
 Category: FAQs
@@ -1173,7 +1175,7 @@ This setting is for advanced users. Changing it can affect loading, syncing, pre
 
 Settings says "Advanced. Change these only if you know you need to."
 
-After you change the gateway, run a full resync so ArDrive rebuilds its view. See [Sync Your Drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
+After you change the gateway, run a full resync so ArDrive rebuilds its view. See [Sync your drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
 
 ## Change the gateway before you log in
 
@@ -1184,7 +1186,7 @@ You can change gateway settings from the login screen.
 
 ![The settings menu on the welcome screen with Set gateway, Set GraphQL server, Set Turbo services, and Sync all drives on login](/help/3-0/login-settings-menu.png)
 
-The same menu has the **Sync all drives on login** switch and the ArDrive version. The welcome dialog that asks for your password has the same settings icon.
+The same menu has the **Sync all drives on login** switch and the ArDrive version. In Settings, this switch is called **Sync all drives when I sign in**. The welcome dialog that asks for your password has the same settings icon.
 
 ## After an update
 
@@ -1196,7 +1198,7 @@ Try another gateway if you troubleshoot syncing, previews, or gateway availabili
 
 ---
 
-# Check Browser Console Logs
+# Check browser console logs
 
 Canonical URL: https://ardrive.io/help/faqs-help-and-troubleshooting-guides-check-browser-console-logs/
 Category: FAQs
@@ -1233,11 +1235,11 @@ Console logs can show whether the issue looks like a password or wallet problem,
 
 If you contact us, include what you were trying to do and the console errors you saw. A screenshot of the console is helpful.
 
-Do not share your password, seed phrase, private key, or wallet keyfile. If a screenshot includes sensitive information, hide it before sending.
+Do not share your password, recovery phrase, private key, or wallet keyfile. If a screenshot includes sensitive information, hide it before sending.
 
 ---
 
-# Clearing Your Cache
+# Clearing your cache
 
 Canonical URL: https://ardrive.io/help/faqs-help-and-troubleshooting-guides-clearing-your-cache/
 Category: FAQs
@@ -1254,9 +1256,9 @@ Syncing a large Drive can take several minutes depending on how many items are i
 
 **Before you clear site data:** clearing the site data for ArDrive signs you out and makes ArDrive forget what it remembers on this device: remembered drives, saved accounts, and your settings. You need your sign-in password or wallet to sign in again, and your drive password to unlock private drives again. Make sure you have your keyfile or recovery phrase. See [Account and security](/help/using-ardrive-apps-using-ardrive-account-and-security).
 
-# Clearing Your Cache
+# Clearing your cache
 
-## Brave Browser
+## Brave browser
 
 -   brave://settings in the search bar
 
@@ -1272,7 +1274,7 @@ Syncing a large Drive can take several minutes depending on how many items are i
 
 -   reload [app.ardrive.io](https://app.ardrive.io/)
 
-## Chrome Browser
+## Chrome browser
 
 -   chrome://settings in the search bar
 
@@ -1288,7 +1290,7 @@ Syncing a large Drive can take several minutes depending on how many items are i
 
 -   reload [app.ardrive.io](https://app.ardrive.io/)
 
-## Firefox Browser
+## Firefox browser
 
 -   In the Menu bar at the top of the screen, click Firefox and select Preferences.
 
@@ -1304,7 +1306,7 @@ Syncing a large Drive can take several minutes depending on how many items are i
 
 -   Close the _about:preferences_ page. Any changes you've made will automatically be saved.
 
-## Safari Browser
+## Safari browser
 
 1.  While Safari is running, select the first option, Safari, from the top left of your menu bar.
 
@@ -1320,7 +1322,7 @@ Syncing a large Drive can take several minutes depending on how many items are i
 
 ---
 
-# Drive Syncing Issues
+# Drive syncing issues
 
 Canonical URL: https://ardrive.io/help/faqs-help-and-troubleshooting-guides-drive-syncing-issues/
 Category: FAQs
@@ -1337,17 +1339,17 @@ In most cases, this resolves on its own within a few hours.
 
 - Wait a few hours and check your drive again.
 
-- If the drive still looks stale, run a sync. If that does not find the missing files or folders, run a full resync. See [Sync Your Drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
+- If the drive still looks stale, run a sync. If that does not find the missing files or folders, run a full resync. See [Sync your drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
 
 - Refresh ArDrive or sign out and back in if the app still looks stale.
 
-- Advanced users can try changing the data gateway and GraphQL gateway. See [Change Gateway URL For ArDrive](/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive).
+- Advanced users can try changing the data gateway and GraphQL gateway. See [Change gateway URL for ArDrive](/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive).
 
 - If the problem lasts longer than a few hours, visit our [contact page](/contact) for outage updates or service status.
 
 ---
 
-# File Upload Issues And Workarounds
+# File upload issues and workarounds
 
 Canonical URL: https://ardrive.io/help/faqs-help-and-troubleshooting-guides-file-upload-issues-and-workarounds/
 Category: FAQs
@@ -1374,7 +1376,7 @@ End-to-end, this can take upwards of 30 minutes.
 
 After files are mined and indexed, they are accessible via ArDrive and visible on any Arweave [block explorer](/help/understanding-the-permaweb-general-block-explorers).
 
-# Tracking Upload Status
+# Tracking upload status
 
 ArDrive tries to track the status of each transaction in order to let the user know when their files are stored on the network.
 
@@ -1396,7 +1398,7 @@ We recently began packing all ArDrive transactions into bundles to improve ArFS 
 
 If your file status is red, the transaction may have failed and your file may not be permanently stored on the Arweave network. Use `turbo-gateway.com/` plus your transaction id to see if your file made it to Arweave 5–15 minutes after you upload your data through the web. If your file fails to reach Arweave, the fees you paid for uploading this data are not spent, and the funds return to your ArDrive wallet.
 
-If the transaction later appears on the gateway but the file is still missing from your drive or its status stays red or orange, try manually syncing your drive. Start with a sync, then use a full resync if the file still does not appear. See [Sync Your Drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
+If the transaction later appears on the gateway but the file is still missing from your drive or its status stays red or orange, try manually syncing your drive. Start with a sync, then use a full resync if the file still does not appear. See [Sync your drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
 
 Using an Incognito Tab or logging out of ArDrive will clear your local cache of data, including files that have not been mined. If you log out and back in, the files marked red will disappear.
 
@@ -1404,11 +1406,11 @@ Using an Incognito Tab or logging out of ArDrive will clear your local cache of 
 
 A block explorer is another way to validate your transactions and their status on the Arweave network. Search your ArDrive wallet address to see every transaction you have made, or look up a single transaction ID to check whether it was mined into a block.
 
-See [Block Explorers](/help/understanding-the-permaweb-general-block-explorers) for the URLs to use, what the different transaction types mean, and why a confirmed transaction can still take time to appear in ArDrive.
+See [Block explorers](/help/understanding-the-permaweb-general-block-explorers) for the URLs to use, what the different transaction types mean, and why a confirmed transaction can still take time to appear in ArDrive.
 
 ---
 
-# Login Trouble
+# Login trouble
 
 Canonical URL: https://ardrive.io/help/faqs-help-and-troubleshooting-guides-login-trouble/
 Category: FAQs
@@ -1427,9 +1429,9 @@ If you sign in and a private drive shows **Locked**, ArDrive can't open it with 
 
 ArDrive shows **Login failed** when a sign-in doesn't finish. If it says "Something went wrong. Try again. If it keeps happening, copy the logs and send them to us.", try again. If it keeps happening, click **Copy logs** in the message and include them when you contact us. If it says "We couldn't reach the server. Check your connection and try again.", check your connection first. If it says "Update your wallet extension, then try again.", update the wallet extension in your browser.
 
-If you do not see an invalid password or wallet message, and instead see repeated network, resource, 502, 503, 504, bad gateway, ar.io, GraphQL, or frontend errors, the issue may not be your password or keyfile. See [Bad Gateway And Network Errors](/help/faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors).
+If you do not see an invalid password or wallet message, and instead see repeated network, resource, 502, 503, 504, bad gateway, ar.io, GraphQL, or frontend errors, the issue may not be your password or keyfile. See [Bad gateway and network errors](/help/faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors).
 
-The browser console is the best place to confirm whether the login issue is a password, wallet, gateway, network, or frontend error. See [Check Browser Console Logs](/help/faqs-help-and-troubleshooting-guides-check-browser-console-logs).
+The browser console is the best place to confirm whether the login issue is a password, wallet, gateway, network, or frontend error. See [Check browser console logs](/help/faqs-help-and-troubleshooting-guides-check-browser-console-logs).
 
 # What to do
 
@@ -1439,18 +1441,18 @@ The browser console is the best place to confirm whether the login issue is a pa
 
 - Refresh ArDrive and try logging in again.
 
-- If the browser console shows 502, 503, 504, bad gateway, network, resource, ar.io, GraphQL, or frontend errors, see [Bad Gateway And Network Errors](/help/faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors).
+- If the browser console shows 502, 503, 504, bad gateway, network, resource, ar.io, GraphQL, or frontend errors, see [Bad gateway and network errors](/help/faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors).
 
 - If the problem continues, visit our [contact page](/contact) and include how you are logging in, whether you saw an invalid password message, and any browser console errors you saw.
 
 ---
 
-# Sync Your Drive
+# Sync your drive
 
 Canonical URL: https://ardrive.io/help/faqs-help-and-troubleshooting-guides-sync-your-drive/
 Category: FAQs
 Section: Help And Troubleshooting Guides
-Description: Use Sync or Full resync when files show red or orange status, recently uploaded files don't appear, or your drive looks stale.
+Description: Use a sync or a full resync when files show red or orange status, recently uploaded files don't appear, or your drive looks stale.
 
 Syncing brings ArDrive up to date with your drives on Arweave. If your drive looks stale, recently uploaded files don't appear, or files show red or orange status longer than expected, run a sync.
 
@@ -1475,19 +1477,19 @@ While a drive syncs, ArDrive shows how far it is. Click **Stop syncing** to end 
 
 A drive you haven't synced on this device shows "This drive isn't synced on this device". Click **Sync this drive** to see its files and folders.
 
-## When to use Sync
+## When to use sync
 
-Use **Sync** when:
+Use **Sync all drives** or **Sync this drive** when:
 
 - Your drive mostly looks right, but recent files or folders are missing.
 - A file status hasn't updated after waiting for gateway indexing.
 - You reloaded ArDrive and want it to check for changes.
 
-## When to use Full resync
+## When to use a full resync
 
-A full resync rereads the whole history of your drives from Arweave, without using snapshots. Use **Full resync** when:
+A full resync rereads the whole history of your drives from Arweave, without using snapshots. Use **Full resync all drives** or **Full resync this drive** when:
 
-- **Sync** doesn't find the missing files or folders.
+- A sync doesn't find the missing files or folders.
 - Your drive looks incomplete or out of date.
 - You changed gateways and want ArDrive to rebuild its view of your drive.
 - Support asks you to run a full resync.
@@ -1509,20 +1511,20 @@ Click **Sync history** in the sync menu. It lists the most recent syncs on this 
 Open **Settings** from your account menu. Under **Sync**:
 
 - **Automatic sync** checks your drives for changes every 5 minutes while ArDrive is open.
-- **Sync all drives when I sign in** syncs every drive at sign-in. When it is off, ArDrive reads only the drive you open.
+- **Sync all drives when I sign in** syncs every drive at sign-in. The welcome screen's settings menu calls the same switch **Sync all drives on login**. When it is off, ArDrive reads only the drive you open.
 - **Sync from snapshots** loads large drives faster from a saved copy. Turn it off to read every change from the start.
 
 ## When sync doesn't fix it
 
 If the gateway hasn't indexed the file, folder, or upload yet, a sync can't find it. Wait a few minutes to a few hours, then try again.
 
-If you keep seeing gateway, GraphQL, 502, 503, 504, or bad gateway errors, see [Bad Gateway And Network Errors](/help/faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors).
+If you keep seeing gateway, GraphQL, 502, 503, 504, or bad gateway errors, see [Bad gateway and network errors](/help/faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors).
 
-Advanced users can change the gateway. See [Change Gateway URL For ArDrive](/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive).
+Advanced users can change the gateway. See [Change gateway URL for ArDrive](/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive).
 
 ---
 
-# Trouble Accessing Data Through arweave.net?
+# Trouble accessing data through arweave.net?
 
 Canonical URL: https://ardrive.io/help/faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net/
 Category: FAQs
@@ -1549,7 +1551,7 @@ If a file will not load through `arweave.net`, the fastest way to narrow it down
 
 - **It fails through every gateway:** This points to transaction confirmation, upload processing, or data availability rather than a single gateway. Visit our [contact page](/contact) with one identifier and ArDrive or Turbo support can help.
 
-- **The transaction never finalized or the upload failed:** Confirm the status on a [block explorer](/help/understanding-the-permaweb-general-block-explorers), then start with [File Upload Issues And Workarounds](/help/faqs-help-and-troubleshooting-guides-file-upload-issues-and-workarounds) and follow the steps for the service you uploaded with.
+- **The transaction never finalized or the upload failed:** Confirm the status on a [block explorer](/help/understanding-the-permaweb-general-block-explorers), then start with [File upload issues and workarounds](/help/faqs-help-and-troubleshooting-guides-file-upload-issues-and-workarounds) and follow the steps for the service you uploaded with.
 
 # What to include if you contact us
 
@@ -1563,11 +1565,11 @@ If a file will not load through `arweave.net`, the fastest way to narrow it down
 
 - Roughly when the problem started
 
-Please do not send full manifests, entire collections, or large diagnostic logs unless a support reviewer asks for them. Never share your seed phrase, private key, or wallet keyfile.
+Please do not send full manifests, entire collections, or large diagnostic logs unless a support reviewer asks for them. Never share your recovery phrase, private key, or wallet keyfile.
 
 ---
 
-# Turbo Gateway Rate Limits
+# Turbo gateway rate limits
 
 Canonical URL: https://ardrive.io/help/faqs-help-and-troubleshooting-guides-turbo-gateway-rate-limits/
 Category: FAQs
@@ -1601,13 +1603,13 @@ For heavier or ongoing data access, you can use another gateway on the ar.io net
 
 # Related help
 
-- For ArDrive Web upload and download size limits by platform and browser, see [ArDrive App Limits](/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits).
-- If a file will not load through a specific public gateway, see [Trouble Accessing Data Through arweave.net?](/help/faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net).
+- For ArDrive Web upload and download size limits by platform and browser, see [ArDrive app limits](/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits).
+- If a file will not load through a specific public gateway, see [Trouble accessing data through arweave.net?](/help/faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net).
 - For Turbo Credits, payments, and receipts, see [ArDrive Turbo](/help/faqs-faq-ardrive-turbo).
 
 ---
 
-# Arweave Manifests
+# Arweave manifests
 
 Canonical URL: https://ardrive.io/help/understanding-the-permaweb-general-arweave-manifests/
 Category: Understanding The Permaweb
@@ -1646,7 +1648,7 @@ Want to learn more? Check out this deep dive into Arweave Manifests and demonstr
 
 # \---
 
-# Use Cases
+# Use cases
 
 Arweave Manifests tie many transaction IDs to one transaction ID. This opens a variety of use cases
 
@@ -1681,7 +1683,7 @@ Any other file in the manifest can be seen by adding the corresponding filename,
 
 -   [https://turbo-gateway.com/Bgw5-GwpymUoe5VMeb-No9WWXpjWsq\_8g4oeiGP5RnA/**1110.png**](https://turbo-gateway.com/Bgw5-GwpymUoe5VMeb-No9WWXpjWsq_8g4oeiGP5RnA/1110.png)
 
-# Static Site Hosting
+# Static site hosting
 
 Static, HTML based web sites are another use for Arweave Manifests. Whether it is a custom developed site, leverages an easy to use template, or taken from an existing portal like WordPress, they can all be uploaded to ArDrive and tied together with an Arweave Manifest, and deployed as a website on the permaweb.
 
@@ -1701,7 +1703,7 @@ A manifest is made of that Drive (dKA3lLa10okiDj5w7s502YHOzc\_Pg-ZM3y8y0hQ8v8E) 
 
 **NOTE:** If you need to update your website, a new manifest is needed to capture changes to your website.
 
-# React App Hosting
+# React app hosting
 
 React apps also work with manifests and can be permanently served from the Permaweb.
 
@@ -1727,7 +1729,7 @@ Need to change a file? Items in a manifest can be modified, like changing the na
 
 Each version of the manifest is stored permanently, allowing web site and web app version control back to the first iteration ever published.
 
-# Raw Endpoint
+# Raw endpoint
 
 To view all the paths of a manifest, use the \`raw\` endpoint followed by the manifest transaction ID:
 
@@ -1741,7 +1743,7 @@ For a more advanced Manifest creation experience, like creating manifests out of
 
 ---
 
-# Block Explorers
+# Block explorers
 
 Canonical URL: https://ardrive.io/help/understanding-the-permaweb-general-block-explorers/
 Category: Understanding The Permaweb
@@ -1772,7 +1774,7 @@ To look up a transaction or data item:
 
 Paste a public wallet address into the address page to see every transaction that wallet has made, including uploads made through ArDrive.
 
-Your public wallet address is safe to share and safe to paste into an explorer. Your seed phrase, private key, and wallet keyfile are not, and no explorer will ever ask for them.
+Your public wallet address is safe to share and safe to paste into an explorer. Your recovery phrase, private key, and wallet keyfile are not, and no explorer will ever ask for them.
 
 # Check whether an upload reached Arweave
 
@@ -1780,7 +1782,7 @@ Copy the transaction ID or data-item ID from ArDrive and open it on a `/tx/` pag
 
 -   If the explorer shows the transaction mined into a block, the data reached Arweave.
 
--   If the explorer cannot find it, the upload may still be in progress rather than failed. Blocks are mined every two minutes on average but can take longer, and bundled transactions have to be unbundled before they appear everywhere. Allow roughly 30 minutes before treating an upload as failed. See [File Upload Issues And Workarounds](/help/faqs-help-and-troubleshooting-guides-file-upload-issues-and-workarounds).
+-   If the explorer cannot find it, the upload may still be in progress rather than failed. Blocks are mined every two minutes on average but can take longer, and bundled transactions have to be unbundled before they appear everywhere. Allow roughly 30 minutes before treating an upload as failed. See [File upload issues and workarounds](/help/faqs-help-and-troubleshooting-guides-file-upload-issues-and-workarounds).
 
 # Transaction types you will see
 
@@ -1792,7 +1794,7 @@ Copy the transaction ID or data-item ID from ArDrive and open it on a `/tx/` pag
 
 # What an explorer will not show you
 
--   **Your Turbo Credits balance.** Credits are specific to ArDrive and can only be viewed there. See [ArDrive Turbo](/help/faqs-faq-ardrive-turbo).
+-   **Your Turbo Credits balance.** Turbo Credits are specific to ArDrive and can only be viewed there. See [ArDrive Turbo](/help/faqs-faq-ardrive-turbo).
 
 -   **The contents of private files.** Private drives are encrypted before upload, so an explorer only shows the encrypted data.
 
@@ -1804,19 +1806,19 @@ Copy the transaction ID or data-item ID from ArDrive and open it on a `/tx/` pag
 
 An explorer reports the state of the Arweave network. ArDrive additionally depends on gateways unbundling and indexing the transaction, and on your drive being synced. A transaction can be confirmed on-chain and still be missing from your drive for a while.
 
-If an explorer shows your transaction but ArDrive does not, run a sync and then a full resync. See [Sync Your Drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
+If an explorer shows your transaction but ArDrive does not, run a sync and then a full resync. See [Sync your drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
 
-If the data will not load through a particular gateway, see [Trouble Accessing Data Through arweave.net?](/help/faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net).
+If the data will not load through a particular gateway, see [Trouble accessing data through arweave.net?](/help/faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net).
 
 # Sharing what you find with support
 
 If you contact us about an upload, include the explorer link or the raw transaction ID. That is usually enough for support to see the same evidence you are looking at. Visit our [contact page](/contact) to get in touch.
 
-Never share your seed phrase, private key, or wallet keyfile with anyone, including anyone claiming to be ArDrive support.
+Never share your recovery phrase, private key, or wallet keyfile with anyone, including anyone claiming to be ArDrive support.
 
 ---
 
-# What Is The Permaweb
+# What is the permaweb
 
 Canonical URL: https://ardrive.io/help/understanding-the-permaweb-general-what-is-the-permaweb/
 Category: Understanding The Permaweb
@@ -1846,33 +1848,43 @@ Each drive, folder, and file has one menu with its actions. The menu is the same
 
 ## Files
 
+{/* SHOT: menu-file.png: a public file's menu showing Copy file link and File link QR code */}
 ![A file's menu](/help/3-0/menu-file.png)
 
 A file's menu has these items:
 
 - **Preview.** Opens a public file at its web address. See [Public preview](/help/using-ardrive-apps-actions-public-preview).
 - **Share file.** See [File sharing](/help/using-ardrive-apps-actions-file-sharing).
+- **Copy file link.** Copies the link to the file's data. Shows for a public file whose upload is confirmed.
+- **File link QR code.** Shows a QR code for that link. Shows when **Copy file link** does. See [QR codes](/help/using-ardrive-apps-using-ardrive-qr-codes).
 - **Publish to web.** See [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web).
 - **Download.** See [Download a file](/help/using-ardrive-apps-actions-download-a-file).
 - **Rename.** A text note has **Edit note** instead. See [Rename a file or folder](/help/using-ardrive-apps-actions-rename-a-file-or-folder).
 - **Move.** See [Move a file or folder](/help/using-ardrive-apps-actions-move-a-file-or-folder).
-- **Add license.** See [Licensing your data](/help/using-ardrive-apps-actions-licensing-your-data).
+- **Add license.** See [Licensing your data](/help/using-ardrive-apps-actions-licensing-your-data). A file that has a license shows **Update license** instead. A pinned file has neither.
 - **Hide** or **Unhide.** See [Hiding files](/help/using-ardrive-apps-actions-hiding-files-from-your-drive).
 - **More info.** Opens the details panel.
 
-A private file has no **Preview**. Its **Publish to web** makes a file page that opens only with the key in its link. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
+- **Check upload status.** Shows while the upload is pending.
+
+A private file has no **Preview**, **Copy file link**, or **File link QR code**. Its **Publish to web** makes a file page that opens only with the key in its link. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
 
 ## Folders
 
 ![A folder's menu](/help/3-0/menu-folder.png)
 
-A folder's menu has **Open**, **Share folder**, **Publish to web**, **Download**, **Rename**, **Move**, **Add license**, **Make thumbnails**, **Hide**, and **More info**. **Make thumbnails** makes the thumbnails that the gallery needs for the images in the folder. See [Gallery view](/help/using-ardrive-apps-actions-gallery-view).
+A folder's menu has **Open**, **Share folder**, **Pin to my drive**, **Publish to web**, **Download**, **Rename**, **Move**, **Add license**, **Make thumbnails**, **Hide**, and **More info**. You own the folder for **Rename**, **Move**, **Add license**, **Make thumbnails**, and **Hide**. **Pin to my drive** shows for a folder in a public drive that someone else owns. See [Pin files, folders and drives](/help/using-ardrive-apps-using-ardrive-pin-a-file). **Make thumbnails** makes the thumbnails that the gallery needs for the images in the folder. See [Gallery view](/help/using-ardrive-apps-actions-gallery-view).
 
 ## Drives
 
 ![A drive's menu](/help/3-0/menu-drive.png)
 
-A drive's menu has **Share drive**, **Publish to web**, **Download**, **Export contents**, **Rename drive**, **Create snapshot**, **Make thumbnails**, **Hide**, **Sync this drive**, **Full resync this drive**, and **More info**. A drive that is already published shows **Published to web**. A private drive publishes as a private page. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages). A drive that someone else owns, and you attached, also has **Detach drive**. See [Attach a drive](/help/using-ardrive-apps-using-ardrive-attach-a-drive#detach-a-drive). See [Export a CSV table](/help/using-ardrive-apps-actions-export-csv-table) for **Export contents**.
+A drive's menu has **Share drive**, **Pin to my drive**, **Publish to web**, **Download**, **Export contents**, **Rename drive**, **Create snapshot**, **Make thumbnails**, **Hide**, **Sync this drive**, **Full resync this drive**, and **More info**. A private drive publishes as a private page. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
+
+- **Pin to my drive.** Shows for a public drive that someone else owns, when you are signed in.
+- **Detach drive.** Shows for a drive that someone else owns, which you attached. See [Attach a drive](/help/using-ardrive-apps-using-ardrive-attach-a-drive#detach-a-drive).
+- **Download**, **Export contents**, and the other items that read files. Show after the drive has synced on this device. **Rename drive**, **Create snapshot**, and **Make thumbnails** are for drives you own.
+ See [Export a CSV table](/help/using-ardrive-apps-actions-export-csv-table) for **Export contents**.
 
 ## The details panel
 
@@ -1882,7 +1894,7 @@ Double-click a file, or click **More info**, to open its details panel. The pane
 
 ---
 
-# ArDrive Explorer View
+# ArDrive explorer view
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-ardrive-explorer-view/
 Category: Using ArDrive Apps
@@ -1891,11 +1903,11 @@ Description: Where to find the actions for your drives, folders, and files in Ar
 
 Each drive, folder, and file has one menu with its actions, such as **Share**, **Publish to web**, **Download**, **Rename**, and **Move**. Click the menu at the right of a row to open it.
 
-For an overview, see [Drive Explorer](/help/using-ardrive-apps-actions-drive-explorer).
+For an overview, see [Drive explorer](/help/using-ardrive-apps-actions-drive-explorer).
 
 ---
 
-# Download A File
+# Download a file
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-download-a-file/
 Category: Using ArDrive Apps
@@ -1917,7 +1929,7 @@ There is no charge to download, preview, or share your files in ArDrive.
 
 ---
 
-# Drive Explorer
+# Drive explorer
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-drive-explorer/
 Category: Using ArDrive Apps
@@ -1945,7 +1957,7 @@ A single click selects a row. A double-click opens it: a drive or a folder opens
 
 ## Your drives page
 
-**Your drives** lists each drive with when it last synced on this device, how many files and how much it holds, and when you created it. A drive you haven't synced on this device shows "Not synced on this device". See [Sync Your Drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
+**Your drives** lists each drive with when it last synced on this device, how many files and how much it holds, and when you created it. A drive you haven't synced on this device shows "Not synced on this device". See [Sync your drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
 
 ## Inside a drive
 
@@ -1957,7 +1969,7 @@ For the actions on drives, folders, and files, see [Actions](/help/using-ardrive
 
 ---
 
-# Drive Sharing
+# Drive sharing
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-drive-sharing/
 Category: Using ArDrive Apps
@@ -1971,6 +1983,8 @@ Share a drive or a folder with a link. The person who opens the link doesn't nee
 1. Open the drive.
 2. Click the menu at the right of the drive name, and click **Share drive**.
 3. In **Share drive with others**, click **Copy link**, then click **Done**.
+
+To open the link on a phone, click the QR code icon next to it. See [QR codes](/help/using-ardrive-apps-using-ardrive-qr-codes).
 
 Anyone with the link goes straight to the drive, with no account or login. See [Open a drive without signing in](/help/using-ardrive-apps-using-ardrive-open-a-drive-without-signing-in).
 
@@ -2016,14 +2030,21 @@ The option **Include the key in the link** is off when the dialog opens. If you 
 
 ---
 
-# Export Csv Table
+# Export a CSV table
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/
 Category: Using ArDrive Apps
 Section: Actions
 Description: Export a CSV inventory of Drive contents, transaction IDs, links, and metadata.
 
-Exporting a CSV file of your Drives contents work with both public & private Drives.
+Exporting a CSV file of your drive's contents works with both public and private drives.
+
+## Export a CSV table
+
+1. Open the menu at the right of the drive name.
+2. Click **Export contents**.
+
+The menu shows **Export contents** after the drive has synced on this device.
 
 The CSV contains the following information:
 
@@ -2045,13 +2066,13 @@ The CSV contains the following information:
 
 -   Direct Download Link from turbo-gateway.com
 
-    -   Direct Download Links from a Private Drive are encrypted & won’t be accessible without the file key.
+    -   Direct Download Links from a Private Drive are encrypted & won’t be accessible without the file's access key.
 
-Use the [Share File](/help/using-ardrive-apps-actions-file-sharing/) feature to get a link with the file key.
+Use the [Share File](/help/using-ardrive-apps-actions-file-sharing/) feature to get a link with the file's access key.
 
 ---
 
-# File Sharing
+# File sharing
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-file-sharing/
 Category: Using ArDrive Apps
@@ -2069,6 +2090,8 @@ To share a folder or a whole drive, see [Drive sharing](/help/using-ardrive-apps
 3. Send the link, then click **Done**.
 
 ![Share file with others for a public file, with the link hidden](/help/3-0/share-public-file.png)
+
+To open the link on a phone, click the QR code icon next to it. See [QR codes](/help/using-ardrive-apps-using-ardrive-qr-codes). For a public file, **Copy file link** in the file's menu copies the link to the file's data instead.
 
 Optional: turn on **Link to this version only**. The link then always opens this version, even after you upload a new one.
 
@@ -2124,6 +2147,7 @@ In a folder, click **List** or **Gallery** in the folder bar. ArDrive remembers 
 ## What the gallery shows
 
 - Folders come first, then files grouped by month, in the order the list uses.
+- A folder tile shows a cover: a 2 by 2 mosaic of the first four images in the folder, in the folder's sort order. Only images with a thumbnail count. Hidden images and failed uploads don't. A folder with no such images shows no cover. Use **Make thumbnails** to make more.
 - Photos sit in rows that fill the width. Documents and other files show as tiles with their type.
 - In a long folder, a **Timeline** on the right jumps to a year.
 - Each month has a circle. Click it to select every item in that month.
@@ -2154,6 +2178,12 @@ Full screen follows the order you see: the months in the gallery, or the sort of
 ![The first photo in full screen, with only the next arrow](/help/3-0/gallery-fullscreen-first.png)
 
 The thumbnail shows at once, and the original fades in over it. On a phone, a full-screen photo follows the way you hold the phone.
+
+## Shared public link
+
+When you share a public folder, a visitor who isn't signed in sees it as an album. The header shows the folder name, how many items it has, and "shared by a public link". **Download all** saves the folder as a zip. The photos show in the gallery. See [Drive sharing](/help/using-ardrive-apps-actions-drive-sharing).
+
+{/* SHOT: gallery-visitor-album.png: a shared public folder opened by a visitor, showing the album header with the item count, shared by a public link, and Download all */}
 
 ## Gallery on a phone
 
@@ -2200,7 +2230,7 @@ Until then, the details say "Being stored permanently" and "Usually within an ho
 
 ---
 
-# Hiding Files From Your Drive
+# Hiding files from your drive
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-hiding-files-from-your-drive/
 Category: Using ArDrive Apps
@@ -2246,7 +2276,7 @@ Click **Hidden** in the sidebar to see every hidden drive. The menu of a hidden 
 
 ---
 
-# Licensing Your Data
+# Licensing your data
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-licensing-your-data/
 Category: Using ArDrive Apps
@@ -2305,7 +2335,7 @@ If you need help with licenses, visit our [contact page](/contact).
 
 ---
 
-# Move A File Or Folder
+# Move a file or folder
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-move-a-file-or-folder/
 Category: Using ArDrive Apps
@@ -2331,7 +2361,7 @@ Moving is a small write. When your free upload allowance covers it, it costs not
 
 ---
 
-# New File Versions
+# New file versions
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-new-file-versions/
 Category: Using ArDrive Apps
@@ -2344,11 +2374,11 @@ There are no version limits, and each new version contains the full data of that
 
 Learn more about the [Arweave File System](http://ardrive.io/arfs).
 
-Note: ArDrive exposes version history in the Info panel of the file.
+To see the version history, open the file's menu and click **More info**. The details panel opens. Its **Activity** tab lists each version.
 
 ---
 
-# Public Preview
+# Public preview
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-public-preview/
 Category: Using ArDrive Apps
@@ -2374,7 +2404,7 @@ If your browser can't display a file type, it downloads the file instead.
 
 ---
 
-# Rename A File Or Folder
+# Rename a file or folder
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-rename-a-file-or-folder/
 Category: Using ArDrive Apps
@@ -2415,7 +2445,7 @@ To learn how ArFS records changes, see the [ArFS documentation](https://ardrive.
 
 ---
 
-# Storing Your NFT Data With ArDrive Web
+# Storing your NFT data with ArDrive web
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-storing-your-nft-data-with-ardrive-web/
 Category: Using ArDrive Apps
@@ -2529,7 +2559,7 @@ Category: Using ArDrive Apps
 Section: Getting Started
 Description: Log in to ArDrive with your 12-word recovery phrase and your password.
 
-Your recovery phrase is the 12 words you saved when you made your account. You can log in with it on any device, without a keyfile.
+Your recovery phrase is the 12 words you saved when you made your account. Some wallets call it a seed phrase. You can log in with it on any device, without a keyfile.
 
 ## Log in with a recovery phrase
 
@@ -2622,7 +2652,7 @@ Install Phantom or Solflare in your browser and unlock it. ArDrive shows the sig
 3. Approve the requests that your wallet shows. ArDrive asks the wallet to connect and to sign a message. While it waits, it says **Approve in Phantom** or **Approve in Solflare**.
 4. Wait while ArDrive says **Setting up your account.** The first sign-in takes longer.
 
-ArDrive opens **Your drives**. A new account shows **Getting started**, where you can upload files or create a drive.
+ArDrive opens **Your drives**. A new account shows **Getting started**. It says "Upload files to start. They go into a private drive, My files." Click **Upload your first files**.
 
 If ArDrive says **Login failed**, close the message, check that your wallet is unlocked, and try again.
 
@@ -2757,7 +2787,7 @@ Category: Using ArDrive Apps
 Section: Getting Started
 Description: One password protects all your private drives. Learn which password you use, how to unlock a locked drive, and how Remember on this device works.
 
-One password protects all your private drives. ArDrive can't change or recover it. If you lose it, you can't open your private drives, so keep it somewhere safe.
+One password protects all your private drives. ArDrive can't recover it. If you lose it, you can't open your private drives, so keep it somewhere safe. You can change it any time. See [Change your drive password](#change-your-drive-password).
 
 ## Which password you use
 
@@ -2765,7 +2795,7 @@ The password depends on how you sign in.
 
 | How you sign in | Your drive password | When ArDrive asks |
 |---|---|---|
-| Keyfile, recovery phrase, or an account made in ArDrive | Your sign-in password | Nothing more is asked |
+| Keyfile, recovery phrase, or an account made in ArDrive | Your sign-in password | Your first private drive. Create drive lets you keep it or choose a new one |
 | Wander, Phantom, Solflare, or MetaMask | A password you set | The first time you need a private drive |
 
 A wallet account signs in with an approval in the wallet, so it has no sign-in password. To sign in with a wallet, click **Wander**, **Phantom or Solflare**, or **MetaMask** under **or a browser wallet** on the log in panel, then approve in the wallet. See [Log into ArDrive with Wander](/help/using-ardrive-apps-getting-started-log-into-ardrive-arconnect) and [Log into ArDrive with MetaMask](/help/using-ardrive-apps-getting-started-log-into-ardrive-metamask-wallet).
@@ -2782,6 +2812,31 @@ If you sign in with a wallet, ArDrive asks you to set the drive password when yo
 ![The Keep your files private dialog with Password and Confirm password fields](/help/3-0/keep-your-files-private.png)
 
 Use a password you can keep. It protects every private drive you make later.
+
+## Change your drive password
+
+Change it if someone else might know it.
+
+1. Click your account at the top right and click **Account and security**.
+2. Under **Sign in**, find **Drive password** and click **Change**.
+3. In **Change drive password**, enter your **Current password** and a **New password**.
+4. Select the box that says you saved the new password. ArDrive can't recover it.
+5. Click **Change password**.
+6. Check the cost, then click **Change password** again.
+7. Keep the tab open until ArDrive says **Password changed**.
+
+Every drive the current password opens changes to the new one. The old one stops working on those drives. A drive that uses another password isn't changed. ArDrive tells you which ones.
+
+If your sign-in password is your drive password, it changes too. ArDrive says so in the dialog. Sign in with the new password from then on.
+
+If some drives finish later, ArDrive says **Almost done**. Keep ArDrive open. If it says a password change is finishing, click **Change** and enter the same new password to finish it.
+
+A share link made before the change opens the drive only as it was before. ArDrive says "This link is from before the drive's password changed. Ask for a new link."
+
+{/* SHOT: account-drive-password.png: Account and security with the Drive password row and Change button */}
+{/* SHOT: change-drive-password.png: the Change drive password dialog with Current password, New password, and the saved box */}
+
+**Drive password** is not shown if you sign in with MetaMask.
 
 ## Unlock a locked drive
 
@@ -2807,6 +2862,17 @@ A drive made before ArDrive 3.0 can have its own password. For these drives, the
 With Wander, **Unlock** asks for your drive password first, and then Wander shows one **Sign items** request. Approve it. That one approval opens your other locked drives only if they use the same password.
 
 If you sign in with a password and it doesn't open any private drive, ArDrive shows **This password didn't open your private drives**. Check the password and try again, or continue. Drives it doesn't open stay locked until you unlock them.
+
+## Some files need another password
+
+A drive can show "Some files need another password. Until then, this drive is read-only." This happens when the password was changed on two devices at once, or when someone else added files with your wallet.
+
+- Click **Unlock** and enter the other password.
+- Or click **Ignore these**, then **Ignore**. ArDrive says "They won't open on this device, and you can edit the drive again. Only do this if you didn't add them."
+
+**Ignore these** shows only when ignoring the files is safe. If it isn't shown, only the new password helps.
+
+{/* SHOT: needs-another-password.png: a drive with the Some files need another password banner, with Unlock and Ignore these */}
 
 ## Remember on this device
 
@@ -2843,7 +2909,7 @@ Clearing your browser's site data also forgets remembered drives. See [Clearing 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-account-and-security/
 Category: Using ArDrive Apps
 Section: Using ArDrive
-Description: See how you sign in, download your keyfile, forget remembered drives, and copy your addresses.
+Description: See how you sign in, download your keyfile, change your drive password, forget remembered drives, and copy your addresses.
 
 **Account and security** shows how you sign in, what ArDrive remembers on this device, and the addresses behind your account.
 
@@ -2863,8 +2929,17 @@ This section depends on how you sign in.
 | A keyfile or a recovery phrase | **Keyfile**, with a **Download** button |
 | Wander | "Wander keeps your key. Back it up there." and **Connected** |
 | Phantom or Solflare | "Phantom signs you in. Your files stay with this wallet." and **Connected** |
+| MetaMask | "MetaMask signs you in. Your files stay with this wallet." and **Connected** |
+
+A wallet row shows your wallet's name. If MetaMask isn't found, it shows **Ethereum wallet**.
 
 To save a copy of your keyfile, click **Download**. Keep the keyfile private and somewhere safe. Anyone who has it can control your wallet.
+
+### Drive password
+
+**Drive password** is under **Sign in**. It says "Change it if someone else might know it." Click **Change** to choose a new one. See [Change your drive password](/help/using-ardrive-apps-getting-started-ardrive-password#change-your-drive-password).
+
+If a change is still finishing, the row says so and has a **Finish** or **Change** button. MetaMask accounts don't have this row.
 
 ## This device
 
@@ -2883,6 +2958,8 @@ For how remembering works, see [Your drive password](/help/using-ardrive-apps-ge
 - **Solana, for names.** The Solana wallet that holds your names. Click **Link** to add one. See [Names](/help/using-ardrive-apps-using-ardrive-names).
 
 If you sign in with Phantom or Solflare, the Solana address is the wallet you signed in with. ArDrive labels it **Solana, for sign-in and names**.
+
+If you sign in with MetaMask, **Ethereum, for sign-in** shows the wallet you signed in with. Click the copy icon to copy it.
 
 ## Related
 
@@ -2960,7 +3037,7 @@ Open **Billing** from your profile panel.
 
 - **Balance.** Your **Turbo Credits** and about how much storage they buy. If credits are shared with you, ArDrive splits the balance into yours and shared with you. It also shows your AR, which pays for uploads directly.
 - **Purchases.** Each purchase with its type (such as **Card** or **Crypto**), amount, date, receipt, and credits, newest first. On a wide screen the purchases are a table across the page. On a phone each purchase is a short card. Click **Load more** for older purchases, and **Download CSV** to save them. If you sign in with Wander, click **Show my purchases** and approve in Wander. Wander says nothing is charged or sent.
-- **Shared credits.** Credits shared with you and credits you shared, with how much is left or used, and when each share expires.
+- **Shared credits.** Turbo Credits shared with you and credits you shared, with how much is left or used, and when each share expires.
 
 ![Billing on a phone, with the balance and a purchase card, with the numbers hidden](/help/3-0/billing-phone.png)
 
@@ -2972,7 +3049,7 @@ You can share your credits with another person. The person you share with can sp
 
 ## Credit expiry and refunds
 
-Credits expire twelve months after the date of purchase. All sales are final. For the full terms, see the [Terms of Service](/tos-and-privacy). For answers to common questions, see the [Turbo FAQ](/help/faqs-faq-ardrive-turbo).
+Turbo Credits expire twelve months after the date of purchase. All sales are final. For the full terms, see the [Terms of Service](/tos-and-privacy). For answers to common questions, see the [Turbo FAQ](/help/faqs-faq-ardrive-turbo).
 
 ## Pay with AR instead
 
@@ -2980,7 +3057,7 @@ If you hold AR, ArDrive can use it to pay for uploads directly. Billing shows yo
 
 ---
 
-# Attach A Drive
+# Attach a drive
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-attach-a-drive/
 Category: Using ArDrive Apps
@@ -3032,7 +3109,7 @@ Description: Store websites, scripts, and other text files smaller on Arweave wi
 
 ## Compress files when you upload
 
-1. Open a public drive.
+1. Open a public or private drive.
 2. Click **New**, then click **Upload files**, or **Upload folder** for a website.
 3. Choose your files.
 4. In the upload review, open **Options**.
@@ -3045,10 +3122,21 @@ Description: Store websites, scripts, and other text files smaller on Arweave wi
 
 **Compress text and code** appears only when both of these are true:
 
-- The drive is public. A private drive never compresses its files.
 - The upload has at least one file that ArDrive can compress.
 
 It is off every time you open the review. ArDrive doesn't remember your choice, so you decide for each upload.
+
+## Private drives
+
+A private drive can compress too. ArDrive encrypts the compressed file.
+
+On a private drive, the note under the box says: "Smaller storage. ArDrive Desktop, the CLI and older ArDrive versions download these as compressed files that won't open."
+
+Only turn it on if you open these files in the ArDrive web app.
+
+A private app can't use compressed files. ArDrive asks you to upload them again without compression.
+
+{/* SHOT: upload-compress-private.png: the upload review of a private drive with Options open, Compress text and code selected, and the warning note under it */}
 
 ## Which files are compressed
 
@@ -3080,7 +3168,7 @@ ArDrive and web browsers unpack compressed files for you. Downloading a compress
 
 ---
 
-# Create A Deployment (Arweave Manifest)
+# Create a deployment (Arweave manifest)
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-create-an-arweave-manifest/
 Category: Using ArDrive Apps
@@ -3098,7 +3186,7 @@ https://turbo-gateway.com/MANIFEST_TX_ID/images/logo.png
 
 Replace MANIFEST_TX_ID with the transaction ID of the deployment.
 
-Without a manifest, each file has its own address made of its transaction ID. For how manifests work, see [Arweave Manifests](/help/understanding-the-permaweb-general-arweave-manifests).
+Without a manifest, each file has its own address made of its transaction ID. For how manifests work, see [Arweave manifests](/help/understanding-the-permaweb-general-arweave-manifests).
 
 To publish a drive, a folder, or a single file as a web page, use [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web). Use a deployment when you want a website or an app at one address, for example one that you also name with [Names](/help/using-ardrive-apps-using-ardrive-names).
 
@@ -3187,6 +3275,16 @@ A drive is a container for your files and folders. You need a drive before you u
 
 4. Click **Create drive**.
 
+### Your first private drive
+
+If you sign in with a keyfile, a recovery phrase, or an ArDrive account, Create drive shows **Drive password** for your first private drive. It says "Uses your sign-in password."
+
+- To use your sign-in password, leave it as it is.
+- To use another password, click **Choose a new one**. Enter it twice, and select the box that says you saved it. A new drive password also becomes your sign-in password.
+- To go back, click **Keep my sign-in password**.
+
+{/* SHOT: create-drive-password.png: Create drive with a private drive selected, showing the Drive password row with Uses your sign-in password and Choose a new one */}
+
 The drive appears in **Your drives**, and in the sidebar under **Public drives** or **Private drives**. Open it to add folders and upload files. See [Uploading files](/help/using-ardrive-apps-using-ardrive-uploading-files).
 
 ## Before you choose
@@ -3197,16 +3295,16 @@ The drive appears in **Your drives**, and in the sidebar under **Public drives**
 
 ---
 
-# Create A Snapshot
+# Create a snapshot
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-create-a-snapshot/
 Category: Using ArDrive Apps
 Section: Using ArDrive
 Description: Create Drive snapshots to speed up future syncing for large public or private Drives.
 
-## Snapshots are rollups of your Drive - it makes syncing your Drive in future sessions much faster.
+## Snapshots make syncing faster
 
-**QuickSync** a roll up of your Drive's ArFS metadata into a single snapshot, meaning much faster syncing times for your Drive in future sessions.
+A snapshot is a roll up of your drive's ArFS metadata into a single file. Your drive then syncs much faster in future sessions.
 
 Snapshots help users with large drives. You can create them for public and private drives. They shorten the sync time of a drive you share or attach.
 
@@ -3222,7 +3320,7 @@ If the drive takes a long time to sync, ArDrive can offer **Make this drive load
 
 ArDrive can't make a snapshot while the drive has changes that aren't confirmed. It says "Some changes to this drive aren't confirmed yet. Try again in a few minutes." If it says "Sync this drive first, so the snapshot includes everything in it.", run **Sync this drive** and try again. If you don't have enough AR or Turbo Credits, ArDrive says so, and you can add credits first.
 
-Syncing from snapshots is on by default. To change it, open **Settings** and see **Sync from snapshots**. See [Sync Your Drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
+Syncing from snapshots is on by default. To change it, open **Settings** and see **Sync from snapshots**. See [Sync your drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
 
 ---
 
@@ -3285,6 +3383,14 @@ Then:
 
 ArDrive says **Name saved** when it finishes, and says how soon the name goes live. Gateways keep an old answer for a short time, called the cache time. A shorter cache time shows changes sooner, and a longer one loads faster for visitors.
 
+## Move a name to the newest version
+
+When you publish changes to a page, its name can stay on an earlier version. ArDrive shows **On an earlier version**. Click **Move to newest version** in the name's menu, or in the page's menu in [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages).
+
+## Show a name's QR code
+
+Open a name's menu and click **Show QR code**. See [QR codes](/help/using-ardrive-apps-using-ardrive-qr-codes).
+
 ## Change or remove a name
 
 - To point a name at something else, click **Change name** in the item's menu, or choose **Change what it points to**.
@@ -3308,7 +3414,7 @@ Names are leased. ArDrive shows when a lease ends. Renew the name in the ar.io C
 
 ---
 
-# New Folders
+# New folders
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-new-folders/
 Category: Using ArDrive Apps
@@ -3358,7 +3464,7 @@ The drive opens under **Shared with me**. You see its files and folders. A **Log
 
 ## Open a private drive
 
-A private drive also needs the drive key it was shared with. When you paste a private drive, ArDrive says "This is a private drive. Paste the drive key you were given." Paste the key in **Drive key**, then click **Open drive**.
+A private drive also needs the drive access key it was shared with. This field calls it the drive key. When you paste a private drive, ArDrive says "This is a private drive. Paste the drive key you were given." Paste the key in **Drive key**, then click **Open drive**.
 
 If the key is wrong, ArDrive says "This key doesn't open this drive." Ask the person who shared the drive to send the key again. They should send it apart from the link.
 
@@ -3426,7 +3532,7 @@ A pinned web page can show in [Web pages](/help/using-ardrive-apps-using-ardrive
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-private-apps/
 Category: Using ArDrive Apps
 Section: Using ArDrive
-Description: Publish a private folder as a web app that opens only with its link, or its link and a password. Learn how to publish, share, and update it, and what it does not protect.
+Description: Publish a private folder as a web app that opens only with its link, or its link and a password. Learn how to publish, share, and change it, and what it does not protect.
 
 A private app is a private folder that runs as a website. Only people with its link, or its link and a password, can open it. Every file stays encrypted on Arweave. The visitor's browser decrypts what the app asks for.
 
@@ -3493,7 +3599,8 @@ When it finishes, **Published to web** shows the link. Click **Copy link**, or *
 
 To find the app later, open **Web pages**. See [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages).
 
-![Published to web, with the link, Update, Done, and Open app](/help/3-0/private-app-published.png)
+{/* SHOT: private-app-published.png: Published to web with the link, Publish changes, Open app, and the Close button (X) */}
+![Published to web, with the link, Publish changes, and Open app](/help/3-0/private-app-published.png)
 
 ## What visitors see
 
@@ -3525,16 +3632,17 @@ Some browsers can't run a private app. Private windows and some in-app browsers 
 
 ![Open this in a regular browser window, with Copy link](/help/3-0/private-app-visitor-regular-window.png)
 
-## Update an app
+## Publish changes to an app
 
 1. Sync the drive if ArDrive asks. It says "Sync this drive first, so nothing in it is left out."
-2. Open the menu of the published folder and click **Published to web**.
-3. Choose **App**, then click **Next**.
-4. In **Published to web**, click **Update**. In **Update app**, follow the steps, then click **Publish**.
+2. Click **Web pages** in the sidebar.
+3. Open the app's menu and click **Publish changes**.
+4. In **Publish changes**, follow the steps, then click **Publish**.
+5. Click **Close** when it finishes.
 
-An update gets a new link with the same key and password. Earlier links keep working.
+Publishing changes gets a new link with the same key and password. Earlier links keep working.
 
-- If the app has no password, you can add one in the update. People with an earlier link can still open it without the password.
+- If the app has no password, you can add one when you publish changes. People with an earlier link can still open it without the password.
 - If it has a password, ArDrive says "This app opens with a password. It can't be changed or removed."
 
 If a name points at the app, it moves to the new link.
@@ -3578,7 +3686,7 @@ A private page opens in one of two ways.
 
 If someone has the page address but not the key, the page asks for it. See [What visitors see](#what-visitors-see).
 
-A password can't be changed or removed later. You can add one to a page that has none when you update it. If you set one, keep a copy.
+A password can't be changed or removed later. You can add one to a page that has none when you publish changes. If you set one, keep a copy.
 
 ## Publish a private drive or folder
 
@@ -3637,11 +3745,11 @@ A page can't be unpublished, and a private page can't be locked again for people
 
 Publish a private page only for people you trust with those files, now and later.
 
-## Update, copy the link, and find your pages
+## Publish changes, copy the link, and find your pages
 
 Private pages are in **Web pages** with a lock and **Private**. The menu has the same items as for any page.
 
-- **Update page** gives the page a new link with the same key and password. Earlier links keep working. People who have the link keep access. If the page has no password, you can add one in the update. If it has one, ArDrive says "This page has a password. It can't be changed or removed."
+- **Publish changes** gives the page a new link with the same key and password. Earlier links keep working. People who have the link keep access. If the page has no password, you can add one when you publish changes. If it has one, ArDrive says "This page has a password. It can't be changed or removed."
 - **Copy link** needs the drive unlocked. If it isn't, ArDrive says "Unlock the drive to copy its link."
 
 See [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages).
@@ -3653,7 +3761,7 @@ See [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages).
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-publish-to-web/
 Category: Using ArDrive Apps
 Section: Using ArDrive
-Description: Turn a drive, a folder, or a file into a web page, update it, and find it again in Web pages.
+Description: Turn a drive, a folder, or a file into a web page, publish changes to it, and find it again in Web pages.
 
 Publish to web turns a drive, a folder, or a single file into a web page with a link you can share. You can also publish a public file by itself, with no page around it.
 
@@ -3726,34 +3834,159 @@ When you pay with AR, the page opens 15 to 30 minutes after you publish, once th
 
 ## Find your web pages
 
-The **Web pages** list in the sidebar shows everything you have published, with its link and the date you last updated it.
+The **Web pages** list in the sidebar shows everything you have published, with its link and the date of its last update.
 
 1. Click **Web pages** in the sidebar.
-2. Click the menu at the right of a page to **Open page**, **Copy link**, **Update page**, **Add name**, or **Open folder**.
+2. Click the menu at the right of a page. See [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages#use-a-page) for each item.
 
+{/* SHOT: web-pages-menu.png: the Web pages list with a row menu open, showing Open page, Copy link, Show QR code, Publish changes, Add name, Open folder */}
 ![The Web pages list with a page menu](/help/3-0/web-pages-menu.png)
 
 To publish from this list, click **Publish**, choose a drive, open a folder if you want one, and click **Publish drive**, **Publish folder**, or **Publish file**. Select a file in the list to publish only that file.
 
 ![The publish picker inside a folder, with Publish folder](/help/3-0/publish-picker.png)
 
-## Update a page
+## Publish changes
 
-After you change the files, update the page to show them.
+After you change the files, publish the changes to show them.
 
 1. Click **Web pages** in the sidebar.
-2. Open the page's menu and click **Update page**.
-3. In **Published to web**, click **Update** and follow the steps.
+2. Open the page's menu and click **Publish changes**.
+3. Follow the steps, then click **Publish**.
+4. Click **Close** when it finishes.
 
-![The Published to web dialog with Update, Open page, and Done](/help/3-0/publish-update.png)
+{/* SHOT: publish-update.png: the Published to web dialog with Publish changes and Open page, and the Close button (X) at the top */}
+![The Published to web dialog with Publish changes and Open page](/help/3-0/publish-update.png)
 
-An update gets a new link. Earlier links keep working. If a name points at the page, it moves to the new link.
+Publishing changes gets a new link. Earlier links keep working. If a name points at the page, it moves to the new link.
 
 ## If publishing stops
 
 - **Publishing didn't finish.** Click **Try again**. If a transaction already reached the network, ArDrive tells you it is paid for.
 - **Publishing stopped.** Open **Publish to web** and try again.
 - **There's nothing to publish here yet.** The drive or folder has no files that visitors could see.
+
+---
+
+# QR codes
+
+Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-qr-codes/
+Category: Using ArDrive Apps
+Section: Using ArDrive
+Description: Show a QR code for a share link, a web page, a name, or a file link, and learn what happens when someone scans it.
+
+A QR code is a link that a phone camera can scan. Use it to open a link on a phone without typing it.
+
+ArDrive makes the code on your device. It doesn't send the link anywhere.
+
+## Where to find it
+
+- **Web pages.** Open a page's menu and click **Show QR code**. See [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages).
+- **Names.** Open a name's menu and click **Show QR code**. See [Names](/help/using-ardrive-apps-using-ardrive-names).
+- **Share dialogs.** Click the QR code icon next to the link. See [File sharing](/help/using-ardrive-apps-actions-file-sharing) and [Drive sharing](/help/using-ardrive-apps-actions-drive-sharing).
+- **Public files.** Open the file's menu and click **File link QR code**. See below.
+
+{/* SHOT: qr-code-dialog.png: the QR code dialog for a web page, with the code, the note under it, the link, Copy link, Download, and Close */}
+
+## Use the code
+
+1. Open the QR code.
+2. Scan it with a phone camera.
+3. To save the code, click **Download**. It saves as a PNG image.
+4. Click **Close**.
+
+The dialog also shows the link, with **Copy link**.
+
+Scanning opens the link on the phone, as if you had typed it. The page, file, or name opens in the phone's browser.
+
+## Notes under the code
+
+The note depends on the link.
+
+- A link that holds a key says "Anyone who scans this can open it." Show the code only to people you trust.
+- A page with a password says "Anyone who scans this will also need the password."
+- A private link that needs an access key says "Anyone who scans this will also need the access key."
+
+If the link is too long, ArDrive says "This link is too long for a QR code." Use **Copy link** instead. If the code is too large for the dialog, ArDrive says "Too large to show here. Download it to scan."
+
+## File link QR code
+
+**File link QR code** is for a public file. It is not the share link. It opens the file's own data at its web address. **Copy file link** copies the same link.
+
+The menu shows both items when:
+
+- The file is in a public drive.
+- Its upload is confirmed. A pending or failed upload has no link yet.
+
+A private file has neither item. To share a private file, use **Share file**.
+
+## Related
+
+- [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web)
+- [Actions](/help/using-ardrive-apps-actions-actions)
+
+---
+
+# Settings
+
+Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-settings/
+Category: Using ArDrive Apps
+Section: Using ArDrive
+Description: Change the theme, sync, upload, and network settings, and use ArDrive with the keyboard and a screen reader.
+
+**Settings** holds the choices that apply to ArDrive on this device. A change takes effect right away.
+
+## Open Settings
+
+1. Click your account at the top right.
+2. Click **Settings**.
+
+Before you sign in, some of these settings are in the settings icon at the top right of the welcome screen. See [Change the gateway URL](/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive#change-the-gateway-before-you-log-in).
+
+{/* SHOT: settings-page.png: the Settings page with Appearance, Sync, Uploads, and Network sections */}
+
+## Appearance
+
+**Theme** sets ArDrive to **Light** or **Dark**. Click the one you want.
+
+## Sync
+
+- **Automatic sync.** Checks your drives for changes every few minutes while ArDrive is open. The note shows how many.
+- **Sync all drives when I sign in.** Syncs every drive when you sign in. When it is off, ArDrive reads only the drive you open. The welcome screen's settings menu calls the same switch **Sync all drives on login**.
+- **Sync from snapshots.** "Loads large drives faster from a saved copy. Turn off to read every change from the start."
+
+See [Sync your drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
+
+## Uploads
+
+**Upload with thumbnails** makes small previews of images when you upload. "A public file's thumbnail is public too." You can also change it for one upload, in **Options** in the upload review. See [Uploading files](/help/using-ardrive-apps-using-ardrive-uploading-files).
+
+## Network
+
+**Network** is for advanced users. Settings says "Advanced. Change these only if you know you need to."
+
+- **Gateway.** Where ArDrive reads files from.
+- **GraphQL server.** Where ArDrive looks up your drives and files.
+- **Turbo services.** Where uploads and payments are sent.
+
+To change one, click **Change** and follow the dialog. See [Change the gateway URL](/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive) for each step.
+
+To go back to the default, click **Reset to default**. It shows only when the setting is not the default.
+
+## Keyboard and screen reader
+
+These work in the ArDrive web app.
+
+- **Lists.** On a focused row, press Enter to open it. In a list with check boxes, press Space to tick the box.
+- **Escape.** Clears a selection in Your drives and in the gallery. It also closes the details panel in Web pages, Names, and Your drives.
+- **Search.** Press the down and up arrows to move through the results. Press Escape to close the results, then again to clear the search. A screen reader reads each result as you move, with its name and where it is.
+- **Gallery.** Press the arrow keys to move between tiles. See [Gallery view](/help/using-ardrive-apps-actions-gallery-view).
+- **Full-screen preview.** Press the left and right arrows for the previous and next file. Press Escape to close. Space also closes it when nothing inside has focus.
+- **QR code.** A screen reader reads it as "QR code for" and the item's name. See [QR codes](/help/using-ardrive-apps-using-ardrive-qr-codes).
+
+## Related
+
+- [Account and security](/help/using-ardrive-apps-using-ardrive-account-and-security)
 
 ---
 
@@ -3777,8 +4010,8 @@ If credits are shared with you, **Balance** splits your **Turbo Credits** into "
 
 The **Shared credits** section lists each share:
 
-- **Shared with you.** Credits another wallet shared with you.
-- **You shared.** Credits you shared with another wallet.
+- **Shared with you.** Turbo Credits another wallet shared with you.
+- **You shared.** Turbo Credits you shared with another wallet.
 
 Each share shows how much is left, such as "0.5 left", or how much is used, such as "0.2 of 1 used". It also shows when the share ends, such as "expires" and a date. A share with no end date shows "never expires". A share that has ended shows "expired".
 
@@ -3799,7 +4032,7 @@ If you sign in with MetaMask, Billing says to share the credits in the ar.io Con
 
 ## When credits expire
 
-Credits expire twelve months after the date of purchase. A share has its own end date, which Billing shows. A share that says "never expires" has no end date, but the credits in it still expire twelve months after they were bought. For the full terms, see the [Terms of Service](/tos-and-privacy).
+Turbo Credits expire twelve months after the date of purchase. A share has its own end date, which Billing shows. A share that says "never expires" has no end date, but the credits in it still expire twelve months after they were bought. For the full terms, see the [Terms of Service](/tos-and-privacy).
 
 ## Related
 
@@ -3840,7 +4073,7 @@ The menu shows what fits where you are. On **Your drives**, with no drive open, 
 
 ---
 
-# Uploading Files
+# Uploading files
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-uploading-files/
 Category: Using ArDrive Apps
@@ -3851,7 +4084,7 @@ After you [create a drive](/help/using-ardrive-apps-using-ardrive-create-new-dri
 
 ## Upload files
 
-1. Open the drive where you want to upload. If you start from **Your drives**, ArDrive asks **Upload to which drive?** Choose a drive.
+1. Open the drive where you want to upload. If you start from **Your drives**, ArDrive asks **Upload to which drive?** Choose a drive. If you start from **Names** or **Web pages**, click **New**, then **Upload files**. ArDrive asks for a drive and a folder. Choose them and click **Upload here**.
 2. Click **New**, then click **Upload files**. To upload a whole folder, click **Upload folder**.
 3. Click **Choose files** and select your files.
 4. In the upload review, check the files, their sizes, and the cost. The review is one screen. It says which folder the files go **To**. It lists the files in one card. If you chose more than five files, it shows the first four and **Show N more**.
@@ -3860,7 +4093,7 @@ After you [create a drive](/help/using-ardrive-apps-using-ardrive-create-new-dri
 
 5. Optional: open **Options** to set what ArDrive records with the upload.
    - **Upload with thumbnails.** Makes small preview images of your photos. They use your free upload allowance, then Turbo Credits.
-   - **Compress text and code.** Stores text and code files smaller, in a public drive. See [Compress text and code](/help/using-ardrive-apps-using-ardrive-compress-text-and-code).
+   - **Compress text and code.** Stores text and code files smaller, in a public or private drive. On a private drive, ArDrive Desktop, the CLI and older ArDrive versions download these files compressed, so they won't open. See [Compress text and code](/help/using-ardrive-apps-using-ardrive-compress-text-and-code).
    - **License.** Adds a license to the files. Its settings appear under the picker. See [Licensing your data](/help/using-ardrive-apps-actions-licensing-your-data).
    - **Update deployments.** Updates the deployments that use these files.
 
@@ -3871,9 +4104,20 @@ After you [create a drive](/help/using-ardrive-apps-using-ardrive-create-new-dri
 
 The cost is a one-time price. Under **Cost**, the review shows **Free** and "Covered by your free upload allowance" when your free upload allowance covers the upload. Otherwise it shows the price and how it is paid, "Paid with Turbo Credits" or "Paid from your wallet". If the upload needs more credits than you have, click **Add credits**. See [Add Turbo Credits and use Billing](/help/using-ardrive-apps-using-ardrive-add-turbo-credits-and-billing).
 
+## If a drive isn't synced
+
+The drive picker shows **Not synced on this device** for a drive ArDrive hasn't read yet. Click **Sync** to read it. If ArDrive can't start the sync, it says why:
+
+- "Another sync is running. Try again when it finishes."
+- "Finish the current upload first."
+- "Bring this tab to the front, then try again."
+- "This drive could not be synced. Try again."
+
+The same picker is used to publish and to pin.
+
 ## What file sizes can I upload?
 
-Upload limits depend on upload method, browser, and platform. See [ArDrive App Limits](/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits) for the current limits.
+Upload limits depend on upload method, browser, and platform. See [ArDrive app limits](/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits) for the current limits.
 
 Our calculation of file size may be slightly larger than the file size listed on your computer given the unique way that data is stored and encrypted on the permaweb.
 
@@ -3883,7 +4127,7 @@ Decentralized, permanent data storage doesn’t happen in an instant. Upload spe
 
 **NOTE:** Do not leave from the uploading screen until the upload completes. If you exit the browser before it has completed your file will not be uploaded. You will not be charged if a file does not fully upload, but any progress towards uploading your file will be lost.
 
-## Understanding File Status
+## Understanding file status
 
 ArDrive tries to track the status of each transaction in order to let you know when your files are stored on the network.
 
@@ -3914,9 +4158,9 @@ In a wide drive list, the **Columns** menu can add **Type**, **Transaction ID**,
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-web-pages/
 Category: Using ArDrive Apps
 Section: Using ArDrive
-Description: Find every page you published, open it, copy its link, update it, and give it a name.
+Description: Find every page you published, open it, copy its link, show its QR code, publish changes, and give it a name.
 
-**Web pages** lists everything you published to the web: drives, folders, and files. Use it to open a page, copy its link, update it after you change the files, and give it a name.
+**Web pages** lists everything you published to the web: drives, folders, and files. Use it to open a page, copy its link, publish changes after you change the files, and give it a name.
 
 To make a page, see [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web).
 
@@ -3942,24 +4186,30 @@ Click the menu at the right of a row. The menu has these items:
 
 | Item | What it does |
 |---|---|
-| **Open page** | Opens the page in a new tab. |
+| **Open page** | Opens the page in a new tab. A private app shows **Open app**. |
 | **Copy link** | Copies the page link. For a private page, the link includes its key, and the drive must be unlocked. |
-| **Update page** | Publishes the page again with your latest changes. A drive, folder, or file page has this item. |
-| **Add name** | Points a name you own at the page. See [Names](/help/using-ardrive-apps-using-ardrive-names). |
+| **Show QR code** | Shows a QR code for the link. See [QR codes](/help/using-ardrive-apps-using-ardrive-qr-codes). |
+| **Publish changes** | Publishes the page again with your latest changes. A drive, folder, or file page has this item. |
+| **Move to newest version** | Points the page's name at the newest version. Shows only when the name is on an earlier version. |
+| **Add name** | Points a name you own at the page. Shows **Change name** if it has one. See [Names](/help/using-ardrive-apps-using-ardrive-names). |
 | **Open folder** | Opens the drive or folder the page comes from. |
 
-A pinned file page and a deployment page have no **Update page** item.
+A pinned file page and a deployment page have no **Publish changes** item.
+
+Select a row to see its details beside the list. The details have the same actions.
+
+{/* SHOT: web-pages-menu.png: a row menu open with Show QR code and, for a name on an earlier version, Move to newest version */}
 
 ## Publish from this page
 
 Click **Publish**, choose a drive, and follow the steps in [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web). ArDrive asks which drive first.
 
-## Update a page
+## Publish changes
 
-An update gets a new link. Earlier links keep working. The steps are in [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web#update-a-page).
+Publishing changes gets a new link. Earlier links keep working. The steps are in [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web#publish-changes).
 
 ## Who can open a page
 
 Anyone with a public page's link can open it. A private page opens only with its link or its password. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
 
-Publishing can't be undone. Hide a file in your drive to leave it out of the next update. Hiding doesn't remove data that is already public.
+Publishing can't be undone. Hide a file in your drive to leave it out of the next publish. Hiding doesn't remove data that is already public.
