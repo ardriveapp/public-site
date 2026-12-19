@@ -1542,8 +1542,8 @@
     },
     {
       "slug": "using-ardrive-apps-using-ardrive-pin-a-file",
-      "title": "Pin a file",
-      "description": "Add a file that is already on Arweave to your drive by its transaction ID, without uploading it again.",
+      "title": "Pin files, folders and drives",
+      "description": "Add files, or a whole public folder or drive, that are already on Arweave to your drive, without uploading them again.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
       "pathname": "/help/using-ardrive-apps-using-ardrive-pin-a-file/",
@@ -1552,6 +1552,22 @@
         {
           "depth": 2,
           "text": "Pin a file"
+        },
+        {
+          "depth": 2,
+          "text": "Pin a folder or a drive"
+        },
+        {
+          "depth": 3,
+          "text": "From someone else's drive"
+        },
+        {
+          "depth": 3,
+          "text": "What gets copied"
+        },
+        {
+          "depth": 3,
+          "text": "If something goes wrong"
         },
         {
           "depth": 2,
