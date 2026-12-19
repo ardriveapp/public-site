@@ -1822,7 +1822,7 @@
     {
       "slug": "using-ardrive-apps-using-ardrive-uploading-files",
       "title": "Uploading files",
-      "description": "Upload files to a drive, review the one-time storage price, and wait for upload confirmation.",
+      "description": "Upload files to a drive, review the one-time storage price, pay with Turbo Credits or AR, and wait for upload confirmation.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
       "pathname": "/help/using-ardrive-apps-using-ardrive-uploading-files/",
@@ -1843,6 +1843,10 @@
         {
           "depth": 2,
           "text": "How long does it take to upload?"
+        },
+        {
+          "depth": 2,
+          "text": "Uploads paid from your wallet"
         },
         {
           "depth": 2,
