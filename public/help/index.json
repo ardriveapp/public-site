@@ -808,12 +808,7 @@
       "section": "Actions",
       "pathname": "/help/using-ardrive-apps-actions-export-csv-table/",
       "url": "https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/",
-      "headings": [
-        {
-          "depth": 2,
-          "text": "Export a CSV table"
-        }
-      ]
+      "headings": []
     },
     {
       "slug": "using-ardrive-apps-actions-file-sharing",

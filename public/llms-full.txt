@@ -745,7 +745,7 @@ Additionally, every private file has its own ‘private key’ based on the key 
 #
 What password protects my private drives?
 
-One drive password protects all your private drives. If you sign in with a keyfile or a recovery phrase, or with an account you made in ArDrive, your sign-in password is your drive password. If you sign in with a wallet such as Wander, Phantom, Solflare, or MetaMask, you set a drive password the first time you need a private drive. ArDrive can't recover it, but you can change it in **Account and security**. See [Your drive password](/help/using-ardrive-apps-getting-started-ardrive-password).
+One drive password protects all your private drives. If you sign in with a keyfile or a recovery phrase, or with an account you made in ArDrive, your sign-in password is your drive password. If you sign in with a wallet such as Wander, Phantom, Solflare, or MetaMask, you set a drive password the first time you need a private drive. ArDrive can't recover it. See [Your drive password](/help/using-ardrive-apps-getting-started-ardrive-password).
 
 #
 How do I share a private file or drive?
@@ -1004,14 +1004,14 @@ Uploads are currently limited depending on how you are using ArDrive or which ve
 
 The limits posted below are for ArDrive version **2.22.0** and above and apply to both public and private files.
 
-| Platform | Direct-to-Network (AR) | Turbo (credits) |
+| Platform | Direct-to-Network (AR) | Turbo |
 | --- | ---: | ---: |
 | Web App | 2 GiB* | 2 GiB |
 | CLI | 2 GiB | 2 GiB |
 
 \* Direct-to-network uploads have no theoretical protocol limit; practical app and browser limits are listed here.
 
-| Browser | Direct-to-Network (AR) | Turbo (credits) |
+| Browser | Direct-to-Network (AR) | Turbo |
 | --- | ---: | ---: |
 | Chrome/Edge/Brave | 2 GiB* | 2 GiB |
 | Safari | 2 GiB* | 500 MiB |
@@ -1172,8 +1172,6 @@ This setting is for advanced users. Changing it can affect loading, syncing, pre
 ![Choose an ar.io gateway, with Search gateways and the list of gateways](/help/3-0/choose-gateway.png)
 
 ![Turbo services, with the Upload service URL and the Payment service URL](/help/3-0/turbo-services.png)
-
-Settings says "Advanced. Change these only if you know you need to."
 
 After you change the gateway, run a full resync so ArDrive rebuilds its view. See [Sync your drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
 
@@ -1508,11 +1506,7 @@ Click **Sync history** in the sync menu. It lists the most recent syncs on this 
 
 ## Sync automatically
 
-Open **Settings** from your account menu. Under **Sync**:
-
-- **Automatic sync** checks your drives for changes every 5 minutes while ArDrive is open.
-- **Sync all drives when I sign in** syncs every drive at sign-in. The welcome screen's settings menu calls the same switch **Sync all drives on login**. When it is off, ArDrive reads only the drive you open.
-- **Sync from snapshots** loads large drives faster from a saved copy. Turn it off to read every change from the start.
+Open **Settings** from your account menu. Under **Sync**, you can turn automatic sync, syncing every drive when you sign in, and syncing from snapshots on or off. See [Settings](/help/using-ardrive-apps-using-ardrive-settings).
 
 ## When sync doesn't fix it
 
@@ -1855,7 +1849,7 @@ A file's menu has these items:
 
 - **Preview.** Opens a public file at its web address. See [Public preview](/help/using-ardrive-apps-actions-public-preview).
 - **Share file.** See [File sharing](/help/using-ardrive-apps-actions-file-sharing).
-- **Copy file link.** Copies the link to the file's data. Shows for a public file whose upload is confirmed.
+- **Copy file link.** Copies the link to the file's data. Shows for a file in a public drive, unless its upload is pending or failed.
 - **File link QR code.** Shows a QR code for that link. Shows when **Copy file link** does. See [QR codes](/help/using-ardrive-apps-using-ardrive-qr-codes).
 - **Publish to web.** See [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web).
 - **Download.** See [Download a file](/help/using-ardrive-apps-actions-download-a-file).
@@ -1863,9 +1857,8 @@ A file's menu has these items:
 - **Move.** See [Move a file or folder](/help/using-ardrive-apps-actions-move-a-file-or-folder).
 - **Add license.** See [Licensing your data](/help/using-ardrive-apps-actions-licensing-your-data). A file that has a license shows **Update license** instead. A pinned file has neither.
 - **Hide** or **Unhide.** See [Hiding files](/help/using-ardrive-apps-actions-hiding-files-from-your-drive).
-- **More info.** Opens the details panel.
-
 - **Check upload status.** Shows while the upload is pending.
+- **More info.** Opens the details panel.
 
 A private file has no **Preview**, **Copy file link**, or **File link QR code**. Its **Publish to web** makes a file page that opens only with the key in its link. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
 
@@ -1873,7 +1866,7 @@ A private file has no **Preview**, **Copy file link**, or **File link QR code**.
 
 ![A folder's menu](/help/3-0/menu-folder.png)
 
-A folder's menu has **Open**, **Share folder**, **Pin to my drive**, **Publish to web**, **Download**, **Rename**, **Move**, **Add license**, **Make thumbnails**, **Hide**, and **More info**. You own the folder for **Rename**, **Move**, **Add license**, **Make thumbnails**, and **Hide**. **Pin to my drive** shows for a folder in a public drive that someone else owns. See [Pin files, folders and drives](/help/using-ardrive-apps-using-ardrive-pin-a-file). **Make thumbnails** makes the thumbnails that the gallery needs for the images in the folder. See [Gallery view](/help/using-ardrive-apps-actions-gallery-view).
+A folder's menu has **Open**, **Share folder**, **Pin to my drive**, **Publish to web**, **Download**, **Rename**, **Move**, **Add license**, **Make thumbnails**, **Hide**, and **More info**. You own the folder for **Rename**, **Move**, **Add license**, **Make thumbnails**, and **Hide**. **Pin to my drive** shows for a folder in a public drive that someone else owns, when you are signed in. See [Pin files, folders and drives](/help/using-ardrive-apps-using-ardrive-pin-a-file). **Make thumbnails** makes the thumbnails that the gallery needs for the images in the folder. See [Gallery view](/help/using-ardrive-apps-actions-gallery-view).
 
 ## Drives
 
@@ -1882,9 +1875,10 @@ A folder's menu has **Open**, **Share folder**, **Pin to my drive**, **Publish t
 A drive's menu has **Share drive**, **Pin to my drive**, **Publish to web**, **Download**, **Export contents**, **Rename drive**, **Create snapshot**, **Make thumbnails**, **Hide**, **Sync this drive**, **Full resync this drive**, and **More info**. A private drive publishes as a private page. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
 
 - **Pin to my drive.** Shows for a public drive that someone else owns, when you are signed in.
-- **Detach drive.** Shows for a drive that someone else owns, which you attached. See [Attach a drive](/help/using-ardrive-apps-using-ardrive-attach-a-drive#detach-a-drive).
-- **Download**, **Export contents**, and the other items that read files. Show after the drive has synced on this device. **Rename drive**, **Create snapshot**, and **Make thumbnails** are for drives you own.
- See [Export a CSV table](/help/using-ardrive-apps-actions-export-csv-table) for **Export contents**.
+- **Detach drive.** Shows for a drive that someone else owns, when you are signed in. See [Attach a drive](/help/using-ardrive-apps-using-ardrive-attach-a-drive#detach-a-drive).
+- **Publish to web**, **Download**, **Export contents**, **Rename drive**, **Create snapshot**, **Make thumbnails**, and **Full resync this drive**. Show after the drive has synced on this device. **Rename drive**, **Create snapshot**, and **Make thumbnails** are also for drives you own.
+
+See [Export a CSV table](/help/using-ardrive-apps-actions-export-csv-table) for **Export contents**.
 
 ## The details panel
 
@@ -2039,12 +2033,7 @@ Description: Export a CSV inventory of Drive contents, transaction IDs, links, a
 
 Exporting a CSV file of your drive's contents works with both public and private drives.
 
-## Export a CSV table
-
-1. Open the menu at the right of the drive name.
-2. Click **Export contents**.
-
-The menu shows **Export contents** after the drive has synced on this device.
+To export, click the menu at the right of the drive name, and click **Export contents**. See [Actions](/help/using-ardrive-apps-actions-actions#drives) for when the menu shows it.
 
 The CSV contains the following information:
 
@@ -2091,7 +2080,7 @@ To share a folder or a whole drive, see [Drive sharing](/help/using-ardrive-apps
 
 ![Share file with others for a public file, with the link hidden](/help/3-0/share-public-file.png)
 
-To open the link on a phone, click the QR code icon next to it. See [QR codes](/help/using-ardrive-apps-using-ardrive-qr-codes). For a public file, **Copy file link** in the file's menu copies the link to the file's data instead.
+To open the link on a phone, click the QR code icon next to it. See [QR codes](/help/using-ardrive-apps-using-ardrive-qr-codes).
 
 Optional: turn on **Link to this version only**. The link then always opens this version, even after you upload a new one.
 
@@ -2181,7 +2170,7 @@ The thumbnail shows at once, and the original fades in over it. On a phone, a fu
 
 ## Shared public link
 
-When you share a public folder, a visitor who isn't signed in sees it as an album. The header shows the folder name, how many items it has, and "shared by a public link". **Download all** saves the folder as a zip. The photos show in the gallery. See [Drive sharing](/help/using-ardrive-apps-actions-drive-sharing).
+A visitor who isn't signed in sees a shared public drive or folder with a header. It shows the name, how many items it has, and "shared by a public link". **Download all** saves it as a zip. See [Drive sharing](/help/using-ardrive-apps-actions-drive-sharing).
 
 {/* SHOT: gallery-visitor-album.png: a shared public folder opened by a visitor, showing the album header with the item count, shared by a public link, and Download all */}
 
@@ -2559,7 +2548,7 @@ Category: Using ArDrive Apps
 Section: Getting Started
 Description: Log in to ArDrive with your 12-word recovery phrase and your password.
 
-Your recovery phrase is the 12 words you saved when you made your account. Some wallets call it a seed phrase. You can log in with it on any device, without a keyfile.
+Your recovery phrase is the 12 words you saved when you made your account. It is also called a seed phrase. You can log in with it on any device, without a keyfile.
 
 ## Log in with a recovery phrase
 
@@ -2787,7 +2776,7 @@ Category: Using ArDrive Apps
 Section: Getting Started
 Description: One password protects all your private drives. Learn which password you use, how to unlock a locked drive, and how Remember on this device works.
 
-One password protects all your private drives. ArDrive can't recover it. If you lose it, you can't open your private drives, so keep it somewhere safe. You can change it any time. See [Change your drive password](#change-your-drive-password).
+One password protects all your private drives. ArDrive can't recover it. If you lose it, you can't open your private drives, so keep it somewhere safe. You can change it. See [Change your drive password](#change-your-drive-password).
 
 ## Which password you use
 
@@ -2815,7 +2804,7 @@ Use a password you can keep. It protects every private drive you make later.
 
 ## Change your drive password
 
-Change it if someone else might know it.
+Change it if someone else might know it. **Drive password** isn't shown if you sign in with MetaMask.
 
 1. Click your account at the top right and click **Account and security**.
 2. Under **Sign in**, find **Drive password** and click **Change**.
@@ -2829,14 +2818,12 @@ Every drive the current password opens changes to the new one. The old one stops
 
 If your sign-in password is your drive password, it changes too. ArDrive says so in the dialog. Sign in with the new password from then on.
 
-If some drives finish later, ArDrive says **Almost done**. Keep ArDrive open. If it says a password change is finishing, click **Change** and enter the same new password to finish it.
+If some drives finish later, ArDrive says **Almost done**. Keep ArDrive open. If it says "An earlier password change is still finishing. Enter the same new password to finish it.", enter the same new password.
 
 A share link made before the change opens the drive only as it was before. ArDrive says "This link is from before the drive's password changed. Ask for a new link."
 
 {/* SHOT: account-drive-password.png: Account and security with the Drive password row and Change button */}
 {/* SHOT: change-drive-password.png: the Change drive password dialog with Current password, New password, and the saved box */}
-
-**Drive password** is not shown if you sign in with MetaMask.
 
 ## Unlock a locked drive
 
@@ -2865,12 +2852,12 @@ If you sign in with a password and it doesn't open any private drive, ArDrive sh
 
 ## Some files need another password
 
-A drive can show "Some files need another password. Until then, this drive is read-only." This happens when the password was changed on two devices at once, or when someone else added files with your wallet.
+A drive can show "Some files need another password. Until then, this drive is read-only." The password may have been changed on two devices at once, or someone else may have added files with your wallet.
 
 - Click **Unlock** and enter the other password.
 - Or click **Ignore these**, then **Ignore**. ArDrive says "They won't open on this device, and you can edit the drive again. Only do this if you didn't add them."
 
-**Ignore these** shows only when ignoring the files is safe. If it isn't shown, only the new password helps.
+**Ignore these** isn't shown when the files come from a finished password change. Then only the new password helps.
 
 {/* SHOT: needs-another-password.png: a drive with the Some files need another password banner, with Unlock and Ignore these */}
 
@@ -3109,7 +3096,7 @@ Description: Store websites, scripts, and other text files smaller on Arweave wi
 
 ## Compress files when you upload
 
-1. Open a public or private drive.
+1. Open a drive.
 2. Click **New**, then click **Upload files**, or **Upload folder** for a website.
 3. Choose your files.
 4. In the upload review, open **Options**.
@@ -3120,9 +3107,7 @@ Description: Store websites, scripts, and other text files smaller on Arweave wi
 
 ## When the box appears
 
-**Compress text and code** appears only when both of these are true:
-
-- The upload has at least one file that ArDrive can compress.
+**Compress text and code** appears only when the upload has at least one file that ArDrive can compress.
 
 It is off every time you open the review. ArDrive doesn't remember your choice, so you decide for each upload.
 
@@ -3132,9 +3117,7 @@ A private drive can compress too. ArDrive encrypts the compressed file.
 
 On a private drive, the note under the box says: "Smaller storage. ArDrive Desktop, the CLI and older ArDrive versions download these as compressed files that won't open."
 
-Only turn it on if you open these files in the ArDrive web app.
-
-A private app can't use compressed files. ArDrive asks you to upload them again without compression.
+If a private app has compressed files it can't open, ArDrive asks you to upload them again without compression.
 
 {/* SHOT: upload-compress-private.png: the upload review of a private drive with Options open, Compress text and code selected, and the warning note under it */}
 
@@ -3385,7 +3368,7 @@ ArDrive says **Name saved** when it finishes, and says how soon the name goes li
 
 ## Move a name to the newest version
 
-When you publish changes to a page, its name can stay on an earlier version. ArDrive shows **On an earlier version**. Click **Move to newest version** in the name's menu, or in the page's menu in [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages).
+A name can point at an earlier version of what it names. Click **Move to newest version** in the name's menu, or in the page's menu in [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages), where ArDrive shows **On an earlier version**.
 
 ## Show a name's QR code
 
@@ -3592,15 +3575,15 @@ If your app has its own service worker, it won't run. The app opens without it.
 
 ## Share the app
 
-When it finishes, **Published to web** shows the link. Click **Copy link**, or **Open app**.
+When it finishes, ArDrive says **Your app is published** and shows the link. Click **Copy link**, or **Open app**, then click **Done**.
 
 - With **Link**, the link holds the app's key. ArDrive says "This link holds the app's key. Anyone with it can open the app, its updates, and earlier and later versions of these files." Send it only to people you trust.
 - With **Password**, the link is safe to post. Send the password in a separate message.
 
 To find the app later, open **Web pages**. See [Web pages](/help/using-ardrive-apps-using-ardrive-web-pages).
 
-{/* SHOT: private-app-published.png: Published to web with the link, Publish changes, Open app, and the Close button (X) */}
-![Published to web, with the link, Publish changes, and Open app](/help/3-0/private-app-published.png)
+{/* SHOT: private-app-published.png: Your app is published, with the link, Copy link, Open app, and Done */}
+![Your app is published, with the link, Copy link, Open app, and Done](/help/3-0/private-app-published.png)
 
 ## What visitors see
 
@@ -3634,11 +3617,7 @@ Some browsers can't run a private app. Private windows and some in-app browsers 
 
 ## Publish changes to an app
 
-1. Sync the drive if ArDrive asks. It says "Sync this drive first, so nothing in it is left out."
-2. Click **Web pages** in the sidebar.
-3. Open the app's menu and click **Publish changes**.
-4. In **Publish changes**, follow the steps, then click **Publish**.
-5. Click **Close** when it finishes.
+Open the app's menu in **Web pages** and click **Publish changes**. The steps are in [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web#publish-changes). If ArDrive asks, sync the drive first. It says "Sync this drive first, so nothing in it is left out."
 
 Publishing changes gets a new link with the same key and password. Earlier links keep working.
 
@@ -3853,7 +3832,7 @@ After you change the files, publish the changes to show them.
 1. Click **Web pages** in the sidebar.
 2. Open the page's menu and click **Publish changes**.
 3. Follow the steps, then click **Publish**.
-4. Click **Close** when it finishes.
+4. Click **Done** when it finishes.
 
 {/* SHOT: publish-update.png: the Published to web dialog with Publish changes and Open page, and the Close button (X) at the top */}
 ![The Published to web dialog with Publish changes and Open page](/help/3-0/publish-update.png)
@@ -3893,11 +3872,9 @@ ArDrive makes the code on your device. It doesn't send the link anywhere.
 1. Open the QR code.
 2. Scan it with a phone camera.
 3. To save the code, click **Download**. It saves as a PNG image.
-4. Click **Close**.
+4. Click **Close**. In a share dialog, click **Back**.
 
 The dialog also shows the link, with **Copy link**.
-
-Scanning opens the link on the phone, as if you had typed it. The page, file, or name opens in the phone's browser.
 
 ## Notes under the code
 
@@ -3907,23 +3884,17 @@ The note depends on the link.
 - A page with a password says "Anyone who scans this will also need the password."
 - A private link that needs an access key says "Anyone who scans this will also need the access key."
 
-If the link is too long, ArDrive says "This link is too long for a QR code." Use **Copy link** instead. If the code is too large for the dialog, ArDrive says "Too large to show here. Download it to scan."
+If the link is too long, ArDrive says "This link is too long for a QR code." Use **Copy link** instead.
 
 ## File link QR code
 
-**File link QR code** is for a public file. It is not the share link. It opens the file's own data at its web address. **Copy file link** copies the same link.
-
-The menu shows both items when:
-
-- The file is in a public drive.
-- Its upload is confirmed. A pending or failed upload has no link yet.
+**File link QR code** is for a public file. It is not the share link. It opens the file's own data at its web address. **Copy file link** copies the same link. See [Actions](/help/using-ardrive-apps-actions-actions) for when the menu shows them.
 
 A private file has neither item. To share a private file, use **Share file**.
 
 ## Related
 
 - [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web)
-- [Actions](/help/using-ardrive-apps-actions-actions)
 
 ---
 
@@ -3934,7 +3905,7 @@ Category: Using ArDrive Apps
 Section: Using ArDrive
 Description: Change the theme, sync, upload, and network settings, and use ArDrive with the keyboard and a screen reader.
 
-**Settings** holds the choices that apply to ArDrive on this device. A change takes effect right away.
+**Settings** holds the choices that apply to ArDrive on this device. Each switch saves when you change it.
 
 ## Open Settings
 
@@ -3951,8 +3922,8 @@ Before you sign in, some of these settings are in the settings icon at the top r
 
 ## Sync
 
-- **Automatic sync.** Checks your drives for changes every few minutes while ArDrive is open. The note shows how many.
-- **Sync all drives when I sign in.** Syncs every drive when you sign in. When it is off, ArDrive reads only the drive you open. The welcome screen's settings menu calls the same switch **Sync all drives on login**.
+- **Automatic sync.** Checks your drives for changes every few minutes while ArDrive is open.
+- **Sync all drives when I sign in.** Syncs every drive when you sign in. When it is off, ArDrive reads only the drive you open.
 - **Sync from snapshots.** "Loads large drives faster from a saved copy. Turn off to read every change from the start."
 
 See [Sync your drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
@@ -3969,13 +3940,11 @@ See [Sync your drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive
 - **GraphQL server.** Where ArDrive looks up your drives and files.
 - **Turbo services.** Where uploads and payments are sent.
 
-To change one, click **Change** and follow the dialog. See [Change the gateway URL](/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive) for each step.
+To change one, click **Change** and follow the dialog. See [Change the gateway URL](/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive) for the steps.
 
 To go back to the default, click **Reset to default**. It shows only when the setting is not the default.
 
 ## Keyboard and screen reader
-
-These work in the ArDrive web app.
 
 - **Lists.** On a focused row, press Enter to open it. In a list with check boxes, press Space to tick the box.
 - **Escape.** Clears a selection in Your drives and in the gallery. It also closes the details panel in Web pages, Names, and Your drives.
@@ -4093,7 +4062,7 @@ After you [create a drive](/help/using-ardrive-apps-using-ardrive-create-new-dri
 
 5. Optional: open **Options** to set what ArDrive records with the upload.
    - **Upload with thumbnails.** Makes small preview images of your photos. They use your free upload allowance, then Turbo Credits.
-   - **Compress text and code.** Stores text and code files smaller, in a public or private drive. On a private drive, ArDrive Desktop, the CLI and older ArDrive versions download these files compressed, so they won't open. See [Compress text and code](/help/using-ardrive-apps-using-ardrive-compress-text-and-code).
+   - **Compress text and code.** Stores text and code files smaller. See [Compress text and code](/help/using-ardrive-apps-using-ardrive-compress-text-and-code).
    - **License.** Adds a license to the files. Its settings appear under the picker. See [Licensing your data](/help/using-ardrive-apps-actions-licensing-your-data).
    - **Update deployments.** Updates the deployments that use these files.
 
@@ -4106,14 +4075,7 @@ The cost is a one-time price. Under **Cost**, the review shows **Free** and "Cov
 
 ## If a drive isn't synced
 
-The drive picker shows **Not synced on this device** for a drive ArDrive hasn't read yet. Click **Sync** to read it. If ArDrive can't start the sync, it says why:
-
-- "Another sync is running. Try again when it finishes."
-- "Finish the current upload first."
-- "Bring this tab to the front, then try again."
-- "This drive could not be synced. Try again."
-
-The same picker is used to publish and to pin.
+The drive picker shows **Not synced on this device** for a drive ArDrive hasn't read yet. Click **Sync** to read it. If the sync doesn't start or finish, ArDrive says why. Then try again.
 
 ## What file sizes can I upload?
 
@@ -4196,7 +4158,7 @@ Click the menu at the right of a row. The menu has these items:
 
 A pinned file page and a deployment page have no **Publish changes** item.
 
-Select a row to see its details beside the list. The details have the same actions.
+Select a row to see its details beside the list.
 
 {/* SHOT: web-pages-menu.png: a row menu open with Show QR code and, for a name on an earlier version, Move to newest version */}
 
@@ -4206,7 +4168,7 @@ Click **Publish**, choose a drive, and follow the steps in [Publish to web](/hel
 
 ## Publish changes
 
-Publishing changes gets a new link. Earlier links keep working. The steps are in [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web#publish-changes).
+The steps are in [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web#publish-changes).
 
 ## Who can open a page
 
