@@ -729,6 +729,37 @@
       "headings": []
     },
     {
+      "slug": "using-ardrive-apps-actions-column-view",
+      "title": "Column view",
+      "description": "See a drive as columns, one folder per column, resize the columns, move through them with the keyboard, and open a published page in columns.",
+      "category": "Using ArDrive Apps",
+      "section": "Actions",
+      "pathname": "/help/using-ardrive-apps-actions-column-view/",
+      "url": "https://ardrive.io/help/using-ardrive-apps-actions-column-view/",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Switch to Columns"
+        },
+        {
+          "depth": 2,
+          "text": "Move through columns"
+        },
+        {
+          "depth": 2,
+          "text": "Resize columns"
+        },
+        {
+          "depth": 2,
+          "text": "Use the keyboard"
+        },
+        {
+          "depth": 2,
+          "text": "Published pages"
+        }
+      ]
+    },
+    {
       "slug": "using-ardrive-apps-actions-download-a-file",
       "title": "Download a file",
       "description": "Download files from ArDrive. Downloading costs nothing.",

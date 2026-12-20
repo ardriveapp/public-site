@@ -86,6 +86,7 @@
 
 - [Actions](https://ardrive.io/help/using-ardrive-apps-actions-actions/): Find the actions for drives, folders, and files in one menu for each.
 - [ArDrive explorer view](https://ardrive.io/help/using-ardrive-apps-actions-ardrive-explorer-view/): Where to find the actions for your drives, folders, and files in ArDrive.
+- [Column view](https://ardrive.io/help/using-ardrive-apps-actions-column-view/): See a drive as columns, one folder per column, resize the columns, move through them with the keyboard, and open a published page in columns.
 - [Download a file](https://ardrive.io/help/using-ardrive-apps-actions-download-a-file/): Download files from ArDrive. Downloading costs nothing.
 - [Drive explorer](https://ardrive.io/help/using-ardrive-apps-actions-drive-explorer/): Find your way around Your drives and the file list: the sidebar, the menus, and how a click works.
 - [Drive sharing](https://ardrive.io/help/using-ardrive-apps-actions-drive-sharing/): Share a public or private drive, or a folder, with a link. A private drive also needs its access key.
