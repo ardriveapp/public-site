@@ -1401,7 +1401,7 @@
         },
         {
           "depth": 2,
-          "text": "Import files from a manifest"
+          "text": "Pin the files of a manifest"
         },
         {
           "depth": 2,
@@ -1543,7 +1543,7 @@
     {
       "slug": "using-ardrive-apps-using-ardrive-pin-a-file",
       "title": "Pin files, folders and drives",
-      "description": "Add files, or a whole public folder or drive, that are already on Arweave to your drive, without uploading them again.",
+      "description": "Add files, a whole public folder or drive, or the files an Arweave manifest or export lists, to your drive without uploading them again.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
       "pathname": "/help/using-ardrive-apps-using-ardrive-pin-a-file/",
@@ -1568,6 +1568,10 @@
         {
           "depth": 3,
           "text": "If something goes wrong"
+        },
+        {
+          "depth": 2,
+          "text": "Pin the files of a manifest or a CSV"
         },
         {
           "depth": 2,
@@ -1812,7 +1816,7 @@
     {
       "slug": "using-ardrive-apps-using-ardrive-the-new-button",
       "title": "The New Button",
-      "description": "Use New to upload files, make folders, notes, pins, and drives, attach a shared drive, and create deployments or snapshots.",
+      "description": "Use New to upload files, make folders, notes and drives, pin or import what is already on Arweave, attach a shared drive, and create deployments or snapshots.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
       "pathname": "/help/using-ardrive-apps-using-ardrive-the-new-button/",
