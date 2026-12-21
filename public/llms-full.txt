@@ -43,6 +43,7 @@
 - [What is the permaweb](https://ardrive.io/help/understanding-the-permaweb-general-what-is-the-permaweb/): Learn what the permaweb is and how Arweave stores data permanently.
 - [Actions](https://ardrive.io/help/using-ardrive-apps-actions-actions/): Find the actions for drives, folders, and files in one menu for each.
 - [ArDrive explorer view](https://ardrive.io/help/using-ardrive-apps-actions-ardrive-explorer-view/): Where to find the actions for your drives, folders, and files in ArDrive.
+- [Column view](https://ardrive.io/help/using-ardrive-apps-actions-column-view/): See a drive as columns, one folder per column, resize the columns, move through them with the keyboard, and open a published page in columns.
 - [Download a file](https://ardrive.io/help/using-ardrive-apps-actions-download-a-file/): Download files from ArDrive. Downloading costs nothing.
 - [Drive explorer](https://ardrive.io/help/using-ardrive-apps-actions-drive-explorer/): Find your way around Your drives and the file list: the sidebar, the menus, and how a click works.
 - [Drive sharing](https://ardrive.io/help/using-ardrive-apps-actions-drive-sharing/): Share a public or private drive, or a folder, with a link. A private drive also needs its access key.
@@ -1900,6 +1901,49 @@ For an overview, see [Drive explorer](/help/using-ardrive-apps-actions-drive-exp
 
 ---
 
+# Column view
+
+Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-column-view/
+Category: Using ArDrive Apps
+Section: Actions
+Description: See a drive as columns, one folder per column, resize the columns, move through them with the keyboard, and open a published page in columns.
+
+Column view shows a drive as columns, one for each folder on the way to the folder you're in. Use it to move through deep folders without losing your place. Column view is on computers and tablets. A phone shows the list.
+
+## Switch to Columns
+
+In a folder, click **Columns** in the folder bar, beside **List** and **Gallery**. ArDrive remembers your choice for each drive. If you open the drive on a phone, it shows as the list there.
+
+![Column view: Arie's Workbench in the first column and its site folder open in the second](/help/3-0/column-view.png)
+
+## Move through columns
+
+- Click a folder to open it in a new column to the right.
+- Click a file to select it. The details panel shows it.
+- Folders come first in each column. A folder with nothing in it says "Empty folder".
+- The path above the columns follows the columns. If you switch back to **List**, you stay in the same folder.
+
+A long name is shortened in the middle, so you still see its end and its file type. Point at it to see the whole name.
+
+## Resize columns
+
+Drag the edge between two columns to make a column wider or narrower. Double-click the edge to fit the longest name. ArDrive keeps the widths for each drive on this device.
+
+## Use the keyboard
+
+- The **up** and **down** arrows move through a column. **Home** and **End** go to the first and last item.
+- The **right** arrow moves into the folder you're on. The **left** arrow goes back to the column before.
+- **Enter** moves into a folder, or opens a file.
+- Type the first letters of a name to jump to it.
+
+## Published pages
+
+When you publish a drive or folder, **Visitors see** chooses how the page opens: **List**, **Gallery**, or **Columns**. Visitors can still switch views. See [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web).
+
+In a published page, columns start at the folder you published and show only what the page shows.
+
+---
+
 # Download a file
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-download-a-file/
@@ -1954,9 +1998,9 @@ A single click selects a row. A double-click opens it: a drive or a folder opens
 
 ## Inside a drive
 
-The file list has **Name**, **Size**, **Last updated**, and **Date created** columns. The columns icon at the top right chooses which columns show and turns on **Show hidden items**. It can add **License**, and on a wide screen **Type**, **Transaction ID**, and **Status**. **Type** shows a short label such as **PDF** or **PNG image**, and **Deployment** for a deployment. **Status** shows **Pending**, **Permanent**, or **Failed**.
+The file list has **Name**, **Size**, **Last updated**, and **Date created** columns. The sliders icon at the top right chooses which columns show and turns on **Show hidden items**. It can add **License**, and on a wide screen **Type**, **Transaction ID**, and **Status**. **Type** shows a short label such as **PDF** or **PNG image**, and **Deployment** for a deployment. **Status** shows **Pending**, **Permanent**, or **Failed**.
 
-A folder bar above the list has a **List** and **Gallery** switch. See [Gallery view](/help/using-ardrive-apps-actions-gallery-view). The search box at the top searches files, folders, and drives.
+A folder bar above the list switches between **List**, **Gallery**, and, on a computer or tablet, **Columns**. See [Gallery view](/help/using-ardrive-apps-actions-gallery-view) and [Column view](/help/using-ardrive-apps-actions-column-view). The search box at the top searches files, folders, and drives.
 
 For the actions on drives, folders, and files, see [Actions](/help/using-ardrive-apps-actions-actions). To add things, see [The New button](/help/using-ardrive-apps-using-ardrive-the-new-button).
 
@@ -2128,7 +2172,7 @@ The gallery shows a folder as photos, not rows. Photos keep their shape, and doc
 
 ## Switch between List and Gallery
 
-In a folder, click **List** or **Gallery** in the folder bar. ArDrive remembers your choice for each drive.
+In a folder, click **List** or **Gallery** in the folder bar. ArDrive remembers your choice for each drive. On a computer or tablet, the bar also has **Columns**. See [Column view](/help/using-ardrive-apps-actions-column-view).
 
 ![A folder in Gallery view, with the List and Gallery switch in the folder bar](/help/3-0/gallery-switch.png)
 
