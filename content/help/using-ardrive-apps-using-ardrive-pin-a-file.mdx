@@ -1,21 +1,33 @@
 ---
 title: "Pin files, folders and drives"
-description: "Add files, or a whole public folder or drive, that are already on Arweave to your drive, without uploading them again."
+description: "Add files, a whole public folder or drive, or the files an Arweave manifest or export lists, to your drive without uploading them again."
 category: "Using ArDrive Apps"
 section: "Using ArDrive"
 ---
 
 A pin adds a file that is already on Arweave to your drive. ArDrive saves a small record that points to the file's data. It doesn't upload the data again, so the pin shows the size of the original file.
 
-You can pin one file, or copy a whole public folder or drive into your drive as pins. Use a pin to keep files you found on Arweave, or ones you uploaded somewhere else, with the rest of your files.
+You can pin one file, copy a whole public folder or drive into your drive as pins, or pin every file an Arweave manifest or a drive export lists. Use a pin to keep files you found on Arweave, or ones you uploaded somewhere else, with the rest of your files.
+
+All of it starts from **New**, **Pin or import**. It used to be two items, **New pin** and **Import from deployment**.
+
+![Pin or import: the ID or link field, and an area to drop a file](/help/3-0/pin-or-import.png)
+
+| You have | What you get |
+| --- | --- |
+| A file's transaction ID, file ID or link | One pinned file |
+| A public folder's or drive's ID or link | A copy of the folder or drive, as pins |
+| An Arweave manifest's ID, or the manifest file | A pin for every file it lists, at its path |
+| A CSV export of a drive | A pin for every file it lists, at its path |
+| A drive export of a public drive | A copy of the drive, as pins |
+
+A private drive's export can't be pinned, because its files are encrypted. ArDrive offers **Attach drive** instead, which opens the drive from the file.
 
 ## Pin a file
 
 1. Open the drive and the folder where the pin should go.
-2. Click **New**, then click **New pin**.
+2. Click **New**, then click **Pin or import**.
 3. Paste the file's transaction ID, its ArDrive file ID, or a link to it, then click **Continue**.
-
-   ![The New pin dialog with a link pasted in](/help/3-0/new-pin.png)
 
 4. In **Enter file name**, type the name the file should have in your drive.
 5. Click **Create pin**.
@@ -32,11 +44,9 @@ A pin is a small write, so it counts toward your free upload allowance, or uses 
 
 Pinning a public folder or drive copies all of it into your drive: a new folder with the same name, the same folders inside it, and a pin for every file. None of the data is uploaded again.
 
-<HelpClip src="/help/clips/pin-a-folder.mp4" poster="/help/clips/pin-a-folder.png" label="Pinning a public folder: New pin, paste the link, review, Pin, then Open folder" />
-
 1. Open the drive and the folder where the copy should go.
-2. Click **New**, then click **New pin**.
-3. Paste a link to the drive or folder, or its drive ID or folder ID, then click **Continue**.
+2. Click **New**, then click **Pin or import**.
+3. Paste a link to the drive or folder, or its drive ID or folder ID, then click **Continue**. You can also drop a drive export of a public drive on the dialog, or click **Choose file** to pick one.
 4. ArDrive reads the drive or folder. A large one can take a few minutes, and one with a snapshot reads faster.
 5. The review shows the name of the new folder, how many files and folders it copies, how much data they point to, and the cost. Click **Pin**.
 
@@ -73,6 +83,18 @@ When you are signed in and looking at someone else's public drive or folder, its
 - **Pinning stopped.** A large copy is saved in parts. If saving stops partway, the dialog says how many parts are saved. Click **Try again** to save the rest. If you ran out of Turbo Credits, click **Add credits** first.
 
 Only public drives, folders and files can be pinned.
+
+## Pin the files of a manifest or a CSV
+
+An Arweave manifest, such as a deployment, lists files by path. So does the CSV that **Export drive** makes. Pinning either adds a pin for each file, in folders that follow its paths. You can pin into a public drive you can add files to.
+
+1. Open the public drive and the folder where the files should go.
+2. Click **New**, then click **Pin or import**.
+3. Paste the manifest's ID, then click **Continue**. Or drop the manifest or CSV file on the dialog, or click **Choose file** to pick it.
+4. In **Review files**, check how many files will be imported. If some already exist in the folder, ArDrive lists them and asks "Replace them?" Click **Replace files** to replace them.
+5. Click **Import**.
+
+ArDrive says **Import complete** and how many files it imported. If the import stops, it says how many files were imported before it stopped. A file whose data is encrypted can't be pinned, so it's listed as failed.
 
 ## Use a pinned file
 
