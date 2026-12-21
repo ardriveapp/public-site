@@ -3536,7 +3536,7 @@ When you are signed in and looking at someone else's public drive or folder, its
 
 ### If something goes wrong
 
-- **Can't pin this.** ArDrive couldn't read every item, or the drive changed in the last hour and its newest items aren't on the network yet. Nothing was pinned. Try again in a few minutes, or click **Back** to try another ID.
+- **Can't pin this.** ArDrive couldn't read every item, or some of the newest items in what you're pinning aren't readable yet. Nothing was pinned. Try again in a few minutes, or click **Back** to try another ID. Changes elsewhere in a drive don't stop you pinning a folder.
 - **Pinning stopped.** A large copy is saved in parts. If saving stops partway, the dialog says how many parts are saved. Click **Try again** to save the rest. If you ran out of Turbo Credits, click **Add credits** first.
 
 Only public drives, folders and files can be pinned.
@@ -3864,17 +3864,29 @@ To publish from this list, click **Publish**, choose a drive, open a folder if y
 
 ## Publish changes
 
-After you change the files, publish the changes to show them.
+A page doesn't change when your files do. After you change the files, publish the changes to show them.
 
-1. Click **Web pages** in the sidebar.
-2. Open the page's menu and click **Publish changes**.
-3. In **Published to web**, click **Publish changes**.
-4. Follow the steps, then click **Publish**.
-5. Click **Done** when it finishes.
+1. Open the menu of the drive, folder, or file you published, and click **Publish to web**. Because it is already published, **Published to web** opens.
 
-![The Published to web dialog: the link, Earlier versions, Publish changes, and Open page](/help/3-0/publish-update.png)
+   Or click **Web pages** in the sidebar, open the page's menu, and click **Publish changes**.
+
+2. Click **Publish changes**.
+
+   ![The Published to web dialog: the link, Earlier versions, Publish changes, and Open page](/help/3-0/publish-update.png)
+
+3. Check the steps, then click **Publish**.
+4. Click **Done** when it finishes.
+
+For a file page, if the file changed since you published it, the dialog says "This page shows an earlier version of the file." Click **Publish changes** in that notice.
 
 Publishing changes gets a new link. Earlier links keep working. If a name points at the page, it moves to the new link.
+
+### Don't see Publish changes?
+
+- **Sync the drive on this device.** On a new device or browser, or after you sign in again, a drive's menu has no **Publish to web** until the drive syncs. Open the drive's menu and click **Sync this drive**.
+- **Start from what you published.** Publish to web finds the page from the same drive, folder, or file. From another folder, such as the one above it, it starts a new page.
+- **Sign in with the account that published it.** Only the drive's owner can publish changes.
+- **Some pages have none.** A pinned file page and a deployment have no **Publish changes**.
 
 ## If publishing stops
 
@@ -4206,7 +4218,7 @@ Click the menu at the right of a row. The menu has these items:
 
 A pinned file page and a deployment page have no **Publish changes** item.
 
-Select a row to see its details beside the list.
+Select a row to see its details beside the list. The icons at the top of the details do the same as the menu, including **Publish changes**.
 
 ![A page's menu in Web pages: Open page, Copy link, Show QR code, Publish changes, Add name, Open folder](/help/3-0/web-pages-menu.png)
 
@@ -4216,7 +4228,7 @@ Click **Publish**, choose a drive, and follow the steps in [Publish to web](/hel
 
 ## Publish changes
 
-The steps are in [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web#publish-changes).
+Open the page's menu and click **Publish changes**. You can also start from the drive, folder, or file: open its menu and click **Publish to web**. The steps are in [Publish to web](/help/using-ardrive-apps-using-ardrive-publish-to-web#publish-changes).
 
 ## Who can open a page
 
