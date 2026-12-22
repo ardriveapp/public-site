@@ -3260,7 +3260,7 @@ After you change the files, create a deployment again with the same name. ArDriv
 
 ## Pin the files of a manifest
 
-**New**, **Pin or import** adds a pin for each file an existing deployment or any other Arweave manifest lists, without uploading them again. Paste the manifest's ID, or drop the manifest file. See [Pin the files of a manifest or a CSV](/help/using-ardrive-apps-using-ardrive-pin-a-file#pin-the-files-of-a-manifest-or-a-csv).
+**New**, **Import** adds a pin for each file an existing deployment or any other Arweave manifest lists, without uploading them again. Paste the manifest's ID, or drop the manifest file. See [Pin the files of a manifest or a CSV](/help/using-ardrive-apps-using-ardrive-pin-a-file#pin-the-files-of-a-manifest-or-a-csv).
 
 ## Customize a manifest
 
@@ -3512,9 +3512,9 @@ A pin adds a file that is already on Arweave to your drive. ArDrive saves a smal
 
 You can pin one file, copy a whole public folder or drive into your drive as pins, or pin every file an Arweave manifest or a drive export lists. Use a pin to keep files you found on Arweave, or ones you uploaded somewhere else, with the rest of your files.
 
-All of it starts from **New**, **Pin or import**. It used to be two items, **New pin** and **Import from deployment**.
+All of it starts from **New**, **Import**. It used to be two items, **New pin** and **Import from deployment**.
 
-![Pin or import: the ID or link field, and an area to drop a file](/help/3-0/pin-or-import.png)
+![Import: the ID or link field, and an area to drop a file](/help/3-0/import.png)
 
 | You have | What you get |
 | --- | --- |
@@ -3529,7 +3529,7 @@ A private drive's export can't be pinned, because its files are encrypted. ArDri
 ## Pin a file
 
 1. Open the drive and the folder where the pin should go.
-2. Click **New**, then click **Pin or import**.
+2. Click **New**, then click **Import**.
 3. Paste the file's transaction ID, its ArDrive file ID, or a link to it, then click **Continue**.
 
 4. In **Enter file name**, type the name the file should have in your drive.
@@ -3548,7 +3548,7 @@ A pin is a small write, so it counts toward your free upload allowance, or uses 
 Pinning a public folder or drive copies all of it into your drive: a new folder with the same name, the same folders inside it, and a pin for every file. None of the data is uploaded again.
 
 1. Open the drive and the folder where the copy should go.
-2. Click **New**, then click **Pin or import**.
+2. Click **New**, then click **Import**.
 3. Paste a link to the drive or folder, or its drive ID or folder ID, then click **Continue**. You can also drop a drive export of a public drive on the dialog, or click **Choose file** to pick one.
 4. ArDrive reads the drive or folder. A large one can take a few minutes, and one with a snapshot reads faster.
 5. The review shows the name of the new folder, how many files and folders it copies, how much data they point to, and the cost. Click **Pin**.
@@ -3592,7 +3592,7 @@ Only public drives, folders and files can be pinned.
 An Arweave manifest, such as a deployment, lists files by path. So does the CSV that **Export drive** makes. Pinning either adds a pin for each file, in folders that follow its paths. You can pin into a public drive you can add files to.
 
 1. Open the public drive and the folder where the files should go.
-2. Click **New**, then click **Pin or import**.
+2. Click **New**, then click **Import**.
 3. Paste the manifest's ID, then click **Continue**. Or drop the manifest or CSV file on the dialog, or click **Choose file** to pick it.
 4. In **Review files**, check how many files will be imported. If some already exist in the folder, ArDrive lists them and asks "Replace them?" Click **Replace files** to replace them.
 5. Click **Import**.
@@ -4127,7 +4127,7 @@ Description: Use New to upload files, make folders, notes and drives, pin or imp
 
 **New** is the red button at the top left of ArDrive. It makes things. Everything you can add to your drives starts here.
 
-![The New menu: Upload files, Upload folder, New folder, New note, Pin or import, New drive, Attach drive, and Advanced](/help/3-0/new-menu.png)
+![The New menu: Upload files, Upload folder, New folder, New note, Import, New drive, Attach drive, and Advanced](/help/3-0/new-menu.png)
 
 The menu has these items:
 
@@ -4135,7 +4135,7 @@ The menu has these items:
 - **Upload folder.** Uploads a folder from your computer with everything in it.
 - **New folder.** See [New folders](/help/using-ardrive-apps-using-ardrive-new-folders).
 - **New note.** Writes a text note in the open folder.
-- **Pin or import.** Adds what is already on Arweave without uploading it again: a file, a whole public folder or drive, or the files an Arweave manifest or a drive export lists. It replaces **New pin** and **Import from deployment**. See [Pin files, folders and drives](/help/using-ardrive-apps-using-ardrive-pin-a-file).
+- **Import.** Adds what is already on Arweave without uploading it again: a file, a whole public folder or drive, or the files an Arweave manifest or a drive export lists. It replaces **New pin** and **Import from deployment**. See [Pin files, folders and drives](/help/using-ardrive-apps-using-ardrive-pin-a-file).
 - **New drive.** See [Create a drive](/help/using-ardrive-apps-using-ardrive-create-new-drive).
 - **Attach drive.** Adds a drive someone shared with you. See [Attach a drive](/help/using-ardrive-apps-using-ardrive-attach-a-drive).
 - **Advanced.** Opens more items:
