@@ -61,7 +61,7 @@
 
 ### Help And Troubleshooting Guides
 
-- [ArDrive app limits](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits/): Current upload and download limits for ArDrive by upload method, platform, and browser.
+- [ArDrive app limits](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits/): The largest file you can upload to ArDrive, and the download limits for one file and for many files.
 - [Bad gateway and network errors](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors/): Troubleshoot 502, 503, 504, bad gateway, network, resource, ar.io, GraphQL, gateway, and frontend errors in ArDrive Web.
 - [Cannot access or retrieve a file](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-cannot-access-or-retrieve-file/): If a file will not load, preview, download, access, or retrieve from ArDrive Web and you see 502, 503, 504, bad gateway, network, resource, ar.io, or gateway errors, the issue may be temporary gateway availability.
 - [Change gateway URL for ArDrive](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive/): Advanced users can change the gateway, GraphQL server, and Turbo services that ArDrive uses, in Settings or on the login screen.
@@ -90,7 +90,7 @@
 - [Download a file](https://ardrive.io/help/using-ardrive-apps-actions-download-a-file/): Download files from ArDrive. Downloading costs nothing.
 - [Drive explorer](https://ardrive.io/help/using-ardrive-apps-actions-drive-explorer/): Find your way around Your drives and the file list: the sidebar, the menus, and how a click works.
 - [Drive sharing](https://ardrive.io/help/using-ardrive-apps-actions-drive-sharing/): Share a public or private drive, or a folder, with a link. A private drive also needs its access key.
-- [Export a CSV table](https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/): Export a CSV inventory of Drive contents, transaction IDs, links, and metadata.
+- [Export drive](https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/): Save a drive as a file: a drive export, an Arweave manifest, or a spreadsheet of its files.
 - [File sharing](https://ardrive.io/help/using-ardrive-apps-actions-file-sharing/): Share a public or private file with a link. A private file also needs its access key.
 - [Gallery view](https://ardrive.io/help/using-ardrive-apps-actions-gallery-view/): See a folder as a gallery of photos grouped by month, move through photos in full screen, select on a phone, and make thumbnails for older photos.
 - [Hiding files from your drive](https://ardrive.io/help/using-ardrive-apps-actions-hiding-files-from-your-drive/): Hide a file, a folder, or a drive from your view, show hidden items, and unhide them.
@@ -100,6 +100,7 @@
 - [Public preview](https://ardrive.io/help/using-ardrive-apps-actions-public-preview/): Open a file in a public drive at its web address.
 - [Rename a file or folder](https://ardrive.io/help/using-ardrive-apps-actions-rename-a-file-or-folder/): Rename files, folders, and drives in ArDrive and keep their data history.
 - [Storing your NFT data with ArDrive web](https://ardrive.io/help/using-ardrive-apps-actions-storing-your-nft-data-with-ardrive-web/): Store NFT assets and metadata permanently with ArDrive.
+- [The details panel](https://ardrive.io/help/using-ardrive-apps-actions-details-panel/): See a file, folder, or drive in a side panel: its preview, details, and activity, and the actions in its toolbar.
 
 ### Getting Started
 

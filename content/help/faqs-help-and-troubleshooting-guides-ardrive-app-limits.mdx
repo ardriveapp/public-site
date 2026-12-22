@@ -1,52 +1,34 @@
 ---
 title: "ArDrive app limits"
-description: "Current upload and download limits for ArDrive by upload method, platform, and browser."
+description: "The largest file you can upload to ArDrive, and the download limits for one file and for many files."
 category: "FAQs"
 section: "Help And Troubleshooting Guides"
 ---
 
-Uploads are currently limited depending on how you are using ArDrive or which version of ArDrive you are using. We are always working to raise these limits and will update this page accordingly.
+ArDrive limits how large a file you can upload and how much you can download at once. We update this page when the limits change.
 
 # Upload size limits
 
-**Direct-to-network** uploads are paid with AR tokens, and are submitted directly to the Arweave network via an ar.io gateway.
+ArDrive accepts files up to **65 GiB**.
 
-**Turbo** uploads are paid with Turbo Credits, and are submitted to the ArDrive Turbo service.
-
-The limits posted below are for ArDrive version **2.22.0** and above and apply to both public and private files.
-
-| Platform | Direct-to-Network (AR) | Turbo |
-| --- | ---: | ---: |
-| Web App | 2 GiB* | 2 GiB |
-| CLI | 2 GiB | 2 GiB |
-
-\* Direct-to-network uploads have no theoretical protocol limit; practical app and browser limits are listed here.
-
-| Browser | Direct-to-Network (AR) | Turbo |
-| --- | ---: | ---: |
-| Chrome/Edge/Brave | 2 GiB* | 2 GiB |
-| Safari | 2 GiB* | 500 MiB |
-| Firefox | 2 GiB* | 500 MiB |
-
-# Upload count limits
-
-The ArDrive Web App has limitations on the amount of files it can upload.
-
-Our testing has shown that Chrome/Brave Browsers can handle up to 1,500 files per upload & Firefox can handle up to 10,000 files.
+- **Private drives.** ArDrive lists files over 65 GiB as too large ("Too large for upload:") and leaves them out of the upload.
+- **Public drives.** For a file over **5 GiB**, ArDrive warns "We do not recommend uploading items over 5 GiB in size." Click **Upload anyway** to continue, or **Cancel**.
 
 # Download size limits
 
-| Platform | Size |
-| --- | ---: |
-| Web App | 15 GiB* |
+**One file.** Safari downloads a file up to 1 GiB. Other desktop browsers have no limit set by ArDrive. On a phone, a file in a private drive is limited to 300 MiB, and a file in a public drive has no limit set by ArDrive.
 
-\* Downloads have no theoretical limits, however, we have tested files up to the listed size.
+When a file is over the limit, ArDrive says "This file is too large to download here."
 
-| Browser | Size |
+**Many files.** A download of many files is saved as one zip, which the browser builds before it saves it.
+
+| Where | Limit |
 | --- | ---: |
-| Chrome/Edge/Brave | 15 GiB* |
-| Safari | 1 GiB |
-| Firefox | 15 GiB* |
+| Web, most browsers | 500 MiB |
+| Firefox | 2 GiB |
+| Phone | 300 MiB |
+
+Download the files in smaller groups if a download is over the limit.
 
 # What is a GiB?
 
