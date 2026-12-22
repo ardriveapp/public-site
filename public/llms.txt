@@ -132,6 +132,6 @@
 - [QR codes](https://ardrive.io/help/using-ardrive-apps-using-ardrive-qr-codes/): Show a QR code for a share link, a web page, a name, or a file link, and learn what happens when someone scans it.
 - [Settings](https://ardrive.io/help/using-ardrive-apps-using-ardrive-settings/): Change the theme, sync, upload, and network settings, and use ArDrive with the keyboard and a screen reader.
 - [Share Turbo Credits](https://ardrive.io/help/using-ardrive-apps-using-ardrive-share-turbo-credits/): See the credits shared with you and the credits you shared, and use credits held on a Solana wallet.
-- [The New Button](https://ardrive.io/help/using-ardrive-apps-using-ardrive-the-new-button/): Use New to upload files, make folders, notes and drives, pin or import what is already on Arweave, attach a shared drive, and create deployments or snapshots.
+- [The New Button](https://ardrive.io/help/using-ardrive-apps-using-ardrive-the-new-button/): Use New to upload files, make folders, notes and drives, import what is already on Arweave, attach a shared drive, and create deployments or snapshots.
 - [Uploading files](https://ardrive.io/help/using-ardrive-apps-using-ardrive-uploading-files/): Upload files to a drive, review the one-time storage price, pay with Turbo Credits or AR, and wait for upload confirmation.
 - [Web pages](https://ardrive.io/help/using-ardrive-apps-using-ardrive-web-pages/): Find every page you published, open it, copy its link, show its QR code, publish changes, and give it a name.
