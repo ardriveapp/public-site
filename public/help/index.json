@@ -318,7 +318,7 @@
     {
       "slug": "faqs-help-and-troubleshooting-guides-ardrive-app-limits",
       "title": "ArDrive app limits",
-      "description": "Current upload and download limits for ArDrive by upload method, platform, and browser.",
+      "description": "The largest file you can upload to ArDrive, and the download limits for one file and for many files.",
       "category": "FAQs",
       "section": "Help And Troubleshooting Guides",
       "pathname": "/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits/",
@@ -327,10 +327,6 @@
         {
           "depth": 1,
           "text": "Upload size limits"
-        },
-        {
-          "depth": 1,
-          "text": "Upload count limits"
         },
         {
           "depth": 1,
@@ -833,13 +829,26 @@
     },
     {
       "slug": "using-ardrive-apps-actions-export-csv-table",
-      "title": "Export a CSV table",
-      "description": "Export a CSV inventory of Drive contents, transaction IDs, links, and metadata.",
+      "title": "Export drive",
+      "description": "Save a drive as a file: a drive export, an Arweave manifest, or a spreadsheet of its files.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
       "pathname": "/help/using-ardrive-apps-actions-export-csv-table/",
       "url": "https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/",
-      "headings": []
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Export a drive"
+        },
+        {
+          "depth": 2,
+          "text": "Formats"
+        },
+        {
+          "depth": 2,
+          "text": "What the spreadsheet holds"
+        }
+      ]
     },
     {
       "slug": "using-ardrive-apps-actions-file-sharing",
@@ -1067,6 +1076,33 @@
         {
           "depth": 2,
           "text": "Working with NFT marketplaces"
+        }
+      ]
+    },
+    {
+      "slug": "using-ardrive-apps-actions-details-panel",
+      "title": "The details panel",
+      "description": "See a file, folder, or drive in a side panel: its preview, details, and activity, and the actions in its toolbar.",
+      "category": "Using ArDrive Apps",
+      "section": "Actions",
+      "pathname": "/help/using-ardrive-apps-actions-details-panel/",
+      "url": "https://ardrive.io/help/using-ardrive-apps-actions-details-panel/",
+      "headings": [
+        {
+          "depth": 2,
+          "text": "Open the panel"
+        },
+        {
+          "depth": 2,
+          "text": "Tabs"
+        },
+        {
+          "depth": 2,
+          "text": "Stored permanently since"
+        },
+        {
+          "depth": 2,
+          "text": "Toolbar"
         }
       ]
     },
@@ -1744,6 +1780,10 @@
         {
           "depth": 2,
           "text": "If publishing stops"
+        },
+        {
+          "depth": 3,
+          "text": "Some items couldn't be read"
         }
       ]
     },

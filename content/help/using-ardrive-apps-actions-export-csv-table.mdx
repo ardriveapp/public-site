@@ -1,34 +1,48 @@
 ---
-title: "Export a CSV table"
-description: "Export a CSV inventory of Drive contents, transaction IDs, links, and metadata."
+title: "Export drive"
+description: "Save a drive as a file: a drive export, an Arweave manifest, or a spreadsheet of its files."
 category: "Using ArDrive Apps"
 section: "Actions"
 ---
 
-Exporting a CSV file of your drive's contents works with both public and private drives.
+Export drive saves a drive to your computer as one file. It works with public and private drives.
 
-To export, click the menu at the right of the drive name, and click **Export contents**. See [Actions](/help/using-ardrive-apps-actions-actions#drives) for when the menu shows it.
+## Export a drive
 
-The CSV contains the following information:
+1. Click the menu at the right of the drive name, and click **Export drive**. See [Actions](/help/using-ardrive-apps-actions-actions#drives) for when the menu shows it.
+2. Choose a format.
+3. Click **Export**.
 
--   File ID
+ArDrive first finds where each item is stored, then saves the file. If some items aren't on the network yet, ArDrive says so, and the export goes without their locations. Click **Export** to save it anyway.
 
--   File Name
+## Formats
 
--   Parent Folder ID
+- **Drive export (.sqlite).** The whole drive in one file, to keep or import later. For a private drive, the file is still encrypted with its password. Only the drive's owner can choose it.
+- **Manifest (.json).** An Arweave path manifest of the drive's files. Only for public drives.
+- **Spreadsheet (.csv).** Every file, with where it's stored. For public and private drives.
 
--   Data Transaction ID
+## What the spreadsheet holds
 
--   Metadata Transaction ID
+One row for each file, with these columns:
 
--   File Size
+- File Id
+- File Name
+- Parent Folder ID
+- Parent Folder Name
+- Data Transaction ID
+- Metadata Transaction ID
+- File Size
+- Date Created
+- Last Modified
+- Direct Download Link
+- Status
+- Path
+- Bundled In
+- Root Transaction ID
+- Root Offset
+- Item Size
+- Weave Offset
 
--   Date Created
+The last five columns say where the file's data is stored. They are empty when ArDrive doesn't know yet.
 
--   Last Modified
-
--   Direct Download Link from turbo-gateway.com
-
-    -   Direct Download Links from a Private Drive are encrypted & won’t be accessible without the file's access key.
-
-Use the [Share File](/help/using-ardrive-apps-actions-file-sharing/) feature to get a link with the file's access key.
+A direct download link of a private file is encrypted. It doesn't open without the file's key. Use [File sharing](/help/using-ardrive-apps-actions-file-sharing) to get a link with the key.

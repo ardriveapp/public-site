@@ -26,7 +26,7 @@
 - [What makes ArDrive different from other file storage apps](https://ardrive.io/help/faqs-faq-what-makes-ardrive-different-from-other-file-storage-apps/): What makes ArDrive different from other file storage apps?
 - [Where can I make a feature request](https://ardrive.io/help/faqs-faq-where-can-i-make-a-feature-request/): Where can I make a feature request?
 - [Which languages does ArDrive support?](https://ardrive.io/help/faqs-faq-which-languages-does-ardrive-support/): ArDrive shows its text in English, Spanish, Hindi, Japanese, and Chinese. It follows the language of your browser.
-- [ArDrive app limits](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits/): Current upload and download limits for ArDrive by upload method, platform, and browser.
+- [ArDrive app limits](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits/): The largest file you can upload to ArDrive, and the download limits for one file and for many files.
 - [Bad gateway and network errors](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-bad-gateway-and-network-errors/): Troubleshoot 502, 503, 504, bad gateway, network, resource, ar.io, GraphQL, gateway, and frontend errors in ArDrive Web.
 - [Cannot access or retrieve a file](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-cannot-access-or-retrieve-file/): If a file will not load, preview, download, access, or retrieve from ArDrive Web and you see 502, 503, 504, bad gateway, network, resource, ar.io, or gateway errors, the issue may be temporary gateway availability.
 - [Change gateway URL for ArDrive](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-change-gateway-url-for-ardrive/): Advanced users can change the gateway, GraphQL server, and Turbo services that ArDrive uses, in Settings or on the login screen.
@@ -47,7 +47,7 @@
 - [Download a file](https://ardrive.io/help/using-ardrive-apps-actions-download-a-file/): Download files from ArDrive. Downloading costs nothing.
 - [Drive explorer](https://ardrive.io/help/using-ardrive-apps-actions-drive-explorer/): Find your way around Your drives and the file list: the sidebar, the menus, and how a click works.
 - [Drive sharing](https://ardrive.io/help/using-ardrive-apps-actions-drive-sharing/): Share a public or private drive, or a folder, with a link. A private drive also needs its access key.
-- [Export a CSV table](https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/): Export a CSV inventory of Drive contents, transaction IDs, links, and metadata.
+- [Export drive](https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/): Save a drive as a file: a drive export, an Arweave manifest, or a spreadsheet of its files.
 - [File sharing](https://ardrive.io/help/using-ardrive-apps-actions-file-sharing/): Share a public or private file with a link. A private file also needs its access key.
 - [Gallery view](https://ardrive.io/help/using-ardrive-apps-actions-gallery-view/): See a folder as a gallery of photos grouped by month, move through photos in full screen, select on a phone, and make thumbnails for older photos.
 - [Hiding files from your drive](https://ardrive.io/help/using-ardrive-apps-actions-hiding-files-from-your-drive/): Hide a file, a folder, or a drive from your view, show hidden items, and unhide them.
@@ -57,6 +57,7 @@
 - [Public preview](https://ardrive.io/help/using-ardrive-apps-actions-public-preview/): Open a file in a public drive at its web address.
 - [Rename a file or folder](https://ardrive.io/help/using-ardrive-apps-actions-rename-a-file-or-folder/): Rename files, folders, and drives in ArDrive and keep their data history.
 - [Storing your NFT data with ArDrive web](https://ardrive.io/help/using-ardrive-apps-actions-storing-your-nft-data-with-ardrive-web/): Store NFT assets and metadata permanently with ArDrive.
+- [The details panel](https://ardrive.io/help/using-ardrive-apps-actions-details-panel/): See a file, folder, or drive in a side panel: its preview, details, and activity, and the actions in its toolbar.
 - [Fund your wallet](https://ardrive.io/help/using-ardrive-apps-getting-started-fund-your-wallet/): Pay for ArDrive uploads with Turbo Credits, by card or crypto, or with AR tokens.
 - [Log into ArDrive with a keyfile](https://ardrive.io/help/using-ardrive-apps-getting-started-log-into-ardrive-keyfile/): Log in to ArDrive with your Arweave wallet keyfile and your password.
 - [Log into ArDrive with a recovery phrase](https://ardrive.io/help/using-ardrive-apps-getting-started-log-into-ardrive-seed-phrase/): Log in to ArDrive with your 12-word recovery phrase and your password.
@@ -640,7 +641,7 @@ Is there data size limits on accounts?
 
 No, there are no data size limits on accounts.
 
-Feel free to put as little or as much on as you like on the permaweb.  Whether you want to store 1 kb, 1 MB, 1 GB, 1TB or 1 PB – it is up to you!
+Feel free to put as little or as much on as you like on the permaweb.  Whether you want to store 1 kb, 1 MB, 1 GB, 1TB or 1 PB, it is up to you!
 
 #
 Will accounts ever be made inactive due to non-use?
@@ -782,7 +783,7 @@ We urge you to carefully consider what you want to make public, because once it 
 #
 Can my private documents stay private forever?
 
-Yes, your private documents can stay private. The only way they can become accessible is if you move them to a public folder, where they become available to everyone, or if you share the file with someone else.
+Yes, your private documents can stay private. A private file opens only with its drive's password or key, or through a private page or file link that you create. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
 
 ---
 
@@ -905,7 +906,7 @@ What makes it censorship-resistant?
 
 Whatever you put on the permaweb cannot be deleted by one single person or organization.
 
-The permaweb’s file storage method was created so that each data storage block cannot be removed by anyone – not you, not ArDrive, not Arweave (the creators of the permaweb), not the world’s best supercomputer.
+The permaweb’s file storage method was created so that each data storage block cannot be removed by anyone: not you, not ArDrive, not Arweave (the creators of the permaweb), not the world’s best supercomputer.
 
 Furthermore, the Permaweb exists as a decentralized network. It distributes data to thousands of nodes which make it impossible for any centralized actor to remove the data from the whole network. A node may go offline, but the redundancy of the network keeps the entire repository of uploaded information available.
 
@@ -993,50 +994,32 @@ If a translation is wrong or unclear, tell us on the [feature request](/help/faq
 Canonical URL: https://ardrive.io/help/faqs-help-and-troubleshooting-guides-ardrive-app-limits/
 Category: FAQs
 Section: Help And Troubleshooting Guides
-Description: Current upload and download limits for ArDrive by upload method, platform, and browser.
+Description: The largest file you can upload to ArDrive, and the download limits for one file and for many files.
 
-Uploads are currently limited depending on how you are using ArDrive or which version of ArDrive you are using. We are always working to raise these limits and will update this page accordingly.
+ArDrive limits how large a file you can upload and how much you can download at once. We update this page when the limits change.
 
 # Upload size limits
 
-**Direct-to-network** uploads are paid with AR tokens, and are submitted directly to the Arweave network via an ar.io gateway.
+ArDrive accepts files up to **65 GiB**.
 
-**Turbo** uploads are paid with Turbo Credits, and are submitted to the ArDrive Turbo service.
-
-The limits posted below are for ArDrive version **2.22.0** and above and apply to both public and private files.
-
-| Platform | Direct-to-Network (AR) | Turbo |
-| --- | ---: | ---: |
-| Web App | 2 GiB* | 2 GiB |
-| CLI | 2 GiB | 2 GiB |
-
-\* Direct-to-network uploads have no theoretical protocol limit; practical app and browser limits are listed here.
-
-| Browser | Direct-to-Network (AR) | Turbo |
-| --- | ---: | ---: |
-| Chrome/Edge/Brave | 2 GiB* | 2 GiB |
-| Safari | 2 GiB* | 500 MiB |
-| Firefox | 2 GiB* | 500 MiB |
-
-# Upload count limits
-
-The ArDrive Web App has limitations on the amount of files it can upload.
-
-Our testing has shown that Chrome/Brave Browsers can handle up to 1,500 files per upload & Firefox can handle up to 10,000 files.
+- **Private drives.** ArDrive lists files over 65 GiB as too large ("Too large for upload:") and leaves them out of the upload.
+- **Public drives.** For a file over **5 GiB**, ArDrive warns "We do not recommend uploading items over 5 GiB in size." Click **Upload anyway** to continue, or **Cancel**.
 
 # Download size limits
 
-| Platform | Size |
-| --- | ---: |
-| Web App | 15 GiB* |
+**One file.** Safari downloads a file up to 1 GiB. Other desktop browsers have no limit set by ArDrive. On a phone, a file in a private drive is limited to 300 MiB, and a file in a public drive has no limit set by ArDrive.
 
-\* Downloads have no theoretical limits, however, we have tested files up to the listed size.
+When a file is over the limit, ArDrive says "This file is too large to download here."
 
-| Browser | Size |
+**Many files.** A download of many files is saved as one zip, which the browser builds before it saves it.
+
+| Where | Limit |
 | --- | ---: |
-| Chrome/Edge/Brave | 15 GiB* |
-| Safari | 1 GiB |
-| Firefox | 15 GiB* |
+| Web, most browsers | 500 MiB |
+| Firefox | 2 GiB |
+| Phone | 300 MiB |
+
+Download the files in smaller groups if a download is over the limit.
 
 # What is a GiB?
 
@@ -1872,19 +1855,21 @@ A folder's menu has **Open**, **Share folder**, **Pin to my drive**, **Publish t
 
 ![A drive's menu](/help/3-0/menu-drive.png)
 
-A drive's menu has **Share drive**, **Pin to my drive**, **Publish to web**, **Download**, **Export contents**, **Rename drive**, **Create snapshot**, **Make thumbnails**, **Hide**, **Sync this drive**, **Full resync this drive**, and **More info**. Until a drive has synced on this device, the items that need its files are greyed and say "Available once this drive syncs". Click **Sync this drive**, or **Publish to web**, which syncs it first. A private drive publishes as a private page. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
+A drive's menu has **Share drive**, **Pin to my drive**, **Publish to web**, **Download**, **Export drive**, **Rename drive**, **Create snapshot**, **Make thumbnails**, **Hide**, **Sync this drive**, **Full resync this drive**, and **More info**. Until a drive has synced on this device, the items that need its files are greyed and say "Available once this drive syncs". Click **Sync this drive**, or **Publish to web**, which syncs it first. A private drive publishes as a private page. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
 
 - **Pin to my drive.** Shows for a public drive that someone else owns, when you are signed in.
 - **Detach drive.** Shows for a drive that someone else owns, when you are signed in. See [Attach a drive](/help/using-ardrive-apps-using-ardrive-attach-a-drive#detach-a-drive).
-- **Publish to web**, **Download**, **Export contents**, **Rename drive**, **Create snapshot**, **Make thumbnails**, and **Full resync this drive**. Show after the drive has synced on this device. **Rename drive**, **Create snapshot**, and **Make thumbnails** are also for drives you own.
+- **Publish to web**, **Download**, **Export drive**, **Rename drive**, **Create snapshot**, **Make thumbnails**, and **Full resync this drive**. Show after the drive has synced on this device. **Rename drive**, **Create snapshot**, and **Make thumbnails** are also for drives you own.
 
-See [Export a CSV table](/help/using-ardrive-apps-actions-export-csv-table) for **Export contents**.
+See [Export drive](/help/using-ardrive-apps-actions-export-csv-table) for what it saves.
 
 ## The details panel
 
 Double-click a file, or click **More info**, to open its details panel. The panel has **Preview**, **Details**, and **Activity** tabs. A toolbar at the top has the main actions as icons: share, download, preview, rename, move, and hide. Point at an icon to see its name.
 
 ![The toolbar of the details panel, with Share file, Download, Preview, Rename, Move, and Hide](/help/3-0/file-panel-toolbar.png)
+
+See [The details panel](/help/using-ardrive-apps-actions-details-panel) for the tabs and the toolbar.
 
 ---
 
@@ -1960,7 +1945,7 @@ ArDrive checks that a downloaded file matches what was uploaded. If it doesn't, 
 
 For a private file, ArDrive removes the encryption when it downloads.
 
-Folders and drives have **Download** in their menus too. A download of many files is saved as a zip. A drive also has **Export contents**, which saves a table of its files. See [Export a CSV table](/help/using-ardrive-apps-actions-export-csv-table).
+Folders and drives have **Download** in their menus too. A download of many files is saved as a zip. A drive also has **Export drive**, which saves the drive as a file. See [Export drive](/help/using-ardrive-apps-actions-export-csv-table).
 
 There is no charge to download, preview, or share your files in ArDrive.
 
@@ -2050,7 +2035,9 @@ The link alone doesn't open the drive. ArDrive says so under the options: "The l
 
 ### Include the key in the link
 
-The option **Include the key in the link** is off when the dialog opens. If you turn it on, anyone with the link can open every file in the drive, including files you add later. ArDrive warns you of this. A drive key can't be changed, so you can't take access back from someone who has it.
+The option **Include the key in the link** is off when the dialog opens. If you turn it on, anyone with the link can open every file in the drive, and files added later, until you change the drive password. ArDrive warns you of this: "Anyone with this link can open every file in the drive, and files added later until you change the drive password."
+
+A link made before a password change opens the drive only as it was before. ArDrive says "This link is from before the drive's password changed. Ask for a new link." See [Change your drive password](/help/using-ardrive-apps-getting-started-ardrive-password#change-your-drive-password).
 
 ![Include the key in the link, with the warning that anyone with the link can open every file](/help/3-0/share-private-drive-key-in-link.png)
 
@@ -2067,40 +2054,54 @@ The option **Include the key in the link** is off when the dialog opens. If you 
 
 ---
 
-# Export a CSV table
+# Export drive
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/
 Category: Using ArDrive Apps
 Section: Actions
-Description: Export a CSV inventory of Drive contents, transaction IDs, links, and metadata.
+Description: Save a drive as a file: a drive export, an Arweave manifest, or a spreadsheet of its files.
 
-Exporting a CSV file of your drive's contents works with both public and private drives.
+Export drive saves a drive to your computer as one file. It works with public and private drives.
 
-To export, click the menu at the right of the drive name, and click **Export contents**. See [Actions](/help/using-ardrive-apps-actions-actions#drives) for when the menu shows it.
+## Export a drive
 
-The CSV contains the following information:
+1. Click the menu at the right of the drive name, and click **Export drive**. See [Actions](/help/using-ardrive-apps-actions-actions#drives) for when the menu shows it.
+2. Choose a format.
+3. Click **Export**.
 
--   File ID
+ArDrive first finds where each item is stored, then saves the file. If some items aren't on the network yet, ArDrive says so, and the export goes without their locations. Click **Export** to save it anyway.
 
--   File Name
+## Formats
 
--   Parent Folder ID
+- **Drive export (.sqlite).** The whole drive in one file, to keep or import later. For a private drive, the file is still encrypted with its password. Only the drive's owner can choose it.
+- **Manifest (.json).** An Arweave path manifest of the drive's files. Only for public drives.
+- **Spreadsheet (.csv).** Every file, with where it's stored. For public and private drives.
 
--   Data Transaction ID
+## What the spreadsheet holds
 
--   Metadata Transaction ID
+One row for each file, with these columns:
 
--   File Size
+- File Id
+- File Name
+- Parent Folder ID
+- Parent Folder Name
+- Data Transaction ID
+- Metadata Transaction ID
+- File Size
+- Date Created
+- Last Modified
+- Direct Download Link
+- Status
+- Path
+- Bundled In
+- Root Transaction ID
+- Root Offset
+- Item Size
+- Weave Offset
 
--   Date Created
+The last five columns say where the file's data is stored. They are empty when ArDrive doesn't know yet.
 
--   Last Modified
-
--   Direct Download Link from turbo-gateway.com
-
-    -   Direct Download Links from a Private Drive are encrypted & won’t be accessible without the file's access key.
-
-Use the [Share File](/help/using-ardrive-apps-actions-file-sharing/) feature to get a link with the file's access key.
+A direct download link of a private file is encrypted. It doesn't open without the file's key. Use [File sharing](/help/using-ardrive-apps-actions-file-sharing) to get a link with the key.
 
 ---
 
@@ -2520,6 +2521,52 @@ This is sometimes referenced as
 
 ---
 
+# The details panel
+
+Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-details-panel/
+Category: Using ArDrive Apps
+Section: Actions
+Description: See a file, folder, or drive in a side panel: its preview, details, and activity, and the actions in its toolbar.
+
+The details panel shows one file, folder, or drive at a time, with its actions in a toolbar at the top.
+
+## Open the panel
+
+Double-click a file, or click the menu at the right of a row and click **More info**.
+
+## Tabs
+
+- **Preview.** A preview of the file. If ArDrive can't preview the file, this tab isn't there.
+- **Details.** The item's facts. A file shows **File ID**, **Size**, **Last updated**, **Date created**, **File type**, **Data transaction ID**, and **Metadata transaction ID**. A folder shows **Folder ID**, and a drive shows **Drive ID**, with the same dates. Point at an ID to see all of it.
+- **Activity.** What happened to the item, such as "This file was renamed to" a name, "This file was moved.", "This file was hidden", or "Version 2 of this file was uploaded." If there is none, ArDrive says "No activity recorded yet." For a drive that hasn't synced on this device, it says "Sync this drive to see its activity."
+- **Snapshots.** Only for a drive. See [Create a snapshot](/help/using-ardrive-apps-using-ardrive-create-a-snapshot).
+
+If the details can't be read, ArDrive says "These details could not be loaded."
+
+## Stored permanently since
+
+For a file, **Details** starts with a notice.
+
+- **Stored permanently since** and a date. The file's data is confirmed on Arweave. Click **View transaction** to see it on a block explorer.
+- **Being stored permanently**, with "Usually within an hour". A file you uploaded recently is waiting for the network to confirm it.
+
+## Toolbar
+
+Point at an icon to see its name. The toolbar can show these icons, depending on the item and on whether you own it:
+
+- **Share file**, **Share folder**, or **Share drive**
+- **Publish to web**, for a folder or a drive
+- **Download**
+- **Preview**, for a file in a public drive
+- **Rename**
+- **Move**, for a file or a folder
+- **Hide** or **Unhide**
+- **Close**, to close the panel
+
+See [Actions](/help/using-ardrive-apps-actions-actions) for each item's menu.
+
+---
+
 # Fund your wallet
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-getting-started-fund-your-wallet/
@@ -2727,7 +2774,7 @@ Wander is a Chrome browser extension that holds your Arweave wallet. You sign in
 
 ## Install Wander
 
-1. Go to the [Wander website](https://arconnect.io) and download the Wander Chrome extension.
+1. Go to the [Wander website](https://www.wander.app/) and download the Wander Chrome extension.
 2. Add the extension to Chrome.
 3. In the Wander welcome page, create a password for Wander. This password is not an ArDrive password. Wander can't recover it.
 4. Create a new wallet or load one you already have.
@@ -3335,6 +3382,10 @@ If the drive takes a long time to sync, ArDrive can offer **Make this drive load
 
 ArDrive can't make a snapshot while the drive has changes that aren't confirmed. It says "Some changes to this drive aren't confirmed yet. Try again in a few minutes." If it says "Sync this drive first, so the snapshot includes everything in it.", run **Sync this drive** and try again. If you don't have enough AR or Turbo Credits, ArDrive says so, and you can add credits first.
 
+If the last sync couldn't read some changes in the drive, ArDrive says "The last sync couldn't read" those changes, and that "Some files or folders may be missing or out of date in this snapshot." Click **Sync drive** to try again, or **Continue anyway** to make the snapshot without them.
+
+ArDrive still syncs from snapshots made before 3.0.
+
 Syncing from snapshots is on by default. To change it, open **Settings** and see **Sync from snapshots**. See [Sync your drive](/help/faqs-help-and-troubleshooting-guides-sync-your-drive).
 
 ---
@@ -3898,8 +3949,6 @@ To run a private folder as a website, choose **App**. See [Private apps](/help/u
    - **File page.** A page for this file, with a title, description, and preview. For a private file, a page that opens the file only with the key in its link.
    - **The file itself.** The file at a permanent link, with a name if you like. Only for files in public drives.
 
-   If **File page** shows "Available after the next ArDrive release.", file pages aren't offered. A public file is then published as the file itself.
-
    ![How to publish, with File page and The file itself](/help/3-0/publish-file-how.png)
 
 3. In **How it looks** (step 2 of 3), enter a **Title**. Click **Next**.
@@ -3951,6 +4000,10 @@ Publishing changes gets a new link. Earlier links keep working. If a name points
 - **Publishing didn't finish.** Click **Try again**. If a transaction already reached the network, ArDrive tells you it is paid for.
 - **Publishing stopped.** Open **Publish to web** and try again.
 - **There's nothing to publish here yet.** The drive or folder has no files that visitors could see.
+
+### Some items couldn't be read
+
+If the last sync couldn't read some changes in the drive, ArDrive says "The last sync couldn't read" those changes, and that "Some files or folders may be missing or out of date on this page." Click **Sync drive** to try again, or **Continue anyway** to publish without them.
 
 ---
 
