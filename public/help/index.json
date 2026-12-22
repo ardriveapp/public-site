@@ -1738,6 +1738,10 @@
           "text": "Publish changes"
         },
         {
+          "depth": 3,
+          "text": "Don't see Publish changes?"
+        },
+        {
           "depth": 2,
           "text": "If publishing stops"
         }
