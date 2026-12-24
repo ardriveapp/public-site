@@ -1,11 +1,11 @@
 ---
-title: "Export drive"
-description: "Save a drive as a file: a drive export, an Arweave manifest, or a spreadsheet of its files."
+title: "Export a drive or folder"
+description: "Save a list of what a drive or folder holds: a drive export, an Arweave manifest, or a spreadsheet."
 category: "Using ArDrive Apps"
 section: "Actions"
 ---
 
-Export drive saves a drive to your computer as one file. It works with public and private drives.
+An export saves a list of the files in a drive or folder to your computer. It doesn't save the files themselves. To get the files, use **Download**, in the same menu.
 
 ## Export a drive
 
@@ -13,13 +13,21 @@ Export drive saves a drive to your computer as one file. It works with public an
 2. Choose a format.
 3. Click **Export**.
 
+If ArDrive asks for a sync first, click **Sync this drive**. It syncs, then exports.
+
+## Export a folder
+
+Open the folder's menu, and click **Export folder**. A folder exports as a manifest or a spreadsheet.
+
+## While it exports
+
 ArDrive first finds where each item is stored, then saves the file. If some items aren't on the network yet, ArDrive says so, and the export goes without their locations. Click **Export** to save it anyway.
 
 ## Formats
 
-- **Drive export (.sqlite).** The whole drive in one file, to keep or import later. For a private drive, the file is still encrypted with its password. Only the drive's owner can choose it.
-- **Manifest (.json).** An Arweave path manifest of the drive's files. Only for public drives.
-- **Spreadsheet (.csv).** Every file, with where it's stored. For public and private drives.
+- **Drive export (.sqlite).** The drive's folders and file details. For a private drive, the file is encrypted with its password. Only the drive's owner can choose it. For whole drives only.
+- **Manifest (.json).** File paths and their Arweave IDs. Only for public drives.
+- **Spreadsheet (.csv).** A list of every file and where it's stored. For public and private drives.
 
 ## What the spreadsheet holds
 
