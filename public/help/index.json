@@ -829,8 +829,8 @@
     },
     {
       "slug": "using-ardrive-apps-actions-export-csv-table",
-      "title": "Export drive",
-      "description": "Save a drive as a file: a drive export, an Arweave manifest, or a spreadsheet of its files.",
+      "title": "Export a drive or folder",
+      "description": "Save a list of what a drive or folder holds: a drive export, an Arweave manifest, or a spreadsheet.",
       "category": "Using ArDrive Apps",
       "section": "Actions",
       "pathname": "/help/using-ardrive-apps-actions-export-csv-table/",
@@ -839,6 +839,14 @@
         {
           "depth": 2,
           "text": "Export a drive"
+        },
+        {
+          "depth": 2,
+          "text": "Export a folder"
+        },
+        {
+          "depth": 2,
+          "text": "While it exports"
         },
         {
           "depth": 2,
@@ -1891,7 +1899,7 @@
     {
       "slug": "using-ardrive-apps-using-ardrive-the-new-button",
       "title": "The New Button",
-      "description": "Use New to upload files, make folders, notes and drives, import what is already on Arweave, attach a shared drive, and create deployments or snapshots.",
+      "description": "Use New to upload files, make folders, notes and drives, pin what is already on Arweave, attach a shared drive, and create deployments or snapshots.",
       "category": "Using ArDrive Apps",
       "section": "Using ArDrive",
       "pathname": "/help/using-ardrive-apps-using-ardrive-the-new-button/",
