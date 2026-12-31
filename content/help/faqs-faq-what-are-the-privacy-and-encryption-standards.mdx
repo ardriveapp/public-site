@@ -1,15 +1,29 @@
 ---
 title: "What are the privacy and encryption standards?"
-description: "Private Drive files are encrypted with AES-256-GCM, while public files remain public forever."
+description: "Private drive files are encrypted with AES-256 on your device before upload. What stays visible, and what that means long term."
 category: "FAQs"
 section: "FAQ"
 ---
 
 Are my files encrypted?
 
-If you opt to make your Drive private, all of your files will be encrypted. ArDrive uses [AES-256-GCM](https://www.cryptosys.net/pki/manpki/pki_aesgcmauthencryption.html), which we believe is the best encryption standard currently available. AES-256-GCM is the current standard for top-secret military information. [Learn more](https://adeya.ch/communication-security-what-military-grade-encryption-means/)
+Yes. In a private drive, ArDrive encrypts your files, their names and your folder names on your device, before anything is uploaded. It uses AES-256: AES-256-GCM for files under 100 MiB and for names, and AES-256-CTR for larger files.
 
-Additionally, every private file has its own ‘private key’ based on the key from the user’s Arweave wallet combined with their password.  This makes it only possible for the content to be accessed by the person with that ‘private key’ (you) and the people that they share it with.
+Each private drive has its own key, made from a signature by your wallet together with your drive password. Each file has its own key, made from the drive key, so you can share one file without sharing the drive. Opening a private drive takes both your wallet and your drive password, unless you gave someone the drive's key or a link that includes it, or this device remembers the drive.
+
+#
+What can people see about a private drive?
+
+Arweave is public, so some things about a private drive are permanently visible to anyone:
+
+- Your wallet address, and that the drive is private.
+- When each file and folder was uploaded, and how many there are. The shape of your folder tree can be worked out.
+- Roughly how big each file is.
+- For images, the thumbnail's size and image type, so someone can tell a file is probably an image.
+- The app and version that uploaded it.
+- That the drive's password was changed, and when.
+
+What stays private: the contents of your files, the names of your files, folders and drives, and their real file types.
 
 #
 What password protects my private drives?
@@ -50,4 +64,16 @@ We urge you to carefully consider what you want to make public, because once it 
 #
 Can my private documents stay private forever?
 
-Yes, your private documents can stay private. A private file opens only with its drive's password or key, or through a private page or file link that you create. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
+A private file opens only with its drive's password and your wallet, its key, or a private page or file link that you create. See [Private pages](/help/using-ardrive-apps-using-ardrive-private-pages).
+
+Keep two things in mind:
+
+- **Encrypted files are still public files.** Anyone can download a copy of the encrypted data and keep it. Nobody can promise what computers will be able to do with it in 20 or 50 years. This is sometimes called "harvest now, decrypt later", and it applies to any encrypted data stored where others can copy it.
+- **Changing your password protects what you add from then on.** It can't re-lock what is already on Arweave, because nothing on Arweave can be rewritten. See [Change your drive password](/help/using-ardrive-apps-getting-started-ardrive-password#change-your-drive-password).
+
+#
+What about quantum computers?
+
+AES-256, which encrypts your files, is expected to hold up well against quantum computers. The part that could weaken is your wallet: a large enough quantum computer could break the kind of signature an Arweave wallet makes, and then only your drive password would protect your drive. That is why a long, unique drive password matters. ArDrive suggests one when you set it.
+
+If something must stay secret for decades, think carefully before storing it anywhere permanent, encrypted or not.
