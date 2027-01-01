@@ -47,7 +47,7 @@
 - [Download a file](https://ardrive.io/help/using-ardrive-apps-actions-download-a-file/): Download files from ArDrive. Downloading costs nothing.
 - [Drive explorer](https://ardrive.io/help/using-ardrive-apps-actions-drive-explorer/): Find your way around Your drives and the file list: the sidebar, the menus, and how a click works.
 - [Drive sharing](https://ardrive.io/help/using-ardrive-apps-actions-drive-sharing/): Share a public or private drive, or a folder, with a link. A private drive also needs its access key.
-- [Export drive](https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/): Save a drive as a file: a drive export, an Arweave manifest, or a spreadsheet of its files.
+- [Export a drive or folder](https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/): Save a list of what a drive or folder holds: a drive export, an Arweave manifest, or a spreadsheet.
 - [File sharing](https://ardrive.io/help/using-ardrive-apps-actions-file-sharing/): Share a public or private file with a link. A private file also needs its access key.
 - [Gallery view](https://ardrive.io/help/using-ardrive-apps-actions-gallery-view/): See a folder as a gallery of photos grouped by month, move through photos in full screen, select on a phone, and make thumbnails for older photos.
 - [Hiding files from your drive](https://ardrive.io/help/using-ardrive-apps-actions-hiding-files-from-your-drive/): Hide a file, a folder, or a drive from your view, show hidden items, and unhide them.
@@ -83,7 +83,7 @@
 - [QR codes](https://ardrive.io/help/using-ardrive-apps-using-ardrive-qr-codes/): Show a QR code for a share link, a web page, a name, or a file link, and learn what happens when someone scans it.
 - [Settings](https://ardrive.io/help/using-ardrive-apps-using-ardrive-settings/): Change the theme, sync, upload, and network settings, and use ArDrive with the keyboard and a screen reader.
 - [Share Turbo Credits](https://ardrive.io/help/using-ardrive-apps-using-ardrive-share-turbo-credits/): See the credits shared with you and the credits you shared, and use credits held on a Solana wallet.
-- [The New Button](https://ardrive.io/help/using-ardrive-apps-using-ardrive-the-new-button/): Use New to upload files, make folders, notes and drives, import what is already on Arweave, attach a shared drive, and create deployments or snapshots.
+- [The New Button](https://ardrive.io/help/using-ardrive-apps-using-ardrive-the-new-button/): Use New to upload files, make folders, notes and drives, pin what is already on Arweave, attach a shared drive, and create deployments or snapshots.
 - [Uploading files](https://ardrive.io/help/using-ardrive-apps-using-ardrive-uploading-files/): Upload files to a drive, review the one-time storage price, pay with Turbo Credits or AR, and wait for upload confirmation.
 - [Web pages](https://ardrive.io/help/using-ardrive-apps-using-ardrive-web-pages/): Find every page you published, open it, copy its link, show its QR code, publish changes, and give it a name.
 
@@ -1822,7 +1822,7 @@ Category: Using ArDrive Apps
 Section: Actions
 Description: Find the actions for drives, folders, and files in one menu for each.
 
-Each drive, folder, and file has one menu with its actions. The menu is the same wherever the item appears. Click the three dots at the right of a row to open it. For a drive that is open, the menu is at the right of the drive name.
+Each drive, folder, and file has one menu with its actions. The menu is the same wherever the item appears. Click the three dots at the right of a row to open it, or right-click the row. For a drive that is open, the menu is at the right of the drive name.
 
 ## Files
 
@@ -1849,7 +1849,7 @@ A private file has no **Preview**, **Copy file link**, or **File link QR code**.
 
 ![A folder's menu](/help/3-0/menu-folder.png)
 
-A folder's menu has **Open**, **Share folder**, **Pin to my drive**, **Publish to web**, **Download**, **Rename**, **Move**, **Add license**, **Make thumbnails**, **Hide**, and **More info**. You own the folder for **Rename**, **Move**, **Add license**, **Make thumbnails**, and **Hide**. **Pin to my drive** shows for a folder in a public drive that someone else owns, when you are signed in. See [Pin files, folders and drives](/help/using-ardrive-apps-using-ardrive-pin-a-file). **Make thumbnails** makes the thumbnails that the gallery needs for the images in the folder. See [Gallery view](/help/using-ardrive-apps-actions-gallery-view).
+A folder's menu has **Open**, **Share folder**, **Pin to my drive**, **Publish to web**, **Download**, **Export folder**, **Rename**, **Move**, **Add license**, **Make thumbnails**, **Hide**, and **More info**. You own the folder for **Rename**, **Move**, **Add license**, **Make thumbnails**, and **Hide**. **Pin to my drive** shows for a folder in a public drive that someone else owns, when you are signed in. See [Pin files, folders and drives](/help/using-ardrive-apps-using-ardrive-pin-a-file). **Make thumbnails** makes the thumbnails that the gallery needs for the images in the folder. See [Gallery view](/help/using-ardrive-apps-actions-gallery-view).
 
 ## Drives
 
@@ -1945,7 +1945,7 @@ ArDrive checks that a downloaded file matches what was uploaded. If it doesn't, 
 
 For a private file, ArDrive removes the encryption when it downloads.
 
-Folders and drives have **Download** in their menus too. A download of many files is saved as a zip. A drive also has **Export drive**, which saves the drive as a file. See [Export drive](/help/using-ardrive-apps-actions-export-csv-table).
+Folders and drives have **Download** in their menus too. A download of many files is saved as a zip. A drive also has **Export drive**, and a folder **Export folder**. They save a list of the files, not the files. See [Export drive](/help/using-ardrive-apps-actions-export-csv-table).
 
 There is no charge to download, preview, or share your files in ArDrive.
 
@@ -2054,14 +2054,14 @@ A link made before a password change opens the drive only as it was before. ArDr
 
 ---
 
-# Export drive
+# Export a drive or folder
 
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-actions-export-csv-table/
 Category: Using ArDrive Apps
 Section: Actions
-Description: Save a drive as a file: a drive export, an Arweave manifest, or a spreadsheet of its files.
+Description: Save a list of what a drive or folder holds: a drive export, an Arweave manifest, or a spreadsheet.
 
-Export drive saves a drive to your computer as one file. It works with public and private drives.
+An export saves a list of the files in a drive or folder to your computer. It doesn't save the files themselves. To get the files, use **Download**, in the same menu.
 
 ## Export a drive
 
@@ -2069,13 +2069,21 @@ Export drive saves a drive to your computer as one file. It works with public an
 2. Choose a format.
 3. Click **Export**.
 
+If ArDrive asks for a sync first, click **Sync this drive**. It syncs, then exports.
+
+## Export a folder
+
+Open the folder's menu, and click **Export folder**. A folder exports as a manifest or a spreadsheet.
+
+## While it exports
+
 ArDrive first finds where each item is stored, then saves the file. If some items aren't on the network yet, ArDrive says so, and the export goes without their locations. Click **Export** to save it anyway.
 
 ## Formats
 
-- **Drive export (.sqlite).** The whole drive in one file, to keep or import later. For a private drive, the file is still encrypted with its password. Only the drive's owner can choose it.
-- **Manifest (.json).** An Arweave path manifest of the drive's files. Only for public drives.
-- **Spreadsheet (.csv).** Every file, with where it's stored. For public and private drives.
+- **Drive export (.sqlite).** The drive's folders and file details. For a private drive, the file is encrypted with its password. Only the drive's owner can choose it. For whole drives only.
+- **Manifest (.json).** File paths and their Arweave IDs. Only for public drives.
+- **Spreadsheet (.csv).** A list of every file and where it's stored. For public and private drives.
 
 ## What the spreadsheet holds
 
@@ -2378,13 +2386,13 @@ Description: Move files or folders to another folder in the same drive.
 Move a file or a folder to another folder in the same drive.
 
 1. Click the menu at the right of the file or folder, and click **Move**.
-2. In **Move items**, find the destination. Click a folder's arrow to open it.
+2. In **Move items**, find the destination. It opens in the folder you last moved something to, or else the folder the item is in. Click a folder's arrow to open it, or **Back** to go up.
 3. Optional: click **Create folder** to make a new folder here.
 4. Click **Move here**.
 
 If a folder at the destination already has an item with the same name, ArDrive lists the names. Click **Skip and move the rest** to move everything else, or **Cancel**. If the move fails, the dialog says so and you can try again.
 
-![The Move items dialog with the drive's folders, Create folder, and Move here](/help/3-0/move-items.png)
+![The Move items dialog open in Arie's Sketches: Back, its folders, Create folder, and Move here](/help/3-0/move-items.png)
 
 You can also open the details panel with **More info**. The move icon in its toolbar does the same.
 
@@ -3307,7 +3315,7 @@ After you change the files, create a deployment again with the same name. ArDriv
 
 ## Pin the files of a manifest
 
-**New**, **Import** adds a pin for each file an existing deployment or any other Arweave manifest lists, without uploading them again. Paste the manifest's ID, or drop the manifest file. See [Pin the files of a manifest or a CSV](/help/using-ardrive-apps-using-ardrive-pin-a-file#pin-the-files-of-a-manifest-or-a-csv).
+**New**, **New pin** adds a pin for each file an existing deployment or any other Arweave manifest lists, without uploading them again. Paste the manifest's ID, or drop the manifest file. See [Pin the files of a manifest or a CSV](/help/using-ardrive-apps-using-ardrive-pin-a-file#pin-the-files-of-a-manifest-or-a-csv).
 
 ## Customize a manifest
 
@@ -3559,13 +3567,13 @@ Category: Using ArDrive Apps
 Section: Using ArDrive
 Description: Add files, a whole public folder or drive, or the files an Arweave manifest or export lists, to your drive without uploading them again.
 
-A pin adds a file that is already on Arweave to your drive. ArDrive saves a small record that points to the file's data. It doesn't upload the data again, so the pin shows the size of the original file.
+A pin adds a file that is already on Arweave to your drive. ArDrive saves a small record that points to the file's data. It doesn't upload the data again, so the pin shows the size of the original file, but doesn't add to the size of your drive.
 
 You can pin one file, copy a whole public folder or drive into your drive as pins, or pin every file an Arweave manifest or a drive export lists. Use a pin to keep files you found on Arweave, or ones you uploaded somewhere else, with the rest of your files.
 
-All of it starts from **New**, **Import**. It used to be two items, **New pin** and **Import from deployment**.
+All of it starts from **New**, **New pin**. It also does what **Import from deployment** used to do.
 
-![Import: the ID or link field, and an area to drop a file](/help/3-0/import.png)
+![New pin: the ID or link field, and an area to drop a file](/help/3-0/new-pin.png)
 
 | You have | What you get |
 | --- | --- |
@@ -3580,7 +3588,7 @@ A private drive's export can't be pinned, because its files are encrypted. ArDri
 ## Pin a file
 
 1. Open the drive and the folder where the pin should go.
-2. Click **New**, then click **Import**.
+2. Click **New**, then click **New pin**. From **Your drives**, ArDrive asks where to pin to: a folder of one of your drives, or a new drive.
 3. Paste the file's transaction ID, its ArDrive file ID, or a link to it, then click **Continue**.
 
 4. **Review pin** shows the file's size and the name it will have in your drive. For an ArDrive file, the name is filled in. For a transaction ID, type one. You can change the name, but it can't match something already in the folder.
@@ -3599,7 +3607,7 @@ A pin is a small write, so it counts toward your free upload allowance, or uses 
 Pinning a public folder or drive copies all of it into your drive: a new folder with the same name, the same folders inside it, and a pin for every file. None of the data is uploaded again.
 
 1. Open the drive and the folder where the copy should go.
-2. Click **New**, then click **Import**.
+2. Click **New**, then click **New pin**.
 3. Paste a link to the drive or folder, or its drive ID or folder ID, then click **Continue**. You can also drop a drive export of a public drive on the dialog, or click **Choose file** to pick one.
 4. ArDrive reads the drive or folder. A large one can take a few minutes, and one with a snapshot reads faster.
 5. The review shows the name of the new folder, how many files and folders it copies, how much data they point to, and the cost. Click **Pin**.
@@ -3643,12 +3651,12 @@ Only public drives, folders and files can be pinned.
 An Arweave manifest, such as a deployment, lists files by path. So does the CSV that **Export drive** makes. Pinning either adds a pin for each file, in folders that follow its paths. You can pin into a public drive you can add files to.
 
 1. Open the public drive and the folder where the files should go.
-2. Click **New**, then click **Import**.
+2. Click **New**, then click **New pin**.
 3. Paste the manifest's ID, then click **Continue**. Or drop the manifest or CSV file on the dialog, or click **Choose file** to pick it.
-4. In **Review files**, check how many files will be imported. If some already exist in the folder, ArDrive lists them and asks "Replace them?" Click **Replace files** to replace them.
-5. Click **Import**.
+4. In **Review files**, check how many files will be pinned. If some already exist in the folder, ArDrive lists them and asks "Replace them?" Click **Replace files** to replace them.
+5. Click **Pin**.
 
-ArDrive says **Import complete** and how many files it imported. If the import stops, it says how many files were imported before it stopped. A file whose data is encrypted can't be pinned, so it's listed as failed.
+ArDrive says **Pinned** and how many files it pinned. If pinning stops, it says how many files were pinned before it stopped. A file whose data is encrypted can't be pinned, so it's listed as failed.
 
 ## Use a pinned file
 
@@ -4179,11 +4187,11 @@ Turbo Credits expire twelve months after the date of purchase. A share has its o
 Canonical URL: https://ardrive.io/help/using-ardrive-apps-using-ardrive-the-new-button/
 Category: Using ArDrive Apps
 Section: Using ArDrive
-Description: Use New to upload files, make folders, notes and drives, import what is already on Arweave, attach a shared drive, and create deployments or snapshots.
+Description: Use New to upload files, make folders, notes and drives, pin what is already on Arweave, attach a shared drive, and create deployments or snapshots.
 
 **New** is the red button at the top left of ArDrive. It makes things. Everything you can add to your drives starts here.
 
-![The New menu: Upload files, Upload folder, New folder, New note, Import, New drive, Attach drive, and Advanced](/help/3-0/new-menu.png)
+![The New menu: Upload files, Upload folder, New folder, New note, New pin, New drive, Attach drive, and Advanced](/help/3-0/new-menu.png)
 
 The menu has these items:
 
@@ -4191,14 +4199,14 @@ The menu has these items:
 - **Upload folder.** Uploads a folder from your computer with everything in it.
 - **New folder.** See [New folders](/help/using-ardrive-apps-using-ardrive-new-folders).
 - **New note.** Writes a text note in the open folder.
-- **Import.** Adds what is already on Arweave without uploading it again: a file, a whole public folder or drive, or the files an Arweave manifest or a drive export lists. It replaces **New pin** and **Import from deployment**. See [Pin files, folders and drives](/help/using-ardrive-apps-using-ardrive-pin-a-file).
+- **New pin.** Adds what is already on Arweave without uploading it again: a file, a whole public folder or drive, or the files an Arweave manifest or a drive export lists. It also does what **Import from deployment** used to do. See [Pin files, folders and drives](/help/using-ardrive-apps-using-ardrive-pin-a-file).
 - **New drive.** See [Create a drive](/help/using-ardrive-apps-using-ardrive-create-new-drive).
 - **Attach drive.** Adds a drive someone shared with you. See [Attach a drive](/help/using-ardrive-apps-using-ardrive-attach-a-drive).
 - **Advanced.** Opens more items:
   - **New deployment.** In a public drive only. See [Create a deployment](/help/using-ardrive-apps-using-ardrive-create-an-arweave-manifest).
   - **New snapshot.** See [Create a snapshot](/help/using-ardrive-apps-using-ardrive-create-a-snapshot).
 
-The menu shows what fits where you are. On **Your drives**, with no drive open, it has **Upload files**, **Upload folder**, **New drive**, and **Attach drive**. **Upload files** and **Upload folder** are dimmed there until you open a drive. Inside a private drive, **Advanced** has only **New snapshot**.
+The menu shows what fits where you are. On **Your drives**, with no drive open, it has **Upload files**, **Upload folder**, **New pin**, **New drive**, and **Attach drive**. Upload and New pin ask which drive to use. Inside a private drive, **Advanced** has only **New snapshot**.
 
 **New** only makes things. To change something that exists, such as to share, rename, move, or hide it, use the item's own menu. See [Actions](/help/using-ardrive-apps-actions-actions).
 
