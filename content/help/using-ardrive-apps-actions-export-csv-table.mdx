@@ -53,4 +53,6 @@ One row for each file, with these columns:
 
 The last five columns say where the file's data is stored. They are empty when ArDrive doesn't know yet.
 
+**Why the locations matter.** An app usually finds a file by asking a gateway's index where it is. With the location written down, the file's bytes can be read from Arweave directly, without that index. You don't have to trust whoever serves them: the file's ID and signature show whether they're the right bytes. A location tells you where to look. Your drive export (.sqlite) and snapshots made in ArDrive 3.0 or later record locations for every item ArDrive can locate, and the spreadsheet does for each file's current version. Manifests don't include them. ArDrive doesn't have a tool that reads them yet: they're there for developers and recovery tools. A private file's bytes are still encrypted, so you also need its key.
+
 A direct download link of a private file is encrypted. It doesn't open without the file's key. Use [File sharing](/help/using-ardrive-apps-actions-file-sharing) to get a link with the key.
